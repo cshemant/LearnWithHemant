@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T03:36:57+05:30",
-  "updated_label": "Updated: 30 Nov 2026, 03:36 AM IST • 106 active jobs",
+  "generated_at": "2026-11-30T17:42:42+05:30",
+  "updated_label": "Updated: 30 Nov 2026, 05:42 PM IST • 118 active jobs",
   "source": "manual verified faculty jobs + source discovery + enabled official-source scanner + protected email decoder",
   "manual_count": 3,
-  "auto_count": 84,
+  "auto_count": 85,
   "jobs": [
     {
       "college": "PGT and TGT Teacher",
@@ -32,7 +32,7 @@
       "job": "PGT and TGT Teacher Faculty / Teaching Role Information Technology / Software",
       "slug": "pgt-and-tgt-teacher-faculty-teaching-role-information-technology-software-2026",
       "first_seen_at": "2026-11-28",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -62,7 +62,7 @@
       "job": "College / University Subject/Specialization Gender No. of Posts Computer Applications / MCA / BCA",
       "slug": "college-university-subject-specialization-gender-no-of-posts-computer-applications-mca-bca",
       "first_seen_at": "2026-11-25",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -152,7 +152,37 @@
       "job": "Medical Faculty Associate Professor Subject/Specialization No. of Posts",
       "slug": "medical-faculty-associate-professor-subject-specialization-no-of-posts-2026",
       "first_seen_at": "2026-11-23",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "University of Hyderabad, School of Mathematics & Statistics",
+      "post": "Assistant Professor",
+      "department": "CSE / IT / Multiple Departments",
+      "eligibility": "PhD/NET/SET/M.Tech as per official notice.",
+      "last_date_iso": "2026-12-31",
+      "last_date_display": "31-Dec-2026",
+      "email": "deansm@uohyd.ac.in",
+      "contact_number": "",
+      "apply_link": "https://uohyd.ac.in/careers-uoh/files/postings/12031.pdf",
+      "notification_link": "https://uohyd.ac.in/careers-uoh/files/postings/12031.pdf",
+      "website_link": "https://www.uohyd.ac.in/",
+      "city": "",
+      "state": "Telangana",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "CSE / IT / Multiple Departments, Assistant Professor, Telangana",
+      "job": "University of Hyderabad, School of Mathematics & Statistics Assistant Professor CSE / IT / Multiple Departments",
+      "slug": "university-of-hyderabad-school-of-mathematics-and-statistics-assistant-professor-cse-it-mu",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -242,7 +272,7 @@
       "job": "Manuscriptpedia. FDP 15-Day International Internship Programme Lecturer Information Technology / Software",
       "slug": "manuscriptpedia-fdp-15-day-international-internship-programme-lecturer-information-technol",
       "first_seen_at": "2026-11-24",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -272,7 +302,7 @@
       "job": "Endowed Chair Professor Associate Professor Information Technology / Software",
       "slug": "endowed-chair-professor-associate-professor-information-technology-software-2026",
       "first_seen_at": "2026-11-21",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -302,7 +332,7 @@
       "job": "Faculty Lecturer CSE / IT / Multiple Departments",
       "slug": "faculty-lecturer-cse-it-multiple-departments-2026",
       "first_seen_at": "2026-11-25",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -510,7 +540,7 @@
       "job": "Namakkal-Trichy Main Road, Thottiam, Trichy (Dt) – 621 215, Tamil Nadu Professor Computer Science / CSE",
       "slug": "namakkal-trichy-main-road-thottiam-trichy-dt-621-215-tamil-nadu-professor-computer-science",
       "first_seen_at": "2026-11-22",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -540,7 +570,7 @@
       "job": "Teaching Trainer / Faculty Computer Applications / MCA / BCA",
       "slug": "teaching-trainer-faculty-computer-applications-mca-bca-2026",
       "first_seen_at": "2026-11-26",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -570,7 +600,7 @@
       "job": "This one-week online Faculty Development Programme from the Xavier Institute Faculty / Teaching Role XIRD Research Unit",
       "slug": "this-one-week-online-faculty-development-programme-from-the-xavier-institute-faculty-teach",
       "first_seen_at": "2026-11-24",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -660,7 +690,7 @@
       "job": "NIT, Warangal. FDP 8-Day Online NEP Orientation & Sensitization Programme by NIT, Warangal Faculty / Teaching Role Information Technology / Software",
       "slug": "nit-warangal-fdp-8-day-online-nep-orientation-and-sensitization-programme-by-nit-warangal",
       "first_seen_at": "2026-11-26",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -690,7 +720,7 @@
       "job": "Teaching Faculty Associate Professor Subject/Specialization No. of Posts",
       "slug": "teaching-faculty-associate-professor-subject-specialization-no-of-posts-2026-2",
       "first_seen_at": "2026-11-16",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -720,7 +750,7 @@
       "job": "Teaching Faculty / Teaching Role Information Technology / Software",
       "slug": "teaching-faculty-teaching-role-information-technology-software-2026",
       "first_seen_at": "2026-11-04",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -780,7 +810,67 @@
       "job": "Aries Polytechnic College Faculty / Teaching Role Computer Science / CSE",
       "slug": "aries-polytechnic-college-faculty-teaching-role-computer-science-cse-2026",
       "first_seen_at": "2026-11-23",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "Assistant Professor",
+      "post": "Assistant Professor",
+      "department": "Information Technology / Software",
+      "eligibility": "The college is looking for candidates who Hold B.E. / B.Tech. and M.E. / M.Tech. in the relevant field Have a Ph.D. (preferred) Have good teaching and communication skills Are committed to student development and academic excellence Responsibilities…",
+      "last_date_iso": "2026-12-10",
+      "last_date_display": "10-Dec-2026",
+      "email": "jobs@sonatech.ac.in",
+      "contact_number": "",
+      "apply_link": "https://www.sonatech.ac.in/",
+      "notification_link": "https://www.sonatech.ac.in/",
+      "website_link": "https://www.sonatech.ac.in/",
+      "city": "",
+      "state": "Tamil Nadu",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Information Technology / Software, Assistant Professor, Tamil Nadu",
+      "job": "Assistant Professor Assistant Professor Information Technology / Software",
+      "slug": "assistant-professor-assistant-professor-information-technology-software-2026",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "Assistant Professor",
+      "post": "Assistant Professor",
+      "department": "Information Technology / Software",
+      "eligibility": "M.Tech/M.E. CSE/IT; verify NET/SET/PhD requirement.",
+      "last_date_iso": "2026-12-10",
+      "last_date_display": "10-Dec-2026",
+      "email": "hodbme.set@dsuniversity.edu.in",
+      "contact_number": "",
+      "apply_link": "http://www.dsuniversity.edu.in/",
+      "notification_link": "http://www.dsuniversity.edu.in/",
+      "website_link": "https://www.dsuniversity.edu.in/",
+      "city": "",
+      "state": "Tamil Nadu",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Information Technology / Software, Assistant Professor, Tamil Nadu",
+      "job": "Assistant Professor Assistant Professor Information Technology / Software",
+      "slug": "assistant-professor-assistant-professor-information-technology-software-2026-2",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -839,7 +929,37 @@
       "job": "Education Careers 2026 at Sembodai R. V. Arts and Science College Assistant Professor Computer Science / CSE",
       "slug": "education-careers-2026-at-sembodai-r-v-arts-and-science-college-assistant-professor-comput",
       "first_seen_at": "2026-11-28",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "Faculty",
+      "post": "Associate Professor",
+      "department": "Computer Applications / MCA / BCA",
+      "eligibility": "The institute is looking for candidates who Have good teaching abilities Can successfully execute R&D and consultancy work (will be considered) Can promote patents, Entrepreneurship Development Cell (EDC), Innovation, Tinkering Lab, Industry Interaction and…",
+      "last_date_iso": "2026-12-10",
+      "last_date_display": "10-Dec-2026",
+      "email": "careers@rnsit.ac.in, hr@rnsit.ac.in",
+      "contact_number": "",
+      "apply_link": "https://www.rnsit.ac.in/",
+      "notification_link": "https://www.rnsit.ac.in/",
+      "website_link": "https://www.rnsit.ac.in/",
+      "city": "",
+      "state": "Delhi",
+      "address": "[email protected] , [email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Applications / MCA / BCA, Associate Professor, Delhi",
+      "job": "Faculty Associate Professor Computer Applications / MCA / BCA",
+      "slug": "faculty-associate-professor-computer-applications-mca-bca-2026",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -869,7 +989,7 @@
       "job": "Faculty Openings 2026 at PGP College Associate Professor Computer Applications / MCA / BCA",
       "slug": "faculty-openings-2026-at-pgp-college-associate-professor-computer-applications-mca-bca-202",
       "first_seen_at": "2026-11-28",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -899,7 +1019,67 @@
       "job": "Join GITAM School ₹5,000 USD 100 Information Technology / Software",
       "slug": "join-gitam-school-5-000-usd-100-information-technology-software-2026",
       "first_seen_at": "2026-11-29",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "Junior Research Fellow",
+      "post": "Faculty / Teaching Role",
+      "department": "CSE / IT / Multiple Departments",
+      "eligibility": "The institute is looking for candidates who Hold a First Class M.E. / M.Tech. in the relevant discipline Have experience in flexible electronics, PCB design and simulation tools (desirable) Are willing to register for the full-time Ph.D. programme at SRM…",
+      "last_date_iso": "2026-12-10",
+      "last_date_display": "10-Dec-2026",
+      "email": "recruit@ist.srmist.edu.in",
+      "contact_number": "",
+      "apply_link": "https://srmrmp.edu.in/",
+      "notification_link": "https://srmrmp.edu.in/",
+      "website_link": "https://srmrmp.edu.in/",
+      "city": "",
+      "state": "Tamil Nadu",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "CSE / IT / Multiple Departments, Faculty / Teaching Role, Tamil Nadu",
+      "job": "Junior Research Fellow Faculty / Teaching Role CSE / IT / Multiple Departments",
+      "slug": "junior-research-fellow-faculty-teaching-role-cse-it-multiple-departments-2026",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "Kalaignarkarunanidhi Institute of Technology (Autonomous)",
+      "post": "Assistant Professor",
+      "department": "CSE / IT / Multiple Departments",
+      "eligibility": "The institute is looking for candidates who EDC Head and Incubation Manager: Have strong knowledge of entrepreneurship, innovation and start-up ecosystems Are familiar with government schemes such as Startup India, MSME, DST schemes and EDII initiatives Have…",
+      "last_date_iso": "2026-12-10",
+      "last_date_display": "10-Dec-2026",
+      "email": "urcareer_training@kitcbe.ac.in",
+      "contact_number": "",
+      "apply_link": "https://www.kitcbe.com/",
+      "notification_link": "https://www.kitcbe.com/",
+      "website_link": "https://www.kitcbe.com/",
+      "city": "",
+      "state": "Tamil Nadu",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "CSE / IT / Multiple Departments, Assistant Professor, Tamil Nadu",
+      "job": "Kalaignarkarunanidhi Institute of Technology (Autonomous) Assistant Professor CSE / IT / Multiple Departments",
+      "slug": "kalaignarkarunanidhi-institute-of-technology-autonomous-assistant-professor-cse-it-multipl",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -958,7 +1138,37 @@
       "job": "NITPuducherry. FDP 5 Days FDP on Advanced Engineering Simulations Using ANSYS (Hybrid)… Associate Professor Mechanical, Aerospace, Automobile, Civil and allied engineering disciplines",
       "slug": "nitpuducherry-fdp-5-days-fdp-on-advanced-engineering-simulations-using-ansys-hybrid-associ",
       "first_seen_at": "2026-11-19",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "Recruitment",
+      "post": "Assistant Professor",
+      "department": "Computer Science / CSE",
+      "eligibility": "The college is looking for candidates who Hold the qualification given for the applied post Have a good academic record in their discipline Have good communication and interpersonal skills Are committed to student development and academic excellence…",
+      "last_date_iso": "2026-12-10",
+      "last_date_display": "10-Dec-2026",
+      "email": "recruitment@ifet.ac.in",
+      "contact_number": "",
+      "apply_link": "https://www.ifet.ac.in/",
+      "notification_link": "https://www.ifet.ac.in/",
+      "website_link": "https://www.ifet.ac.in/",
+      "city": "",
+      "state": "Tamil Nadu",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Science / CSE, Assistant Professor, Tamil Nadu",
+      "job": "Recruitment Assistant Professor Computer Science / CSE",
+      "slug": "recruitment-assistant-professor-computer-science-cse-2026",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1018,7 +1228,37 @@
       "job": "Senior Research Fellow Faculty / Teaching Role Information Technology / Software",
       "slug": "senior-research-fellow-faculty-teaching-role-information-technology-software-2026",
       "first_seen_at": "2026-11-28",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "V V College of Engineering Posts on Offer: The college is",
+      "post": "Associate Professor",
+      "department": "Computer Science / CSE",
+      "eligibility": "PhD/NET/SET/M.Tech as per official notice.",
+      "last_date_iso": "2026-12-10",
+      "last_date_display": "10-Dec-2026",
+      "email": "recruitment@vvcoe.org",
+      "contact_number": "",
+      "apply_link": "http://www.vvcoe.org/",
+      "notification_link": "http://www.vvcoe.org/",
+      "website_link": "https://www.vvcoe.org/",
+      "city": "",
+      "state": "Tamil Nadu",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Science / CSE, Associate Professor, Tamil Nadu",
+      "job": "V V College of Engineering Posts on Offer: The college is Associate Professor Computer Science / CSE",
+      "slug": "v-v-college-of-engineering-posts-on-offer-the-college-is-associate-professor-computer-scie",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1077,7 +1317,7 @@
       "job": "Research Training Institute +91 95855 95152 Information Technology / Software",
       "slug": "research-training-institute-91-95855-95152-information-technology-software-2026",
       "first_seen_at": "2026-11-24",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1166,7 +1406,7 @@
       "job": "Latha Mathavan Polytechnic College (Latha Mathavan Group of Institutions) Faculty / Teaching Role Computer Science / CSE",
       "slug": "latha-mathavan-polytechnic-college-latha-mathavan-group-of-institutions-faculty-teaching-r",
       "first_seen_at": "2026-11-28",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1207,14 +1447,11 @@
       "last_date_iso": "2026-12-07",
       "last_date_display": "07-Dec-2026",
       "email": "hr@stjosephuniv.edu.in",
-      "contact_number": "",
       "apply_link": "https://www.stjosephuniv.edu.in/",
       "notification_link": "https://www.stjosephuniv.edu.in/",
       "website_link": "https://www.stjosephuniv.edu.in/",
-      "city": "",
       "state": "Nagaland",
       "address": "[email protected]",
-      "source_page": "",
       "verification_status": "Official Link Found",
       "status": "Active",
       "status_label": "Source Verified",
@@ -1227,6 +1464,39 @@
       "slug": "teaching-associate-professor-computer-science-cse-2026",
       "first_seen_at": "2026-11-28",
       "last_seen_at": "2026-11-29",
+      "is_archived": false,
+      "detail_url": "/jobs/faculty-jobs/teaching-associate-professor-computer-science-cse-2026/",
+      "missing_since": "2026-11-30",
+      "data_state": "carried_forward"
+    },
+    {
+      "college": "Transport Coordinator",
+      "post": "Associate Professor",
+      "department": "Information Technology / Software",
+      "eligibility": "PhD/NET/SET/M.Tech as per official notice.",
+      "last_date_iso": "2026-12-07",
+      "last_date_display": "07-Dec-2026",
+      "email": "job@esec.ac.in",
+      "contact_number": "",
+      "apply_link": "https://www.erode-sengunthar.ac.in/",
+      "notification_link": "https://www.erode-sengunthar.ac.in/",
+      "website_link": "https://www.erode-sengunthar.ac.in/",
+      "city": "",
+      "state": "Delhi",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Information Technology / Software, Associate Professor, Delhi",
+      "job": "Transport Coordinator Associate Professor Information Technology / Software",
+      "slug": "transport-coordinator-associate-professor-information-technology-software-2026",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1237,14 +1507,11 @@
       "last_date_iso": "2026-12-06",
       "last_date_display": "06-Dec-2026",
       "email": "headcels@uohyd.ac.in, sum@uohyd.ac.in",
-      "contact_number": "",
       "apply_link": "https://uohyd.ac.in/careers-uoh/files/postings/12033.pdf",
       "notification_link": "https://uohyd.ac.in/careers-uoh/files/postings/12033.pdf",
       "website_link": "https://www.uohyd.ac.in/",
-      "city": "",
       "state": "Telangana",
       "address": "[email protected] (copy to [email protected] )",
-      "source_page": "",
       "verification_status": "Official Link Found",
       "status": "Active",
       "status_label": "Source Verified",
@@ -1257,7 +1524,10 @@
       "slug": "centre-for-english-language-studies-school-of-humanities-university-of-hyderabad-courses-t",
       "first_seen_at": "2026-11-29",
       "last_seen_at": "2026-11-29",
-      "is_archived": false
+      "is_archived": false,
+      "detail_url": "/jobs/faculty-jobs/centre-for-english-language-studies-school-of-humanities-university-of-hyderabad-courses-t/",
+      "missing_since": "2026-11-30",
+      "data_state": "carried_forward"
     },
     {
       "college": "Education",
@@ -1375,7 +1645,7 @@
       "job": "Engineering College Associate Professor Computer Science / CSE",
       "slug": "engineering-college-associate-professor-computer-science-cse-2026",
       "first_seen_at": "2026-11-29",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1405,7 +1675,7 @@
       "job": "Excel College for Commerce and Science Post on Offer: The college is Assistant Professor Computer Applications / MCA / BCA",
       "slug": "excel-college-for-commerce-and-science-post-on-offer-the-college-is-assistant-professor-co",
       "first_seen_at": "2026-11-27",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1465,7 +1735,7 @@
       "job": "Junior Research Fellow Assistant Professor Information Technology / Software",
       "slug": "junior-research-fellow-assistant-professor-information-technology-software-2026",
       "first_seen_at": "2026-11-29",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1495,7 +1765,37 @@
       "job": "Medical and Teaching Associate Professor Computer Applications / MCA / BCA",
       "slug": "medical-and-teaching-associate-professor-computer-applications-mca-bca-2026",
       "first_seen_at": "2026-11-26",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
+      "college": "Rev. Jacob Memorial Christian College (RJMCC)",
+      "post": "Faculty / Teaching Role",
+      "department": "Computer Science / CSE",
+      "eligibility": "The college is looking for candidates who Meet UGC norms, with Ph.D / NET / SLET preferable Are from Tamil Nadu (preferable) Have good communication skills Show commitment towards work Have a passion for teaching and student development Responsibilities…",
+      "last_date_iso": "2026-12-05",
+      "last_date_display": "05-Dec-2026",
+      "email": "principalrjmcc@gmail.com",
+      "contact_number": "",
+      "apply_link": "",
+      "notification_link": "",
+      "website_link": "",
+      "city": "",
+      "state": "Tamil Nadu",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Needs Official Verification",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Science / CSE, Faculty / Teaching Role, Tamil Nadu",
+      "job": "Rev. Jacob Memorial Christian College (RJMCC) Faculty / Teaching Role Computer Science / CSE",
+      "slug": "rev-jacob-memorial-christian-college-rjmcc-faculty-teaching-role-computer-science-cse-2026",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1555,7 +1855,7 @@
       "job": "Royal Polytechnic College Lecturer Computer Science / CSE",
       "slug": "royal-polytechnic-college-lecturer-computer-science-cse-2026",
       "first_seen_at": "2026-11-27",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1585,7 +1885,7 @@
       "job": "Teaching Associate Professor Computer Applications / MCA / BCA",
       "slug": "teaching-associate-professor-computer-applications-mca-bca-2026",
       "first_seen_at": "2026-11-27",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1686,14 +1986,11 @@
       "last_date_iso": "2026-12-04",
       "last_date_display": "04-Dec-2026",
       "email": "jobs.institution@gmail.com",
-      "contact_number": "",
       "apply_link": "http://www.solamalaice.ac.in/",
       "notification_link": "http://www.solamalaice.ac.in/",
       "website_link": "https://www.solamalaice.ac.in/",
-      "city": "",
       "state": "Delhi",
       "address": "[email protected]",
-      "source_page": "",
       "verification_status": "Official Link Found",
       "status": "Active",
       "status_label": "Source Verified",
@@ -1706,7 +2003,10 @@
       "slug": "faculty-associate-professor-computer-science-cse-2026-2-2",
       "first_seen_at": "2026-11-07",
       "last_seen_at": "2026-11-29",
-      "is_archived": false
+      "is_archived": false,
+      "detail_url": "/jobs/faculty-jobs/faculty-associate-professor-computer-science-cse-2026-2-2/",
+      "missing_since": "2026-11-30",
+      "data_state": "carried_forward"
     },
     {
       "college": "Guest Faculty",
@@ -1766,7 +2066,7 @@
       "job": "Jawaharlal Nehru University (JNU), School of Biotechnology, New Delhi Associate Professor Information Technology / Software",
       "slug": "jawaharlal-nehru-university-jnu-school-of-biotechnology-new-delhi-associate-professor-info",
       "first_seen_at": "2026-11-28",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1826,7 +2126,7 @@
       "job": "Recruitment 2026 at Jamia Millia Islamia, New Delhi. Jamia Millia Islamia (A Central… Faculty / Teaching Role Information Technology / Software",
       "slug": "recruitment-2026-at-jamia-millia-islamia-new-delhi-jamia-millia-islamia-a-central-faculty",
       "first_seen_at": "2026-11-28",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1856,7 +2156,7 @@
       "job": "School of Physics, University of Hyderabad Fellowship per Month Information Technology / Software",
       "slug": "school-of-physics-university-of-hyderabad-fellowship-per-month-information-technology-soft",
       "first_seen_at": "2026-11-29",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -1871,10 +2171,8 @@
       "apply_link": "https://uohyd.ac.in/careers-uoh/files/postings/12019.pdf",
       "notification_link": "https://uohyd.ac.in/careers-uoh/files/postings/12019.pdf",
       "website_link": "https://www.uohyd.ac.in/",
-      "city": "",
       "state": "Telangana",
       "address": "[email protected]",
-      "source_page": "",
       "verification_status": "Official Link Found",
       "status": "Active",
       "status_label": "Source Verified",
@@ -1887,7 +2185,10 @@
       "slug": "university-of-hyderabad-department-of-anthropology-school-of-social-sciences-assistant-pro",
       "first_seen_at": "2026-11-29",
       "last_seen_at": "2026-11-29",
-      "is_archived": false
+      "is_archived": false,
+      "detail_url": "/jobs/faculty-jobs/university-of-hyderabad-department-of-anthropology-school-of-social-sciences-assistant-pro/",
+      "missing_since": "2026-11-30",
+      "data_state": "carried_forward"
     },
     {
       "college": "Academic",
@@ -1976,7 +2277,7 @@
       "job": "Guest Faculty Assistant Professor Information Technology / Software",
       "slug": "guest-faculty-assistant-professor-information-technology-software-2026",
       "first_seen_at": "2026-11-28",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -2033,7 +2334,7 @@
       "job": "University of Hyderabad, School of Management Studies Assistant Professor Computer Science / CSE",
       "slug": "university-of-hyderabad-school-of-management-studies-assistant-professor-computer-science",
       "first_seen_at": "2026-11-29",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -2092,7 +2393,7 @@
       "job": "Engineering and Polytechnic Associate Professor Computer Science / CSE",
       "slug": "engineering-and-polytechnic-associate-professor-computer-science-cse-2026",
       "first_seen_at": "2026-11-27",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -2163,14 +2464,11 @@
       "last_date_iso": "2026-12-02",
       "last_date_display": "02-Dec-2026",
       "email": "md.asghar@rgu.ac.in",
-      "contact_number": "",
       "apply_link": "https://rgu.ac.in/uploads/notices/Walk-in-Interview_Anthro.pdf",
       "notification_link": "https://rgu.ac.in/uploads/notices/Walk-in-Interview_Anthro.pdf",
       "website_link": "https://rgu.ac.in/",
-      "city": "",
       "state": "Arunachal Pradesh",
       "address": "[email protected]",
-      "source_page": "",
       "verification_status": "Official Link Found",
       "status": "Active",
       "status_label": "Source Verified",
@@ -2183,7 +2481,10 @@
       "slug": "rajiv-gandhi-university-rono-hills-doimukh-faculty-teaching-role-information-technology-so",
       "first_seen_at": "2026-11-28",
       "last_seen_at": "2026-11-29",
-      "is_archived": false
+      "is_archived": false,
+      "detail_url": "/jobs/faculty-jobs/rajiv-gandhi-university-rono-hills-doimukh-faculty-teaching-role-information-technology-so/",
+      "missing_since": "2026-11-30",
+      "data_state": "carried_forward"
     },
     {
       "college": "University",
@@ -2484,6 +2785,36 @@
       "data_state": "carried_forward"
     },
     {
+      "college": "Financial Management Faculty",
+      "post": "Assistant Professor",
+      "department": "CSE / IT / Multiple Departments",
+      "eligibility": "The institution is looking for candidates who Understand how civil society organizations manage complex operations in difficult and remote areas Have sound knowledge of management practices for effective and efficient operations Can teach development…",
+      "last_date_iso": "2026-11-30",
+      "last_date_display": "30-Nov-2026",
+      "email": "facultypositions@apu.edu.in",
+      "contact_number": "",
+      "apply_link": "https://www.azimpremjiuniversity.edu.in/",
+      "notification_link": "https://www.azimpremjiuniversity.edu.in/",
+      "website_link": "https://www.azimpremjiuniversity.edu.in/",
+      "city": "",
+      "state": "Karnataka",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "CSE / IT / Multiple Departments, Assistant Professor, Karnataka",
+      "job": "Financial Management Faculty Assistant Professor CSE / IT / Multiple Departments",
+      "slug": "financial-management-faculty-assistant-professor-cse-it-multiple-departments-2026",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
       "college": "Government of India, and affiliated to Anna University",
       "post": "Associate Professor",
       "department": "Computer Science / CSE",
@@ -2597,7 +2928,7 @@
       "job": "Junior Research Fellow Faculty / Teaching Role Information Technology / Software",
       "slug": "junior-research-fellow-faculty-teaching-role-information-technology-software-2026",
       "first_seen_at": "2026-11-04",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -2657,7 +2988,7 @@
       "job": "Lecturer and Lab Technician Lecturer Computer Science / CSE",
       "slug": "lecturer-and-lab-technician-lecturer-computer-science-cse-2026",
       "first_seen_at": "2026-11-24",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -2721,6 +3052,36 @@
       "data_state": "carried_forward"
     },
     {
+      "college": "Pandian Saraswathi Yadav Engineering College (Autonomous)",
+      "post": "Associate Professor",
+      "department": "Computer Science / CSE",
+      "eligibility": "The college is looking for candidates who have Qualifications as per AICTE and Anna University norms Strong academic and technical skills A passion for teaching and research An interest in industry collaboration, research and innovation Responsibilities…",
+      "last_date_iso": "2026-11-30",
+      "last_date_display": "30-Nov-2026",
+      "email": "careers@psyec.edu.in",
+      "contact_number": "",
+      "apply_link": "https://psyec.edu.in/",
+      "notification_link": "https://psyec.edu.in/",
+      "website_link": "https://psyec.edu.in/",
+      "city": "",
+      "state": "Tamil Nadu",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Needs Official Verification",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Science / CSE, Associate Professor, Tamil Nadu",
+      "job": "Pandian Saraswathi Yadav Engineering College (Autonomous) Associate Professor Computer Science / CSE",
+      "slug": "pandian-saraswathi-yadav-engineering-college-autonomous-associate-professor-computer-scien",
+      "first_seen_at": "2026-11-30",
+      "last_seen_at": "2026-11-30",
+      "is_archived": false
+    },
+    {
       "college": "Physical Director",
       "post": "Faculty / Teaching Role",
       "department": "Information Technology / Software",
@@ -2777,7 +3138,7 @@
       "job": "Polytechnic Lecturer Associate Professor Computer Science / CSE",
       "slug": "polytechnic-lecturer-associate-professor-computer-science-cse-2026",
       "first_seen_at": "2026-11-25",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -2987,7 +3348,7 @@
       "job": "Teaching Faculty Associate Professor Subject/Specialization No. of Posts",
       "slug": "teaching-faculty-associate-professor-subject-specialization-no-of-posts-2026",
       "first_seen_at": "2026-11-04",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -3077,7 +3438,7 @@
       "job": "Walk-in 30 Nov 2026. Arulmigu Thirupurasundari Amman Polytechnic College Lecturer CSE / IT / Multiple Departments",
       "slug": "walk-in-30-nov-2026-arulmigu-thirupurasundari-amman-polytechnic-college-lecturer-cse-it-mu",
       "first_seen_at": "2026-11-25",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -3107,7 +3468,7 @@
       "job": "Private Engineering Colleges Faculty / Trainer / Assistant Professor CSE / IT / AI / Data Science",
       "slug": "private-engineering-college-cse-faculty-jobs",
       "first_seen_at": "2026-08-04",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -3137,7 +3498,7 @@
       "job": "Rajasthan Universities / Colleges Assistant Professor / Lecturer CSE / Computer Applications",
       "slug": "rajasthan-cse-faculty-jobs",
       "first_seen_at": "2026-08-04",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     },
     {
@@ -3167,10 +3528,10 @@
       "job": "State Universities / Engineering Colleges Assistant Professor / Lecturer Computer Science / IT",
       "slug": "state-universities-cse-faculty-jobs",
       "first_seen_at": "2026-08-04",
-      "last_seen_at": "2026-11-29",
+      "last_seen_at": "2026-11-30",
       "is_archived": false
     }
   ],
-  "active_count": 106,
-  "archive_count": 2097
+  "active_count": 118,
+  "archive_count": 2098
 }
