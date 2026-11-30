@@ -1,8 +1,8 @@
 {
   "sources_total": 44,
-  "sources_reached": 19,
-  "sources_failed": 25,
-  "candidate_count": 819,
+  "sources_reached": 18,
+  "sources_failed": 26,
+  "candidate_count": 810,
   "source_results": [
     {
       "state": "Rajasthan",
@@ -74,11 +74,13 @@
       "state": "Uttar Pradesh",
       "agency": "UPPSC",
       "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-      "landing_status": 200,
-      "detail_pages_fetched": 8,
-      "pdfs_fetched": 1,
-      "candidates": 10,
-      "errors": []
+      "landing_status": null,
+      "detail_pages_fetched": 0,
+      "pdfs_fetched": 0,
+      "candidates": 0,
+      "errors": [
+        "landing page unavailable (network error)"
+      ]
     },
     {
       "state": "Uttar Pradesh",
@@ -249,9 +251,9 @@
       "agency": "Kerala PSC",
       "url": "https://www.keralapsc.gov.in/notifications",
       "landing_status": 200,
-      "detail_pages_fetched": 8,
+      "detail_pages_fetched": 6,
       "pdfs_fetched": 2,
-      "candidates": 17,
+      "candidates": 13,
       "errors": []
     },
     {
