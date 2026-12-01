@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T06:51:19+05:30",
-  "last_scan_at": "2026-11-30T06:51:19+05:30",
-  "last_successful_auto_update": "2026-11-30T06:51:19+05:30",
-  "updated_label": "Updated: 30 Nov 2026 • 10 active vacancies",
+  "generated_at": "2026-12-01T14:49:20+05:30",
+  "last_scan_at": "2026-12-01T14:49:20+05:30",
+  "last_successful_auto_update": "2026-12-01T14:49:20+05:30",
+  "updated_label": "Updated: 01 Dec 2026 • 10 active vacancies",
   "source": "active verified jobs + official all-India scanner",
   "manual_count": 0,
   "auto_count": 7,
   "scan_status": "ok",
   "scan_report": {
     "sources_total": 44,
-    "sources_reached": 18,
-    "sources_failed": 26,
-    "candidate_count": 810,
+    "sources_reached": 19,
+    "sources_failed": 25,
+    "candidate_count": 815,
     "source_results": [
       {
         "state": "Rajasthan",
@@ -83,13 +83,11 @@
         "state": "Uttar Pradesh",
         "agency": "UPPSC",
         "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-        "landing_status": null,
-        "detail_pages_fetched": 0,
-        "pdfs_fetched": 0,
-        "candidates": 0,
-        "errors": [
-          "landing page unavailable (network error)"
-        ]
+        "landing_status": 200,
+        "detail_pages_fetched": 8,
+        "pdfs_fetched": 1,
+        "candidates": 10,
+        "errors": []
       },
       {
         "state": "Uttar Pradesh",
@@ -110,7 +108,7 @@
         "landing_status": 200,
         "detail_pages_fetched": 4,
         "pdfs_fetched": 10,
-        "candidates": 10,
+        "candidates": 9,
         "errors": []
       },
       {
@@ -260,9 +258,9 @@
         "agency": "Kerala PSC",
         "url": "https://www.keralapsc.gov.in/notifications",
         "landing_status": 200,
-        "detail_pages_fetched": 6,
+        "detail_pages_fetched": 8,
         "pdfs_fetched": 2,
-        "candidates": 13,
+        "candidates": 16,
         "errors": []
       },
       {
@@ -445,8 +443,8 @@
         "url": "https://www.cdot.in/cdotweb/web/current_openings.php",
         "landing_status": 200,
         "detail_pages_fetched": 8,
-        "pdfs_fetched": 7,
-        "candidates": 55,
+        "pdfs_fetched": 6,
+        "candidates": 52,
         "errors": []
       },
       {
@@ -1080,7 +1078,7 @@
       "eligible_for": "B.Tech/M.Tech CSE or MCA verify exact post",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "30 Nov 2026",
+      "verified_on": "01 Dec 2026",
       "profile_tags": "",
       "type": "Office",
       "status": "Doubtful",
@@ -1101,7 +1099,7 @@
       "source_url": "https://dsssb.delhi.gov.in/dsssb-vacancies",
       "slug": "login-delhi-subordinate-services-selection-board-government-of-nct-of-delhi-notice-of-exam-a",
       "first_seen_at": "2026-11-24",
-      "last_seen_at": "2026-11-30",
+      "last_seen_at": "2026-12-01",
       "is_archived": false,
       "detail_url": "/jobs/login-delhi-subordinate-services-selection-board-government-of-nct-of-delhi-notice-of-exam-a/"
     },
@@ -1175,7 +1173,7 @@
       "eligible_for": "Graduate/12th route check age and post rules",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "30 Nov 2026",
+      "verified_on": "01 Dec 2026",
       "profile_tags": "",
       "type": "Office",
       "status": "Doubtful",
@@ -1196,7 +1194,7 @@
       "source_url": "https://www.cdot.in/cdotweb/web/current_openings.php",
       "slug": "advertisement-pdf",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-11-30",
+      "last_seen_at": "2026-12-01",
       "is_archived": false,
       "detail_url": "/jobs/advertisement-pdf/"
     },
@@ -1206,7 +1204,7 @@
       "eligible_for": "Graduate/12th route check age and post rules",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "30 Nov 2026",
+      "verified_on": "01 Dec 2026",
       "profile_tags": "",
       "type": "Office",
       "status": "Doubtful",
@@ -1227,7 +1225,7 @@
       "source_url": "https://www.cdot.in/cdotweb/web/current_openings.php",
       "slug": "advertisement-pdf-2",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-11-30",
+      "last_seen_at": "2026-12-01",
       "is_archived": false,
       "detail_url": "/jobs/advertisement-pdf-2/"
     },
@@ -1237,7 +1235,7 @@
       "eligible_for": "Graduate/Bachelor degree appears eligible subject needs manual check",
       "fit_reason": "Watch: Potential government vacancy source. Verify qualification, age, subject and deadline from the official notification",
       "why": "Watch: Potential government vacancy source. Verify qualification, age, subject and deadline from the official notification",
-      "verified_on": "30 Nov 2026",
+      "verified_on": "01 Dec 2026",
       "profile_tags": "B.Tech CSE",
       "type": "General/Other",
       "status": "Doubtful",
@@ -1258,7 +1256,7 @@
       "source_url": "https://www.jpsc.gov.in/",
       "slug": "go-through-the-advertisement-of-respective-post-posts",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-11-30",
+      "last_seen_at": "2026-12-01",
       "is_archived": false,
       "detail_url": "/jobs/go-through-the-advertisement-of-respective-post-posts/"
     },
@@ -1268,7 +1266,7 @@
       "eligible_for": "Graduate/Bachelor degree appears eligible subject needs manual check",
       "fit_reason": "Watch: Potential government vacancy source. Verify qualification, age, subject and deadline from the official notification",
       "why": "Watch: Potential government vacancy source. Verify qualification, age, subject and deadline from the official notification",
-      "verified_on": "30 Nov 2026",
+      "verified_on": "01 Dec 2026",
       "profile_tags": "B.Tech CSE",
       "type": "General/Other",
       "status": "Doubtful",
@@ -1289,7 +1287,7 @@
       "source_url": "https://www.jpsc.gov.in/",
       "slug": "go-through-the-advertisement-of-respective-posts",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-11-30",
+      "last_seen_at": "2026-12-01",
       "is_archived": false,
       "detail_url": "/jobs/go-through-the-advertisement-of-respective-posts/"
     },
@@ -1299,7 +1297,7 @@
       "eligible_for": "Graduate/12th route check age and post rules",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "30 Nov 2026",
+      "verified_on": "01 Dec 2026",
       "profile_tags": "B.Tech CSE",
       "type": "Office",
       "status": "Doubtful",
@@ -1320,7 +1318,7 @@
       "source_url": "https://recruit-delhi.nielit.gov.in/",
       "slug": "instructions-for-filling-application-vacancies-to-be-filled-up-on-direct-recruitment-basis-f",
       "first_seen_at": "2026-08-04",
-      "last_seen_at": "2026-11-30",
+      "last_seen_at": "2026-12-01",
       "is_archived": false,
       "detail_url": "/jobs/instructions-for-filling-application-vacancies-to-be-filled-up-on-direct-recruitment-basis-f/"
     },
@@ -1330,7 +1328,7 @@
       "eligible_for": "Graduate/12th route check age and post rules",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "30 Nov 2026",
+      "verified_on": "01 Dec 2026",
       "profile_tags": "B.Tech CSE",
       "type": "Office",
       "status": "Doubtful",
@@ -1351,7 +1349,7 @@
       "source_url": "https://www.ecil.co.in/jobopenings",
       "slug": "the-detailed-engineering-design-was-developed-from-a-conceptual-science-design",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-11-30",
+      "last_seen_at": "2026-12-01",
       "is_archived": false,
       "detail_url": "/jobs/the-detailed-engineering-design-was-developed-from-a-conceptual-science-design/"
     }
