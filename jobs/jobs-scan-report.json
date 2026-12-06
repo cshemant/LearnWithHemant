@@ -2,7 +2,7 @@
   "sources_total": 44,
   "sources_reached": 19,
   "sources_failed": 25,
-  "candidate_count": 813,
+  "candidate_count": 811,
   "source_results": [
     {
       "state": "Rajasthan",
@@ -77,7 +77,7 @@
       "landing_status": 200,
       "detail_pages_fetched": 8,
       "pdfs_fetched": 1,
-      "candidates": 10,
+      "candidates": 8,
       "errors": []
     },
     {
@@ -251,7 +251,7 @@
       "landing_status": 200,
       "detail_pages_fetched": 8,
       "pdfs_fetched": 2,
-      "candidates": 17,
+      "candidates": 16,
       "errors": []
     },
     {
@@ -495,11 +495,11 @@
       ]
     }
   ],
-  "useful_auto_count": 7,
+  "useful_auto_count": 6,
   "carried_auto_count": 0,
   "active_manual_count": 0,
   "watch_source_count": 21,
   "expired_manual_count": 5,
-  "final_dashboard_count": 7,
+  "final_dashboard_count": 6,
   "scan_status": "ok"
 }
