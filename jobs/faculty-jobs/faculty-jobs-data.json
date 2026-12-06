@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T16:23:18+05:30",
-  "updated_label": "Updated: 06 Dec 2026, 04:23 PM IST • 84 active jobs",
+  "generated_at": "2026-12-07T03:43:07+05:30",
+  "updated_label": "Updated: 07 Dec 2026, 03:43 AM IST • 82 active jobs",
   "source": "manual verified faculty jobs + source discovery + enabled official-source scanner + protected email decoder",
   "manual_count": 3,
   "auto_count": 89,
@@ -2266,36 +2266,6 @@
       "data_state": "carried_forward"
     },
     {
-      "college": "Arifa Institute of Technology",
-      "post": "Associate Professor",
-      "department": "Computer Science / CSE",
-      "eligibility": "The institution is looking for qualified teaching professionals who meet AICTE / Anna University eligibility norms for the post applied. Responsibilities: Selected candidates will be expected to Handle classes and teach the subjects assigned by the…",
-      "last_date_iso": "2026-12-06",
-      "last_date_display": "06-Dec-2026",
-      "email": "principal@aitech.org.in",
-      "contact_number": "",
-      "apply_link": "https://www.arifatech.edu.in/",
-      "notification_link": "https://www.arifatech.edu.in/",
-      "website_link": "https://www.arifatech.edu.in/",
-      "city": "",
-      "state": "Tamil Nadu",
-      "address": "[email protected]",
-      "source_page": "",
-      "verification_status": "Official Link Found",
-      "status": "Active",
-      "status_label": "Source Verified",
-      "status_class": "good",
-      "source": "source_discovery",
-      "source_name": "Source Discovery",
-      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
-      "profile_tags": "Computer Science / CSE, Associate Professor, Tamil Nadu",
-      "job": "Arifa Institute of Technology Associate Professor Computer Science / CSE",
-      "slug": "arifa-institute-of-technology-associate-professor-computer-science-cse-2026",
-      "first_seen_at": "2026-12-06",
-      "last_seen_at": "2026-12-06",
-      "is_archived": false
-    },
-    {
       "college": "Centre for English Language Studies, School of Humanities, University of Hyderabad",
       "post": "Courses to be Taught (Jan-May 2027) No. of Posts",
       "department": "Information Technology / Software",
@@ -2324,36 +2294,6 @@
       "detail_url": "/jobs/faculty-jobs/centre-for-english-language-studies-school-of-humanities-university-of-hyderabad-courses-t/",
       "missing_since": "2026-11-30",
       "data_state": "carried_forward"
-    },
-    {
-      "college": "Chennai Institute of Technology, Chennai Posts on Offer: The institute is",
-      "post": "Associate Professor",
-      "department": "Computer Science / CSE",
-      "eligibility": "PhD/NET/SET/M.Tech as per official notice.",
-      "last_date_iso": "2026-12-06",
-      "last_date_display": "06-Dec-2026",
-      "email": "hr@citchennai.net",
-      "contact_number": "",
-      "apply_link": "https://forms.gle/Q2388ujr3iuDcTMCA",
-      "notification_link": "https://forms.gle/Q2388ujr3iuDcTMCA",
-      "website_link": "https://forms.gle/",
-      "city": "",
-      "state": "Tamil Nadu",
-      "address": "CIT Campus, Sarathy Nagar, Kundrathur, Chennai – 600069, Tamil Nadu",
-      "source_page": "",
-      "verification_status": "Official Link Found",
-      "status": "Active",
-      "status_label": "Source Verified",
-      "status_class": "good",
-      "source": "source_discovery",
-      "source_name": "Source Discovery",
-      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
-      "profile_tags": "Computer Science / CSE, Associate Professor, Tamil Nadu",
-      "job": "Chennai Institute of Technology, Chennai Posts on Offer: The institute is Associate Professor Computer Science / CSE",
-      "slug": "chennai-institute-of-technology-chennai-posts-on-offer-the-institute-is-associate-professo",
-      "first_seen_at": "2026-12-03",
-      "last_seen_at": "2026-12-06",
-      "is_archived": false
     },
     {
       "college": "Faculty",
@@ -2506,6 +2446,6 @@
       "is_archived": false
     }
   ],
-  "active_count": 84,
-  "archive_count": 2187
+  "active_count": 82,
+  "archive_count": 2189
 }
