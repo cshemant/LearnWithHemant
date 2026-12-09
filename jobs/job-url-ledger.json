@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:42:12+05:30",
+  "generated_at": "2026-12-09T09:21:54+05:30",
   "description": "Permanent ledger of every valid generated job URL. Do not replace this file with a smaller local snapshot.",
   "jobs": [
     {
@@ -5245,6 +5245,36 @@
       "archive_reason": "permanent_url_ledger"
     },
     {
+      "job": "Collaborate with software developers, data analysts, and other stakeholders to understand re",
+      "subtitle": "Digital India Corporation Careers / Central",
+      "eligible_for": "Graduate/12th route check age and post rules",
+      "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
+      "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
+      "verified_on": "08 Dec 2026",
+      "type": "Office",
+      "status": "Doubtful",
+      "status_label": "Doubtful",
+      "status_class": "caution",
+      "last_date_iso": "2026-12-17",
+      "last_date_display": "17-Dec-2026",
+      "official_link": "https://dic.gov.in/jobs/database-admin-4/",
+      "official_label": "Check",
+      "notification_link": "https://dic.gov.in/jobs/database-admin-4/",
+      "notification_label": "Notification",
+      "apply_link": "https://dic.gov.in/jobs/database-admin-4/",
+      "apply_label": "Check",
+      "state": "Central",
+      "agency": "Digital India Corporation Careers",
+      "match_score": 20,
+      "source": "auto_scanner",
+      "source_url": "https://dic.gov.in/careers/",
+      "first_seen_at": "2026-12-08",
+      "last_seen_at": "2026-12-08",
+      "slug": "collaborate-with-software-developers-data-analysts-and-other-stakeholders-to-understand-re",
+      "is_archived": false,
+      "detail_url": "/jobs/collaborate-with-software-developers-data-analysts-and-other-stakeholders-to-understand-re/"
+    },
+    {
       "job": "Please review the positions listed below and apply in the form given in this notification",
       "subtitle": "Digital India Corporation Careers / Central",
       "eligible_for": "Graduate/12th route check age and post rules",
@@ -5314,7 +5344,7 @@
       "eligible_for": "Graduate/12th route check age and post rules",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "07 Dec 2026",
+      "verified_on": "08 Dec 2026",
       "profile_tags": "B.Tech CSE",
       "type": "Office",
       "status": "Doubtful",
@@ -5334,7 +5364,7 @@
       "source_url": "https://www.ecil.co.in/jobopenings",
       "slug": "the-detailed-engineering-design-was-developed-from-a-conceptual-science-design",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-07",
+      "last_seen_at": "2026-12-08",
       "is_archived": false,
       "detail_url": "/jobs/the-detailed-engineering-design-was-developed-from-a-conceptual-science-design/"
     },
@@ -5344,7 +5374,7 @@
       "eligible_for": "Graduate/12th route check age and post rules",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "07 Dec 2026",
+      "verified_on": "08 Dec 2026",
       "profile_tags": "B.Tech CSE",
       "type": "Office",
       "status": "Doubtful",
@@ -5364,7 +5394,7 @@
       "source_url": "https://recruit-delhi.nielit.gov.in/",
       "slug": "instructions-for-filling-application-vacancies-to-be-filled-up-on-direct-recruitment-basis-f",
       "first_seen_at": "2026-08-04",
-      "last_seen_at": "2026-12-07",
+      "last_seen_at": "2026-12-08",
       "is_archived": false,
       "detail_url": "/jobs/instructions-for-filling-application-vacancies-to-be-filled-up-on-direct-recruitment-basis-f/"
     },
@@ -5396,7 +5426,9 @@
       "first_seen_at": "2026-08-07",
       "last_seen_at": "2026-12-07",
       "is_archived": false,
-      "detail_url": "/jobs/go-through-the-advertisement-of-respective-posts/"
+      "detail_url": "/jobs/go-through-the-advertisement-of-respective-posts/",
+      "missing_since": "2026-12-08",
+      "data_state": "carried_forward"
     },
     {
       "job": "Go through the advertisement of respective post/posts",
@@ -5426,7 +5458,9 @@
       "first_seen_at": "2026-08-07",
       "last_seen_at": "2026-12-07",
       "is_archived": false,
-      "detail_url": "/jobs/go-through-the-advertisement-of-respective-post-posts/"
+      "detail_url": "/jobs/go-through-the-advertisement-of-respective-post-posts/",
+      "missing_since": "2026-12-08",
+      "data_state": "carried_forward"
     },
     {
       "job": "Advertisement PDF",
@@ -5434,7 +5468,7 @@
       "eligible_for": "Graduate/12th route check age and post rules",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "07 Dec 2026",
+      "verified_on": "08 Dec 2026",
       "type": "Office",
       "status": "Doubtful",
       "status_label": "Doubtful",
@@ -5453,7 +5487,7 @@
       "source_url": "https://www.cdot.in/cdotweb/web/current_openings.php",
       "slug": "advertisement-pdf-2",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-07",
+      "last_seen_at": "2026-12-08",
       "is_archived": false,
       "detail_url": "/jobs/advertisement-pdf-2/"
     },
@@ -5463,7 +5497,7 @@
       "eligible_for": "Graduate/12th route check age and post rules",
       "fit_reason": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
       "why": "Watch: Potential CSE/IT role. Open the official notice and verify exact degree, age and experience requirements",
-      "verified_on": "07 Dec 2026",
+      "verified_on": "08 Dec 2026",
       "type": "Office",
       "status": "Doubtful",
       "status_label": "Doubtful",
@@ -5482,7 +5516,7 @@
       "source_url": "https://www.cdot.in/cdotweb/web/current_openings.php",
       "slug": "advertisement-pdf",
       "first_seen_at": "2026-08-07",
-      "last_seen_at": "2026-12-07",
+      "last_seen_at": "2026-12-08",
       "is_archived": false,
       "detail_url": "/jobs/advertisement-pdf/"
     }
