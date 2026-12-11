@@ -2,7 +2,7 @@
   "sources_total": 44,
   "sources_reached": 20,
   "sources_failed": 24,
-  "candidate_count": 824,
+  "candidate_count": 826,
   "source_results": [
     {
       "state": "Rajasthan",
@@ -247,9 +247,9 @@
       "agency": "Kerala PSC",
       "url": "https://www.keralapsc.gov.in/notifications",
       "landing_status": 200,
-      "detail_pages_fetched": 6,
+      "detail_pages_fetched": 8,
       "pdfs_fetched": 2,
-      "candidates": 13,
+      "candidates": 17,
       "errors": []
     },
     {
