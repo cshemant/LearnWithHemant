@@ -1,8 +1,8 @@
 {
   "sources_total": 44,
-  "sources_reached": 19,
-  "sources_failed": 25,
-  "candidate_count": 824,
+  "sources_reached": 17,
+  "sources_failed": 27,
+  "candidate_count": 462,
   "source_results": [
     {
       "state": "Rajasthan",
@@ -121,7 +121,7 @@
       "landing_status": 200,
       "detail_pages_fetched": 8,
       "pdfs_fetched": 0,
-      "candidates": 19,
+      "candidates": 17,
       "errors": []
     },
     {
@@ -238,11 +238,13 @@
       "state": "Tamil Nadu",
       "agency": "TNPSC",
       "url": "https://www.tnpsc.gov.in/English/Notification.aspx",
-      "landing_status": 200,
-      "detail_pages_fetched": 6,
-      "pdfs_fetched": 10,
-      "candidates": 411,
-      "errors": []
+      "landing_status": null,
+      "detail_pages_fetched": 0,
+      "pdfs_fetched": 0,
+      "candidates": 0,
+      "errors": [
+        "landing page unavailable (network error)"
+      ]
     },
     {
       "state": "Kerala",
@@ -258,11 +260,13 @@
       "state": "Odisha",
       "agency": "OPSC",
       "url": "https://www.opsc.gov.in/Public/OPSC/Default.aspx",
-      "landing_status": 200,
-      "detail_pages_fetched": 5,
+      "landing_status": null,
+      "detail_pages_fetched": 0,
       "pdfs_fetched": 0,
-      "candidates": 6,
-      "errors": []
+      "candidates": 0,
+      "errors": [
+        "landing page unavailable (network error)"
+      ]
     },
     {
       "state": "West Bengal",
