@@ -1,0 +1,1707 @@
+2026-12-20 13:11:45,848 INFO Institution directory: 1355 total known sites
+2026-12-20 13:11:46,709 INFO ROR University page 5: 1358 institutions known
+2026-12-20 13:11:47,848 INFO ROR College page 5: 1373 institutions known
+2026-12-20 13:11:48,926 INFO ROR Institute page 5: 1384 institutions known
+2026-12-20 13:11:49,974 INFO ROR University page 6: 1389 institutions known
+2026-12-20 13:11:51,120 INFO ROR College page 6: 1401 institutions known
+2026-12-20 13:11:52,175 INFO ROR Institute page 6: 1416 institutions known
+2026-12-20 13:11:53,274 INFO ROR University page 7: 1419 institutions known
+2026-12-20 13:11:54,440 INFO ROR College page 7: 1434 institutions known
+2026-12-20 13:11:55,477 INFO ROR Institute page 7: 1443 institutions known
+2026-12-20 13:11:57,003 INFO NPTEL Conferences: 14 upcoming conferences
+2026-12-20 13:11:57,247 INFO Poornima University: 1 upcoming conferences
+2026-12-20 13:11:57,290 INFO Poornima University: 1 upcoming conferences
+2026-12-20 13:11:59,163 INFO University of Engineering & Management: 1 upcoming conferences
+2026-12-20 13:12:00,087 INFO IIM Indore: 1 upcoming conferences
+2026-12-20 13:12:00,706 INFO IEEE Hyderabad Section: 3 upcoming conferences
+2026-12-20 13:12:01,932 INFO KIIT Deemed to be University: 5 upcoming conferences
+2026-12-20 13:12:04,881 INFO INFLIBNET INFYMEET: 3 upcoming conferences
+2026-12-20 13:12:07,747 WARNING Indian Institute of Technology Jodhpur: No public pages retrieved
+2026-12-20 13:12:08,073 INFO BITS Pilani: 1 upcoming conferences
+2026-12-20 13:12:10,639 WARNING BITS Pilani: HTTP Error 404: Not Found
+2026-12-20 13:12:10,702 WARNING Indian Institute of Technology Jodhpur: No public pages retrieved
+2026-12-20 13:12:11,801 WARNING IIT Jodhpur: No public pages retrieved
+2026-12-20 13:12:12,743 INFO BITS Pilani: 2 upcoming conferences
+2026-12-20 13:12:13,640 INFO Swami Keshvanand Institute of Technology: 1 upcoming conferences
+2026-12-20 13:12:16,816 INFO Arya College of Engineering: 1 upcoming conferences
+2026-12-20 13:12:19,546 INFO Manipal University Jaipur: 3 upcoming conferences
+2026-12-20 13:12:20,930 INFO Poornima Institute of Engineering and Technology: 3 upcoming conferences
+2026-12-20 13:12:22,339 INFO Academic Connect (public event discovery): 3 upcoming conferences
+2026-12-20 13:12:22,872 INFO IIT Hyderabad: 2 upcoming conferences
+2026-12-20 13:12:23,575 INFO Poornima University: 1 upcoming conferences
+2026-12-20 13:12:23,798 INFO Poornima University: 1 upcoming conferences
+2026-12-20 13:12:24,481 INFO University of Engineering and Management: no confidently parsed future events
+2026-12-20 13:12:24,481 INFO University of Engineering and Management: 0 upcoming conferences
+2026-12-20 13:12:25,715 INFO Poornima University: no confidently parsed future events
+2026-12-20 13:12:25,715 INFO Poornima University: 0 upcoming conferences
+2026-12-20 13:12:25,992 INFO Jaipuria School of Business: 1 upcoming conferences
+2026-12-20 13:12:26,728 INFO JK Lakshmipat University: 1 upcoming conferences
+2026-12-20 13:12:26,816 INFO Lloyd Business School: 1 upcoming conferences
+2026-12-20 13:12:27,029 INFO Vellore Institute of Technology: 1 upcoming conferences
+2026-12-20 13:12:27,036 INFO University of Engineering and Management: 1 upcoming conferences
+2026-12-20 13:12:27,221 INFO Poornima University: no confidently parsed future events
+2026-12-20 13:12:27,221 INFO Poornima University: 0 upcoming conferences
+2026-12-20 13:12:27,503 INFO NIT Rourkela: 1 upcoming conferences
+2026-12-20 13:12:28,132 INFO NIT Jamshedpur: no confidently parsed future events
+2026-12-20 13:12:28,132 INFO NIT Jamshedpur: 0 upcoming conferences
+2026-12-20 13:12:28,450 INFO IIT Bombay: 2 upcoming conferences
+2026-12-20 13:12:28,542 INFO IIT Delhi: 1 upcoming conferences
+2026-12-20 13:12:32,553 INFO IIT Kharagpur: 2 upcoming conferences
+2026-12-20 13:12:32,576 WARNING IIT Kanpur: No public pages retrieved
+2026-12-20 13:12:33,543 WARNING IIT Kharagpur: No public pages retrieved
+2026-12-20 13:12:33,574 WARNING Indian Institute of Technology Kanpur: No public pages retrieved
+2026-12-20 13:12:34,712 WARNING IIT Kharagpur: No public pages retrieved
+2026-12-20 13:12:34,859 INFO IIT Madras: no confidently parsed future events
+2026-12-20 13:12:34,859 INFO IIT Madras: 0 upcoming conferences
+2026-12-20 13:12:35,349 WARNING IIT Kharagpur: No public pages retrieved
+2026-12-20 13:12:35,759 WARNING IIT Kharagpur: No public pages retrieved
+2026-12-20 13:12:35,863 INFO IIT Kharagpur: 1 upcoming conferences
+2026-12-20 13:12:36,467 INFO IIT (BHU) Varanasi: 1 upcoming conferences
+2026-12-20 13:12:36,685 INFO Girijananda Chowdhury University: 1 upcoming conferences
+2026-12-20 13:12:37,638 INFO Gauhati University: 1 upcoming conferences
+2026-12-20 13:12:38,031 INFO Gauhati University: 1 upcoming conferences
+2026-12-20 13:12:38,323 INFO Indian Institute of Technology Guwahati: 1 upcoming conferences
+2026-12-20 13:12:38,975 INFO MITS School of Biotechnology: 1 upcoming conferences
+2026-12-20 13:12:38,993 INFO Federal Institute of Science and Technology: no confidently parsed future events
+2026-12-20 13:12:38,993 INFO Federal Institute of Science and Technology: 0 upcoming conferences
+2026-12-20 13:12:39,239 INFO Assam Don Bosco University: no confidently parsed future events
+2026-12-20 13:12:39,239 INFO Assam Don Bosco University: 0 upcoming conferences
+2026-12-20 13:12:39,606 INFO University of Calicut: 1 upcoming conferences
+2026-12-20 13:12:40,881 INFO Golaghat Engineering College: 1 upcoming conferences
+2026-12-20 13:12:41,194 INFO Kalinga Institute of Industrial Technology: 1 upcoming conferences
+2026-12-20 13:12:41,476 INFO Manipal University Jaipur: 4 upcoming conferences
+2026-12-20 13:12:41,502 INFO Vishwakarma University: 4 upcoming conferences
+2026-12-20 13:12:43,162 INFO St. Joseph's College of Commerce: 2 upcoming conferences
+2026-12-20 13:12:44,157 INFO KIIT: 1 upcoming conferences
+2026-12-20 13:12:48,686 INFO Amrita Vishwa Vidyapeetham: 1 upcoming conferences
+2026-12-20 13:12:51,832 INFO Vellore Institute of Technology: 1 upcoming conferences
+2026-12-20 13:12:58,001 INFO Conference Alerts India (discovery only): 1 upcoming conferences
+2026-12-20 13:13:01,525 WARNING Ravenshaw University: No public pages retrieved
+2026-12-20 13:13:02,710 INFO Symbiosis Skills and Professional University (Formerly Symbiosis Skill and Open University): no confidently parsed future events
+2026-12-20 13:13:02,710 INFO Symbiosis Skills and Professional University (Formerly Symbiosis Skill and Open University): 0 upcoming conferences
+2026-12-20 13:13:02,762 WARNING University of Engineering & Management: No public pages retrieved
+2026-12-20 13:13:04,308 INFO The Gandhiigram Rural Institute: 1 upcoming conferences
+2026-12-20 13:13:09,749 WARNING Mahaveer University: No public pages retrieved
+2026-12-20 13:13:16,734 INFO Sir J.J.School of Art, Architecture & Design, Mumbai: no confidently parsed future events
+2026-12-20 13:13:16,734 INFO Sir J.J.School of Art, Architecture & Design, Mumbai: 0 upcoming conferences
+2026-12-20 13:13:16,923 WARNING Gurucharan University: No public pages retrieved
+2026-12-20 13:13:17,895 INFO IIM Indore: 2 upcoming conferences
+2026-12-20 13:13:18,089 WARNING Veeranari Chakali Ilamma Women's University: No public pages retrieved
+2026-12-20 13:13:19,700 INFO National Law University and Judicial Academy: no confidently parsed future events
+2026-12-20 13:13:19,700 INFO National Law University and Judicial Academy: 0 upcoming conferences
+2026-12-20 13:13:20,123 INFO Tripura University: no confidently parsed future events
+2026-12-20 13:13:20,124 INFO Tripura University: 0 upcoming conferences
+2026-12-20 13:13:20,807 INFO BITS Pilani: 7 upcoming conferences
+2026-12-20 13:13:20,914 INFO Aditya University: no confidently parsed future events
+2026-12-20 13:13:20,914 INFO Aditya University: 0 upcoming conferences
+2026-12-20 13:13:24,315 WARNING Yenepoya: No public pages retrieved
+2026-12-20 13:13:24,634 INFO Vijaybhoomi University: no confidently parsed future events
+2026-12-20 13:13:24,634 INFO Vijaybhoomi University: 0 upcoming conferences
+2026-12-20 13:13:25,786 WARNING Madurai Kamraj University: No public pages retrieved
+2026-12-20 13:13:29,274 WARNING G.H.Raisoni University: No public pages retrieved
+2026-12-20 13:13:39,109 INFO Poornima University: no confidently parsed future events
+2026-12-20 13:13:39,109 INFO Poornima University: 0 upcoming conferences
+2026-12-20 13:13:40,819 INFO Eklavya University: no confidently parsed future events
+2026-12-20 13:13:40,820 INFO Eklavya University: 0 upcoming conferences
+2026-12-20 13:13:41,626 INFO Vishvakarma Skills University: no confidently parsed future events
+2026-12-20 13:13:41,627 INFO Vishvakarma Skills University: 0 upcoming conferences
+2026-12-20 13:13:41,965 INFO Gurukul Kangri Vidyapeeth: no confidently parsed future events
+2026-12-20 13:13:41,965 INFO Gurukul Kangri Vidyapeeth: 0 upcoming conferences
+2026-12-20 13:13:56,114 INFO Government Institute of Science, Chhatrapati Sambhajinagar: no confidently parsed future events
+2026-12-20 13:13:56,115 INFO Government Institute of Science, Chhatrapati Sambhajinagar: 0 upcoming conferences
+2026-12-20 13:13:56,134 INFO Madan Mohan Malaviya University of Technology: no confidently parsed future events
+2026-12-20 13:13:56,134 INFO Madan Mohan Malaviya University of Technology: 0 upcoming conferences
+2026-12-20 13:14:01,955 WARNING Institute of Chemical Technology: No public pages retrieved
+2026-12-20 13:14:04,154 WARNING University of Delhi: No public pages retrieved
+2026-12-20 13:14:10,930 INFO Marathwada Agricultural University: no confidently parsed future events
+2026-12-20 13:14:10,930 INFO Marathwada Agricultural University: 0 upcoming conferences
+2026-12-20 13:14:14,921 INFO St. Peter’s Institute of Higher Education and Research: no confidently parsed future events
+2026-12-20 13:14:14,922 INFO St. Peter’s Institute of Higher Education and Research: 0 upcoming conferences
+2026-12-20 13:14:15,190 INFO P.K. University: no confidently parsed future events
+2026-12-20 13:14:15,190 INFO P.K. University: 0 upcoming conferences
+2026-12-20 13:14:17,007 WARNING Sona Devi University: No public pages retrieved
+2026-12-20 13:14:26,853 INFO Dibrugarh University: no confidently parsed future events
+2026-12-20 13:14:26,853 INFO Dibrugarh University: 0 upcoming conferences
+2026-12-20 13:14:29,151 WARNING Bhagat Phool Singh Mahila Vishwavidyalaya: No public pages retrieved
+2026-12-20 13:14:31,677 INFO Balaji College of Pharmacy: no confidently parsed future events
+2026-12-20 13:14:31,678 INFO Balaji College of Pharmacy: 0 upcoming conferences
+2026-12-20 13:14:33,725 WARNING Koppal University: No public pages retrieved
+2026-12-20 13:14:49,641 WARNING International Institute for Population Sciences: No public pages retrieved
+2026-12-20 13:14:59,494 INFO LNCT Vidhyapeeth University: no confidently parsed future events
+2026-12-20 13:14:59,495 INFO LNCT Vidhyapeeth University: 0 upcoming conferences
+2026-12-20 13:15:04,670 INFO World University Of Design: no confidently parsed future events
+2026-12-20 13:15:04,749 INFO World University Of Design: 0 upcoming conferences
+2026-12-20 13:15:08,598 INFO Medhavi Skills University, Sikkim: no confidently parsed future events
+2026-12-20 13:15:08,599 INFO Medhavi Skills University, Sikkim: 0 upcoming conferences
+2026-12-20 13:15:10,028 INFO A.P.J. Abdul Kalam Technological University: no confidently parsed future events
+2026-12-20 13:15:10,029 INFO A.P.J. Abdul Kalam Technological University: 0 upcoming conferences
+2026-12-20 13:15:11,018 INFO Maharaja Agrasen University: no confidently parsed future events
+2026-12-20 13:15:11,018 INFO Maharaja Agrasen University: 0 upcoming conferences
+2026-12-20 13:15:13,924 WARNING Tamil Nadu Fisheries University: No public pages retrieved
+2026-12-20 13:15:15,464 INFO Gulbarga University: no confidently parsed future events
+2026-12-20 13:15:15,464 INFO Gulbarga University: 0 upcoming conferences
+2026-12-20 13:15:18,458 WARNING GSFC University: No public pages retrieved
+2026-12-20 13:15:18,766 INFO Guntur Medical College: no confidently parsed future events
+2026-12-20 13:15:18,766 INFO Guntur Medical College: 0 upcoming conferences
+2026-12-20 13:15:29,117 INFO Maharashtra State Skills University: no confidently parsed future events
+2026-12-20 13:15:29,117 INFO Maharashtra State Skills University: 0 upcoming conferences
+2026-12-20 13:15:30,307 INFO Amrita Vishwa Vidyapeetham: 5 upcoming conferences
+2026-12-20 13:15:34,645 INFO Chhatrapati Shahu Ji Maharaj University: no confidently parsed future events
+2026-12-20 13:15:34,645 INFO Chhatrapati Shahu Ji Maharaj University: 0 upcoming conferences
+2026-12-20 13:15:38,156 INFO Aryabhatta Knowledge University: no confidently parsed future events
+2026-12-20 13:15:38,157 INFO Aryabhatta Knowledge University: 0 upcoming conferences
+2026-12-20 13:15:39,802 INFO SRM University: 1 upcoming conferences
+2026-12-20 13:15:41,349 INFO KREA University: no confidently parsed future events
+2026-12-20 13:15:41,350 INFO KREA University: 0 upcoming conferences
+2026-12-20 13:15:41,947 WARNING Andhra Pradesh Fisheries University: No public pages retrieved
+2026-12-20 13:15:41,993 WARNING Deen Dayal Upadhyay Gorakhpur University: No public pages retrieved
+2026-12-20 13:15:43,459 INFO KLE Technological University: no confidently parsed future events
+2026-12-20 13:15:43,459 INFO KLE Technological University: 0 upcoming conferences
+2026-12-20 13:15:52,622 INFO University of Hyderabad: no confidently parsed future events
+2026-12-20 13:15:52,622 INFO University of Hyderabad: 0 upcoming conferences
+2026-12-20 13:15:52,702 INFO Dada Lakhmi Chand State University of Performing and Visual Arts (SUPVA): no confidently parsed future events
+2026-12-20 13:15:52,702 INFO Dada Lakhmi Chand State University of Performing and Visual Arts (SUPVA): 0 upcoming conferences
+2026-12-20 13:15:55,381 INFO DIT University: no confidently parsed future events
+2026-12-20 13:15:55,381 INFO DIT University: 0 upcoming conferences
+2026-12-20 13:15:59,407 INFO Xavier University, Digha Ghat: no confidently parsed future events
+2026-12-20 13:15:59,407 INFO Xavier University, Digha Ghat: 0 upcoming conferences
+2026-12-20 13:15:59,500 WARNING Adani University: No public pages retrieved
+2026-12-20 13:16:02,914 INFO Anjaneya University: no confidently parsed future events
+2026-12-20 13:16:02,915 INFO Anjaneya University: 0 upcoming conferences
+2026-12-20 13:16:05,977 INFO Maharshi Dayanand Saraswati University: no confidently parsed future events
+2026-12-20 13:16:05,978 INFO Maharshi Dayanand Saraswati University: 0 upcoming conferences
+2026-12-20 13:16:09,342 INFO Ras Bihari Bose Subharti university: no confidently parsed future events
+2026-12-20 13:16:09,343 INFO Ras Bihari Bose Subharti university: 0 upcoming conferences
+2026-12-20 13:16:16,702 INFO Sikkim University: no confidently parsed future events
+2026-12-20 13:16:16,702 INFO Sikkim University: 0 upcoming conferences
+2026-12-20 13:16:17,096 INFO Sibsagar University: no confidently parsed future events
+2026-12-20 13:16:17,096 INFO Sibsagar University: 0 upcoming conferences
+2026-12-20 13:16:19,120 INFO Career Point University: no confidently parsed future events
+2026-12-20 13:16:19,120 INFO Career Point University: 0 upcoming conferences
+2026-12-20 13:16:20,965 INFO University of Agricultural Sciences Banglore: no confidently parsed future events
+2026-12-20 13:16:20,965 INFO University of Agricultural Sciences Banglore: 0 upcoming conferences
+2026-12-20 13:16:23,042 INFO Shaheed Nandkumar Patel Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:16:23,042 INFO Shaheed Nandkumar Patel Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:16:24,010 INFO Sikkim Professional University (Formerly Vinayaka Missions Sikkim University): no confidently parsed future events
+2026-12-20 13:16:24,011 INFO Sikkim Professional University (Formerly Vinayaka Missions Sikkim University): 0 upcoming conferences
+2026-12-20 13:16:24,441 INFO Mahatma Gandhi College, Darbhanga: no confidently parsed future events
+2026-12-20 13:16:24,442 INFO Mahatma Gandhi College, Darbhanga: 0 upcoming conferences
+2026-12-20 13:16:27,266 INFO Maharahtra University of Health Sciences: no confidently parsed future events
+2026-12-20 13:16:27,267 INFO Maharahtra University of Health Sciences: 0 upcoming conferences
+2026-12-20 13:16:29,643 INFO Jagran Lakecity University: no confidently parsed future events
+2026-12-20 13:16:29,644 INFO Jagran Lakecity University: 0 upcoming conferences
+2026-12-20 13:16:30,161 INFO Swami Keshwanand Rajasthan Agricultural University: no confidently parsed future events
+2026-12-20 13:16:30,161 INFO Swami Keshwanand Rajasthan Agricultural University: 0 upcoming conferences
+2026-12-20 13:16:31,419 WARNING Rayat Bahra University: No public pages retrieved
+2026-12-20 13:16:33,189 WARNING India International University of Legal Education and Research: No public pages retrieved
+2026-12-20 13:16:33,306 WARNING Baba Farid University of Health Sciences: No public pages retrieved
+2026-12-20 13:16:39,112 WARNING Chinmaya Vishwavidyapeeth: No public pages retrieved
+2026-12-20 13:16:39,798 WARNING PDM University: No public pages retrieved
+2026-12-20 13:16:41,114 INFO Veer Bahadur Singh Purvanchal University: no confidently parsed future events
+2026-12-20 13:16:41,114 INFO Veer Bahadur Singh Purvanchal University: 0 upcoming conferences
+2026-12-20 13:16:42,922 INFO Dr. B.R. Ambedkar National Law University: no confidently parsed future events
+2026-12-20 13:16:42,922 INFO Dr. B.R. Ambedkar National Law University: 0 upcoming conferences
+2026-12-20 13:16:45,615 WARNING Sanskaram University: No public pages retrieved
+2026-12-20 13:16:47,044 WARNING Government Dental College & Research Institute: No public pages retrieved
+2026-12-20 13:16:49,806 INFO Maa Vindhyavasini University: no confidently parsed future events
+2026-12-20 13:16:49,807 INFO Maa Vindhyavasini University: 0 upcoming conferences
+2026-12-20 13:16:49,819 INFO Sampurnanand Sanskrit Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:16:49,819 INFO Sampurnanand Sanskrit Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:16:55,587 WARNING Kameshwar Singh Darbhanga Sanskrit Vishwavidyalaya: No public pages retrieved
+2026-12-20 13:17:01,421 WARNING Sri Venkateswaraa University: No public pages retrieved
+2026-12-20 13:17:04,746 INFO Central University of Odisha: no confidently parsed future events
+2026-12-20 13:17:04,746 INFO Central University of Odisha: 0 upcoming conferences
+2026-12-20 13:17:11,719 INFO IIHMR University: no confidently parsed future events
+2026-12-20 13:17:11,719 INFO IIHMR University: 0 upcoming conferences
+2026-12-20 13:17:11,988 INFO Homoeopathy University: no confidently parsed future events
+2026-12-20 13:17:11,988 INFO Homoeopathy University: 0 upcoming conferences
+2026-12-20 13:17:20,965 INFO All India Jat Heroes' Memorial College: no confidently parsed future events
+2026-12-20 13:17:20,965 INFO All India Jat Heroes' Memorial College: 0 upcoming conferences
+2026-12-20 13:17:27,497 INFO Rayat Bahra Professional University, Hoshiarpur: no confidently parsed future events
+2026-12-20 13:17:27,498 INFO Rayat Bahra Professional University, Hoshiarpur: 0 upcoming conferences
+2026-12-20 13:17:31,029 INFO Swami Rama Himalayan University: no confidently parsed future events
+2026-12-20 13:17:31,029 INFO Swami Rama Himalayan University: 0 upcoming conferences
+2026-12-20 13:17:32,980 INFO T. S. Mishra University: no confidently parsed future events
+2026-12-20 13:17:32,981 INFO T. S. Mishra University: 0 upcoming conferences
+2026-12-20 13:17:33,119 INFO Gati Shakti Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:17:33,120 INFO Gati Shakti Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:17:36,375 INFO St. Kabir Institute of Professional Studies: no confidently parsed future events
+2026-12-20 13:17:36,376 INFO St. Kabir Institute of Professional Studies: 0 upcoming conferences
+2026-12-20 13:17:36,521 WARNING Dnyan Prasad Global University (Formerly Dr. D.Y. Patil Dnyan Prasad): No public pages retrieved
+2026-12-20 13:17:42,574 INFO Poornaprajna Institute of Scientific Research: no confidently parsed future events
+2026-12-20 13:17:42,575 INFO Poornaprajna Institute of Scientific Research: 0 upcoming conferences
+2026-12-20 13:17:46,799 INFO Gandhinagar University: no confidently parsed future events
+2026-12-20 13:17:46,800 INFO Gandhinagar University: 0 upcoming conferences
+2026-12-20 13:17:47,437 INFO Tumkur University: no confidently parsed future events
+2026-12-20 13:17:47,437 INFO Tumkur University: 0 upcoming conferences
+2026-12-20 13:17:47,468 INFO The Institute of Chartered Financial Analysts of India University: no confidently parsed future events
+2026-12-20 13:17:47,468 INFO The Institute of Chartered Financial Analysts of India University: 0 upcoming conferences
+2026-12-20 13:17:51,706 INFO National Institute of Technical Teachers Training & Research (NITTTR): no confidently parsed future events
+2026-12-20 13:17:51,707 INFO National Institute of Technical Teachers Training & Research (NITTTR): 0 upcoming conferences
+2026-12-20 13:17:53,328 WARNING Indian Institute of Foreign Trade: No public pages retrieved
+2026-12-20 13:17:53,909 INFO Vishwakarma University: 1 upcoming conferences
+2026-12-20 13:17:54,645 INFO Jio Institute: no confidently parsed future events
+2026-12-20 13:17:54,646 INFO Jio Institute: 0 upcoming conferences
+2026-12-20 13:17:58,692 INFO Panjab University: no confidently parsed future events
+2026-12-20 13:17:58,692 INFO Panjab University: 0 upcoming conferences
+2026-12-20 13:17:59,675 INFO University of Agricultural Sciences Dharwad: no confidently parsed future events
+2026-12-20 13:17:59,676 INFO University of Agricultural Sciences Dharwad: 0 upcoming conferences
+2026-12-20 13:18:03,706 WARNING National Institute of Technical Teachers Training & Research (NITTTR): No public pages retrieved
+2026-12-20 13:18:04,119 INFO Shri Davara University: no confidently parsed future events
+2026-12-20 13:18:04,119 INFO Shri Davara University: 0 upcoming conferences
+2026-12-20 13:18:04,282 WARNING Shanmugha Arts Science Technology & Research Academy (SASTRA): No public pages retrieved
+2026-12-20 13:18:12,947 INFO Plastindia International University: no confidently parsed future events
+2026-12-20 13:18:12,948 INFO Plastindia International University: 0 upcoming conferences
+2026-12-20 13:18:23,167 INFO Tilak Maharashtra Vidyapeeth: no confidently parsed future events
+2026-12-20 13:18:23,167 INFO Tilak Maharashtra Vidyapeeth: 0 upcoming conferences
+2026-12-20 13:18:26,495 INFO Sri Padmavati Mahila Vishwavidyalayam: no confidently parsed future events
+2026-12-20 13:18:26,496 INFO Sri Padmavati Mahila Vishwavidyalayam: 0 upcoming conferences
+2026-12-20 13:18:26,517 WARNING Eternal University: No public pages retrieved
+2026-12-20 13:18:32,811 INFO Uttar Banga Krishi Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:18:32,811 INFO Uttar Banga Krishi Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:18:35,166 INFO Management Education & Research Institute: no confidently parsed future events
+2026-12-20 13:18:35,166 INFO Management Education & Research Institute: 0 upcoming conferences
+2026-12-20 13:18:39,486 INFO Vidyashilp University: no confidently parsed future events
+2026-12-20 13:18:39,487 INFO Vidyashilp University: 0 upcoming conferences
+2026-12-20 13:18:39,812 INFO Quantum University: no confidently parsed future events
+2026-12-20 13:18:39,814 INFO Quantum University: 0 upcoming conferences
+2026-12-20 13:18:54,431 INFO National Institute of Educational Planning and Administration (NIEPA): no confidently parsed future events
+2026-12-20 13:18:54,431 INFO National Institute of Educational Planning and Administration (NIEPA): 0 upcoming conferences
+2026-12-20 13:18:55,031 WARNING Sri Balaji University, Pune: No public pages retrieved
+2026-12-20 13:18:56,531 INFO Uttar Pradesh University of Medical Sciences: no confidently parsed future events
+2026-12-20 13:18:56,531 INFO Uttar Pradesh University of Medical Sciences: 0 upcoming conferences
+2026-12-20 13:18:58,759 INFO Guru Jambeshwar University of Science and Technology: no confidently parsed future events
+2026-12-20 13:18:58,760 INFO Guru Jambeshwar University of Science and Technology: 0 upcoming conferences
+2026-12-20 13:18:59,867 INFO Jaipuria Institute of Management: 9 upcoming conferences
+2026-12-20 13:19:06,914 INFO Gautam Buddha University: no confidently parsed future events
+2026-12-20 13:19:06,915 INFO Gautam Buddha University: 0 upcoming conferences
+2026-12-20 13:19:06,916 WARNING Dr K N Modi University: No public pages retrieved
+2026-12-20 13:19:08,749 INFO Mahakaushal University: no confidently parsed future events
+2026-12-20 13:19:08,750 INFO Mahakaushal University: 0 upcoming conferences
+2026-12-20 13:19:12,247 INFO Galgotias University: 1 upcoming conferences
+2026-12-20 13:19:15,301 INFO Chaitanya: no confidently parsed future events
+2026-12-20 13:19:15,301 INFO Chaitanya: 0 upcoming conferences
+2026-12-20 13:19:15,990 WARNING Indian Association for the Cultivation of Science (IACS): No public pages retrieved
+2026-12-20 13:19:16,630 INFO A.P.G. (Alakh Prakash Goyal) Shimla University: no confidently parsed future events
+2026-12-20 13:19:16,631 INFO A.P.G. (Alakh Prakash Goyal) Shimla University: 0 upcoming conferences
+2026-12-20 13:19:19,022 INFO Shree Sankaracharaya University of Sanskrit: no confidently parsed future events
+2026-12-20 13:19:19,022 INFO Shree Sankaracharaya University of Sanskrit: 0 upcoming conferences
+2026-12-20 13:19:21,466 INFO D.Y Patil Educational Society: no confidently parsed future events
+2026-12-20 13:19:21,467 INFO D.Y Patil Educational Society: 0 upcoming conferences
+2026-12-20 13:19:22,622 INFO Delhi Pharmaceutical Sciences & Research University: no confidently parsed future events
+2026-12-20 13:19:22,622 INFO Delhi Pharmaceutical Sciences & Research University: 0 upcoming conferences
+2026-12-20 13:19:27,400 INFO Audisankara (Deemed to be University): no confidently parsed future events
+2026-12-20 13:19:27,401 INFO Audisankara (Deemed to be University): 0 upcoming conferences
+2026-12-20 13:19:29,645 INFO Santosh University: no confidently parsed future events
+2026-12-20 13:19:29,645 INFO Santosh University: 0 upcoming conferences
+2026-12-20 13:19:37,310 INFO Manav Rachna University: no confidently parsed future events
+2026-12-20 13:19:37,310 INFO Manav Rachna University: 0 upcoming conferences
+2026-12-20 13:19:37,680 INFO Indrashil University: no confidently parsed future events
+2026-12-20 13:19:37,680 INFO Indrashil University: 0 upcoming conferences
+2026-12-20 13:19:40,282 INFO Dharma Samaj College: no confidently parsed future events
+2026-12-20 13:19:40,282 INFO Dharma Samaj College: 0 upcoming conferences
+2026-12-20 13:19:40,783 INFO Dr. Shyama Prasad Mukherjee University: no confidently parsed future events
+2026-12-20 13:19:40,783 INFO Dr. Shyama Prasad Mukherjee University: 0 upcoming conferences
+2026-12-20 13:19:43,108 WARNING Osmania University: No public pages retrieved
+2026-12-20 13:19:43,303 INFO Children's University: no confidently parsed future events
+2026-12-20 13:19:43,303 INFO Children's University: 0 upcoming conferences
+2026-12-20 13:19:50,995 WARNING Jayoti Vidyapeet Women's University: No public pages retrieved
+2026-12-20 13:19:54,127 INFO Anna University: no confidently parsed future events
+2026-12-20 13:19:54,127 INFO Anna University: 0 upcoming conferences
+2026-12-20 13:19:58,917 INFO University of Engineering and Management: 1 upcoming conferences
+2026-12-20 13:20:00,467 INFO Fatima College (Autonomous): no confidently parsed future events
+2026-12-20 13:20:00,468 INFO Fatima College (Autonomous): 0 upcoming conferences
+2026-12-20 13:20:04,185 WARNING Skipping broken line b'14f9   14ff   10300': Odd-length string
+2026-12-20 13:20:04,185 WARNING Skipping broken line b'1500   1517   10307': Odd-length string
+2026-12-20 13:20:04,185 WARNING Skipping broken line b'1518   151b   10320': Odd-length string
+2026-12-20 13:20:04,185 WARNING Skipping broken line b'151c   1572   1d300': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'1573   1574   1d538': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'1575   1578   1d53b': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'1579   157d   1d540': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'157f   1585   1d54a': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'1586   159f   1d552': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'15a0   15d3   1d5d4': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'15d4   15ff   1d756': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'1600   160d   1d782': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'160e   1617   1d7d8': Odd-length string
+2026-12-20 13:20:04,186 WARNING Skipping broken line b'1618   1621   1d7ec': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'1622   1685   1f030': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'1686   1694   1f0a0': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'1695   16a2   1f0b1': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'16a3   16b1   1f0c1': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'16b2   16c0   1f0d1': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'16c1   16c8   1f311': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'16c9   16ca   1f42d': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'16cd   16f0   1f600': Odd-length string
+2026-12-20 13:20:04,187 WARNING Skipping broken line b'16f1   16f7   1f625': Odd-length string
+2026-12-20 13:20:04,188 WARNING Skipping broken line b'16f8   16ff   1f62d': Odd-length string
+2026-12-20 13:20:04,188 WARNING Skipping broken line b'1700   170b   1f635': Odd-length string
+2026-12-20 13:20:04,188 WARNING Got invalid hex string: Odd-length string (b'1d546')
+2026-12-20 13:20:04,188 WARNING Got invalid hex string: Odd-length string (b'1f431')
+2026-12-20 13:20:04,188 WARNING Got invalid hex string: Odd-length string (b'1f435')
+2026-12-20 13:20:04,188 WARNING Got invalid hex string: Odd-length string (b'1f643')
+2026-12-20 13:20:04,214 INFO A.K.S. University: no confidently parsed future events
+2026-12-20 13:20:04,215 INFO A.K.S. University: 0 upcoming conferences
+2026-12-20 13:20:09,829 WARNING Institute of Liver and Biliary Sciences(ILBS): No public pages retrieved
+2026-12-20 13:20:11,219 INFO JSS University, Noida, Uttar Pradesh: no confidently parsed future events
+2026-12-20 13:20:11,219 INFO JSS University, Noida, Uttar Pradesh: 0 upcoming conferences
+2026-12-20 13:20:16,098 INFO Sri Venkateswara University: no confidently parsed future events
+2026-12-20 13:20:16,099 INFO Sri Venkateswara University: 0 upcoming conferences
+2026-12-20 13:20:18,334 WARNING Vesveswaraiah Technological University: No public pages retrieved
+2026-12-20 13:20:18,775 INFO J. C. Bose University of Science & Technology, YMCA: no confidently parsed future events
+2026-12-20 13:20:18,775 INFO J. C. Bose University of Science & Technology, YMCA: 0 upcoming conferences
+2026-12-20 13:20:19,644 INFO J.S. University: no confidently parsed future events
+2026-12-20 13:20:19,644 INFO J.S. University: 0 upcoming conferences
+2026-12-20 13:20:28,842 INFO Rani Channamma University: no confidently parsed future events
+2026-12-20 13:20:28,842 INFO Rani Channamma University: 0 upcoming conferences
+2026-12-20 13:20:28,895 INFO Mahapurusha Srimanta Sankaradeva Viswavidyalaya: no confidently parsed future events
+2026-12-20 13:20:28,895 INFO Mahapurusha Srimanta Sankaradeva Viswavidyalaya: 0 upcoming conferences
+2026-12-20 13:20:30,687 INFO Smt. Manjira Devi University: no confidently parsed future events
+2026-12-20 13:20:30,688 INFO Smt. Manjira Devi University: 0 upcoming conferences
+2026-12-20 13:20:31,252 INFO DES Pune University: no confidently parsed future events
+2026-12-20 13:20:31,253 INFO DES Pune University: 0 upcoming conferences
+2026-12-20 13:20:33,089 INFO South Asian University: no confidently parsed future events
+2026-12-20 13:20:33,089 INFO South Asian University: 0 upcoming conferences
+2026-12-20 13:20:33,180 WARNING Ignoring wrong pointing object 20 0 (offset 0)
+2026-12-20 13:20:33,180 WARNING Ignoring wrong pointing object 24 0 (offset 0)
+2026-12-20 13:20:33,180 WARNING Ignoring wrong pointing object 25 0 (offset 0)
+2026-12-20 13:20:35,869 INFO Our Lady of Grace Trust's St. Gonsalo Garcia College of Arts and Commerce: no confidently parsed future events
+2026-12-20 13:20:35,869 INFO Our Lady of Grace Trust's St. Gonsalo Garcia College of Arts and Commerce: 0 upcoming conferences
+2026-12-20 13:20:36,494 WARNING Krantivir Tatya Tope Vishwavidyalaya: No public pages retrieved
+2026-12-20 13:20:39,467 INFO Mandsaur University: no confidently parsed future events
+2026-12-20 13:20:39,468 INFO Mandsaur University: 0 upcoming conferences
+2026-12-20 13:20:40,038 INFO Gurugram University: 2 upcoming conferences
+2026-12-20 13:20:41,025 INFO The Global Open University: no confidently parsed future events
+2026-12-20 13:20:41,025 INFO The Global Open University: 0 upcoming conferences
+2026-12-20 13:20:47,244 INFO Veer Chandra Singh Garhwali Uttarakhand University of Horticulture & Forestry: no confidently parsed future events
+2026-12-20 13:20:47,244 INFO Veer Chandra Singh Garhwali Uttarakhand University of Horticulture & Forestry: 0 upcoming conferences
+2026-12-20 13:20:47,523 WARNING Vinoba Bhave University: No public pages retrieved
+2026-12-20 13:20:51,971 INFO Bharti Vishwavidyalay: no confidently parsed future events
+2026-12-20 13:20:51,971 INFO Bharti Vishwavidyalay: 0 upcoming conferences
+2026-12-20 13:20:53,009 INFO Santosh: no confidently parsed future events
+2026-12-20 13:20:53,009 INFO Santosh: 0 upcoming conferences
+2026-12-20 13:20:54,815 INFO J.E.C.R.C University: no confidently parsed future events
+2026-12-20 13:20:54,816 INFO J.E.C.R.C University: 0 upcoming conferences
+2026-12-20 13:20:56,706 WARNING Singhania University: No public pages retrieved
+2026-12-20 13:20:57,271 INFO Deccan College Postgraduate & Research Institute: no confidently parsed future events
+2026-12-20 13:20:57,272 INFO Deccan College Postgraduate & Research Institute: 0 upcoming conferences
+2026-12-20 13:21:06,123 INFO Central University of Himachal Pradesh: no confidently parsed future events
+2026-12-20 13:21:06,123 INFO Central University of Himachal Pradesh: 0 upcoming conferences
+2026-12-20 13:21:06,718 INFO Capital University: no confidently parsed future events
+2026-12-20 13:21:06,719 INFO Capital University: 0 upcoming conferences
+2026-12-20 13:21:07,459 INFO JK Lakshmipat University: no confidently parsed future events
+2026-12-20 13:21:07,460 INFO JK Lakshmipat University: 0 upcoming conferences
+2026-12-20 13:21:08,618 INFO Maharaja Surajmal Brij University: no confidently parsed future events
+2026-12-20 13:21:08,618 INFO Maharaja Surajmal Brij University: 0 upcoming conferences
+2026-12-20 13:21:11,304 INFO National Law Institute University: no confidently parsed future events
+2026-12-20 13:21:11,304 INFO National Law Institute University: 0 upcoming conferences
+2026-12-20 13:21:11,816 INFO Shivalik University: no confidently parsed future events
+2026-12-20 13:21:11,817 INFO Shivalik University: 0 upcoming conferences
+2026-12-20 13:21:14,184 INFO Pandit S N Shukla University: no confidently parsed future events
+2026-12-20 13:21:14,184 INFO Pandit S N Shukla University: 0 upcoming conferences
+2026-12-20 13:21:20,270 INFO YBN University: no confidently parsed future events
+2026-12-20 13:21:20,271 INFO YBN University: 0 upcoming conferences
+2026-12-20 13:21:26,861 WARNING Ignoring wrong pointing object 8 0 (offset 0)
+2026-12-20 13:21:26,861 WARNING Ignoring wrong pointing object 39 0 (offset 0)
+2026-12-20 13:21:26,862 WARNING Ignoring wrong pointing object 41 0 (offset 0)
+2026-12-20 13:21:26,862 WARNING Ignoring wrong pointing object 50 0 (offset 0)
+2026-12-20 13:21:27,019 INFO Bankura University: no confidently parsed future events
+2026-12-20 13:21:27,019 INFO Bankura University: 0 upcoming conferences
+2026-12-20 13:21:27,708 INFO Andhra Kesari University: no confidently parsed future events
+2026-12-20 13:21:27,708 INFO Andhra Kesari University: 0 upcoming conferences
+2026-12-20 13:21:28,305 INFO Bihar Sports University: no confidently parsed future events
+2026-12-20 13:21:28,305 INFO Bihar Sports University: 0 upcoming conferences
+2026-12-20 13:21:30,895 INFO North East Frontier Technical University: no confidently parsed future events
+2026-12-20 13:21:30,895 INFO North East Frontier Technical University: 0 upcoming conferences
+2026-12-20 13:21:31,198 INFO T.K.M Institute of Technology: no confidently parsed future events
+2026-12-20 13:21:31,198 INFO T.K.M Institute of Technology: 0 upcoming conferences
+2026-12-20 13:21:35,588 WARNING Sri Aurobindo Institute of Technology: No public pages retrieved
+2026-12-20 13:21:36,767 WARNING NIILM University: No public pages retrieved
+2026-12-20 13:21:38,089 INFO Sri Dev Suman Uttarakhand Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:21:38,089 INFO Sri Dev Suman Uttarakhand Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:21:42,372 INFO Karnataka Veterinary, Animal & Fisheries Science University: no confidently parsed future events
+2026-12-20 13:21:42,372 INFO Karnataka Veterinary, Animal & Fisheries Science University: 0 upcoming conferences
+2026-12-20 13:21:43,198 INFO Atal Medical and Research University(Formerly Himachal Pradesh University of Health Sciences): no confidently parsed future events
+2026-12-20 13:21:43,198 INFO Atal Medical and Research University(Formerly Himachal Pradesh University of Health Sciences): 0 upcoming conferences
+2026-12-20 13:21:45,149 INFO Krishna Institute of Pharmacy: no confidently parsed future events
+2026-12-20 13:21:45,149 INFO Krishna Institute of Pharmacy: 0 upcoming conferences
+2026-12-20 13:21:46,793 INFO M.V.N. University: no confidently parsed future events
+2026-12-20 13:21:46,793 INFO M.V.N. University: 0 upcoming conferences
+2026-12-20 13:21:47,253 INFO Goa Institute of Management: no confidently parsed future events
+2026-12-20 13:21:47,255 INFO Goa Institute of Management: 0 upcoming conferences
+2026-12-20 13:21:50,085 INFO University of North Bengal: no confidently parsed future events
+2026-12-20 13:21:50,085 INFO University of North Bengal: 0 upcoming conferences
+2026-12-20 13:21:50,169 INFO Arts, Commerce and Science College, Dharangaon: no confidently parsed future events
+2026-12-20 13:21:50,169 INFO Arts, Commerce and Science College, Dharangaon: 0 upcoming conferences
+2026-12-20 13:21:51,075 INFO Jaypee Institute of Information Technology: no confidently parsed future events
+2026-12-20 13:21:51,075 INFO Jaypee Institute of Information Technology: 0 upcoming conferences
+2026-12-20 13:21:51,418 WARNING The Global University: No public pages retrieved
+2026-12-20 13:21:52,150 INFO Alliance University: no confidently parsed future events
+2026-12-20 13:21:52,150 INFO Alliance University: 0 upcoming conferences
+2026-12-20 13:21:53,673 WARNING Jagat Guru Nanak Dev Punjab State Open University: No public pages retrieved
+2026-12-20 13:21:57,162 INFO Dhirubhai Ambani University (Formerly Dhirubhai Ambani Institute of Information and Communication Technology, Gandhinagar): 1 upcoming conferences
+2026-12-20 13:21:58,279 WARNING Malla Reddy Vishwavidyapeeth: No public pages retrieved
+2026-12-20 13:22:00,516 INFO Newman College: no confidently parsed future events
+2026-12-20 13:22:00,517 INFO Newman College: 0 upcoming conferences
+2026-12-20 13:22:06,186 INFO Manipur University of Culture: no confidently parsed future events
+2026-12-20 13:22:06,187 INFO Manipur University of Culture: 0 upcoming conferences
+2026-12-20 13:22:10,243 INFO Khangchendzonga State University (Formerly Sikkim State University): no confidently parsed future events
+2026-12-20 13:22:10,243 INFO Khangchendzonga State University (Formerly Sikkim State University): 0 upcoming conferences
+2026-12-20 13:22:11,022 INFO UPL University of Sustainable Technology: no confidently parsed future events
+2026-12-20 13:22:11,022 INFO UPL University of Sustainable Technology: 0 upcoming conferences
+2026-12-20 13:22:11,355 INFO Sri krishnadevaraya University: no confidently parsed future events
+2026-12-20 13:22:11,355 INFO Sri krishnadevaraya University: 0 upcoming conferences
+2026-12-20 13:22:12,777 INFO Indian Institute for Human Settlements (IIHS) Bengaluru and Kengeri (constituent unit): no confidently parsed future events
+2026-12-20 13:22:12,777 INFO Indian Institute for Human Settlements (IIHS) Bengaluru and Kengeri (constituent unit): 0 upcoming conferences
+2026-12-20 13:22:13,143 INFO G. S. University: no confidently parsed future events
+2026-12-20 13:22:13,143 INFO G. S. University: 0 upcoming conferences
+2026-12-20 13:22:16,525 INFO Madhabdev University: no confidently parsed future events
+2026-12-20 13:22:16,525 INFO Madhabdev University: 0 upcoming conferences
+2026-12-20 13:22:18,785 INFO Mangalayatan University: no confidently parsed future events
+2026-12-20 13:22:18,785 INFO Mangalayatan University: 0 upcoming conferences
+2026-12-20 13:22:20,526 INFO University of Agricultural Sciences, Mandya: no confidently parsed future events
+2026-12-20 13:22:20,526 INFO University of Agricultural Sciences, Mandya: 0 upcoming conferences
+2026-12-20 13:22:22,228 INFO Rajendra University: no confidently parsed future events
+2026-12-20 13:22:22,228 INFO Rajendra University: 0 upcoming conferences
+2026-12-20 13:22:24,515 INFO Rajiv Gandhi University of Health Science: no confidently parsed future events
+2026-12-20 13:22:24,515 INFO Rajiv Gandhi University of Health Science: 0 upcoming conferences
+2026-12-20 13:22:25,493 INFO Ganpat University: no confidently parsed future events
+2026-12-20 13:22:25,493 INFO Ganpat University: 0 upcoming conferences
+2026-12-20 13:22:28,191 INFO Indraprastha College for Women: no confidently parsed future events
+2026-12-20 13:22:28,192 INFO Indraprastha College for Women: 0 upcoming conferences
+2026-12-20 13:22:29,008 INFO Babu Dinesh Singh University: no confidently parsed future events
+2026-12-20 13:22:29,009 INFO Babu Dinesh Singh University: 0 upcoming conferences
+2026-12-20 13:22:29,078 INFO Shobhit Institute of Engineering & Technology: no confidently parsed future events
+2026-12-20 13:22:29,078 INFO Shobhit Institute of Engineering & Technology: 0 upcoming conferences
+2026-12-20 13:22:30,316 INFO Central University of Gujarat: no confidently parsed future events
+2026-12-20 13:22:30,317 INFO Central University of Gujarat: 0 upcoming conferences
+2026-12-20 13:22:34,593 INFO Ananda Mohan College: no confidently parsed future events
+2026-12-20 13:22:34,593 INFO Ananda Mohan College: 0 upcoming conferences
+2026-12-20 13:22:38,837 INFO Goa University: no confidently parsed future events
+2026-12-20 13:22:38,837 INFO Goa University: 0 upcoming conferences
+2026-12-20 13:22:40,526 WARNING Mizoram University: No public pages retrieved
+2026-12-20 13:22:41,185 INFO G.H. Raisoni Skill Tech University, Nagpur: no confidently parsed future events
+2026-12-20 13:22:41,186 INFO G.H. Raisoni Skill Tech University, Nagpur: 0 upcoming conferences
+2026-12-20 13:22:43,048 INFO Maharana Partap Horticultural University: no confidently parsed future events
+2026-12-20 13:22:43,048 INFO Maharana Partap Horticultural University: 0 upcoming conferences
+2026-12-20 13:22:47,581 WARNING Uttarakhand Open University: No public pages retrieved
+2026-12-20 13:22:49,617 INFO Al-Karim University: no confidently parsed future events
+2026-12-20 13:22:49,617 INFO Al-Karim University: 0 upcoming conferences
+2026-12-20 13:22:50,017 INFO Navsari Agriculture University: no confidently parsed future events
+2026-12-20 13:22:50,017 INFO Navsari Agriculture University: 0 upcoming conferences
+2026-12-20 13:22:50,077 WARNING Government Medical College: No public pages retrieved
+2026-12-20 13:22:52,296 INFO Chaudhary Charan Singh University: no confidently parsed future events
+2026-12-20 13:22:52,297 INFO Chaudhary Charan Singh University: 0 upcoming conferences
+2026-12-20 13:22:52,318 WARNING Jawaharlal Nehru Krishi Vishwavidyalaya: No public pages retrieved
+2026-12-20 13:22:56,976 WARNING North Lakhimpur University: No public pages retrieved
+2026-12-20 13:23:00,877 WARNING Ignoring wrong pointing object 12 0 (offset 0)
+2026-12-20 13:23:00,877 WARNING Ignoring wrong pointing object 18 0 (offset 0)
+2026-12-20 13:23:00,877 WARNING Ignoring wrong pointing object 31 0 (offset 0)
+2026-12-20 13:23:00,877 WARNING Ignoring wrong pointing object 34 0 (offset 0)
+2026-12-20 13:23:00,877 WARNING Ignoring wrong pointing object 53 0 (offset 0)
+2026-12-20 13:23:00,878 WARNING Ignoring wrong pointing object 55 0 (offset 0)
+2026-12-20 13:23:00,878 WARNING Ignoring wrong pointing object 61 0 (offset 0)
+2026-12-20 13:23:00,878 WARNING Ignoring wrong pointing object 63 0 (offset 0)
+2026-12-20 13:23:00,878 WARNING Ignoring wrong pointing object 65 0 (offset 0)
+2026-12-20 13:23:00,878 WARNING Ignoring wrong pointing object 67 0 (offset 0)
+2026-12-20 13:23:00,878 WARNING Ignoring wrong pointing object 78 0 (offset 0)
+2026-12-20 13:23:00,878 WARNING Ignoring wrong pointing object 86 0 (offset 0)
+2026-12-20 13:23:00,878 WARNING Ignoring wrong pointing object 91 0 (offset 0)
+2026-12-20 13:23:00,879 WARNING Ignoring wrong pointing object 93 0 (offset 0)
+2026-12-20 13:23:00,879 WARNING Ignoring wrong pointing object 95 0 (offset 0)
+2026-12-20 13:23:00,879 WARNING Ignoring wrong pointing object 97 0 (offset 0)
+2026-12-20 13:23:00,879 WARNING Ignoring wrong pointing object 102 0 (offset 0)
+2026-12-20 13:23:00,879 WARNING Ignoring wrong pointing object 104 0 (offset 0)
+2026-12-20 13:23:00,879 WARNING Ignoring wrong pointing object 106 0 (offset 0)
+2026-12-20 13:23:03,682 INFO Medi-Caps University: no confidently parsed future events
+2026-12-20 13:23:03,682 INFO Medi-Caps University: 0 upcoming conferences
+2026-12-20 13:23:10,077 INFO B.S. Abdur Rahman Institute of Science and Technology: no confidently parsed future events
+2026-12-20 13:23:10,077 INFO B.S. Abdur Rahman Institute of Science and Technology: 0 upcoming conferences
+2026-12-20 13:23:10,084 INFO T.M. Bhagalpur University: no confidently parsed future events
+2026-12-20 13:23:10,085 INFO T.M. Bhagalpur University: 0 upcoming conferences
+2026-12-20 13:23:11,922 INFO Jammu University: no confidently parsed future events
+2026-12-20 13:23:11,922 INFO Jammu University: 0 upcoming conferences
+2026-12-20 13:23:12,048 INFO ASBM University: no confidently parsed future events
+2026-12-20 13:23:12,048 INFO ASBM University: 0 upcoming conferences
+2026-12-20 13:23:15,252 INFO Noida International University: no confidently parsed future events
+2026-12-20 13:23:15,252 INFO Noida International University: 0 upcoming conferences
+2026-12-20 13:23:17,214 INFO Sikkim Skill University: no confidently parsed future events
+2026-12-20 13:23:17,215 INFO Sikkim Skill University: 0 upcoming conferences
+2026-12-20 13:23:18,886 INFO Sasurie College of Arts and Science: no confidently parsed future events
+2026-12-20 13:23:18,886 INFO Sasurie College of Arts and Science: 0 upcoming conferences
+2026-12-20 13:23:18,912 WARNING Raja Balwant Singh College: No public pages retrieved
+2026-12-20 13:23:33,067 INFO Mohanlal Sukhadia University: no confidently parsed future events
+2026-12-20 13:23:33,068 INFO Mohanlal Sukhadia University: 0 upcoming conferences
+2026-12-20 13:23:36,063 INFO Prestige University: no confidently parsed future events
+2026-12-20 13:23:36,063 INFO Prestige University: 0 upcoming conferences
+2026-12-20 13:23:36,629 INFO Krishna Institute of Engineering & Technology (KIET): 4 upcoming conferences
+2026-12-20 13:23:38,588 INFO Rajeev Institute of Technology: no confidently parsed future events
+2026-12-20 13:23:38,588 INFO Rajeev Institute of Technology: 0 upcoming conferences
+2026-12-20 13:23:38,668 WARNING National Council of Educational Research and Training (NCERT): No public pages retrieved
+2026-12-20 13:23:42,068 WARNING International Institute of Information Technology: No public pages retrieved
+2026-12-20 13:23:42,310 WARNING Sri Ramachandra Institute of Higher Education and Research: No public pages retrieved
+2026-12-20 13:23:42,460 INFO Hindi University: no confidently parsed future events
+2026-12-20 13:23:42,460 INFO Hindi University: 0 upcoming conferences
+2026-12-20 13:23:42,571 WARNING Sikkim Manipal University: No public pages retrieved
+2026-12-20 13:23:44,898 WARNING Karnavati University: No public pages retrieved
+2026-12-20 13:23:44,997 WARNING DBS Global University: No public pages retrieved
+2026-12-20 13:23:46,141 INFO NIMS University: no confidently parsed future events
+2026-12-20 13:23:46,141 INFO NIMS University: 0 upcoming conferences
+2026-12-20 13:23:46,398 INFO Puducherry Technological University: no confidently parsed future events
+2026-12-20 13:23:46,398 INFO Puducherry Technological University: 0 upcoming conferences
+2026-12-20 13:23:51,335 INFO Rajasthan University of Health Sciences: no confidently parsed future events
+2026-12-20 13:23:51,336 INFO Rajasthan University of Health Sciences: 0 upcoming conferences
+2026-12-20 13:23:55,563 INFO G. H. Raisoni International Skill Tech University, Pune: no confidently parsed future events
+2026-12-20 13:23:55,563 INFO G. H. Raisoni International Skill Tech University, Pune: 0 upcoming conferences
+2026-12-20 13:23:59,085 INFO Amala Institute of Medical Sciences: no confidently parsed future events
+2026-12-20 13:23:59,086 INFO Amala Institute of Medical Sciences: 0 upcoming conferences
+2026-12-20 13:24:02,611 INFO Shri Jagdish Prasad Jhabarmal Tibrewala University: no confidently parsed future events
+2026-12-20 13:24:02,612 INFO Shri Jagdish Prasad Jhabarmal Tibrewala University: 0 upcoming conferences
+2026-12-20 13:24:02,669 WARNING Institute of Medical Sciences: No public pages retrieved
+2026-12-20 13:24:03,025 INFO Dr. Rajendra Prasad National Law University: no confidently parsed future events
+2026-12-20 13:24:03,025 INFO Dr. Rajendra Prasad National Law University: 0 upcoming conferences
+2026-12-20 13:24:05,445 INFO Gopal Narayan Singh University: no confidently parsed future events
+2026-12-20 13:24:05,445 INFO Gopal Narayan Singh University: 0 upcoming conferences
+2026-12-20 13:24:06,537 INFO Choudhary Charan Singh Haryana Agricultural Univeersity: no confidently parsed future events
+2026-12-20 13:24:06,537 INFO Choudhary Charan Singh Haryana Agricultural Univeersity: 0 upcoming conferences
+2026-12-20 13:24:09,917 WARNING Kodagu University: No public pages retrieved
+2026-12-20 13:24:12,083 INFO Mahatma Gandhi University (MGU), Sikkim: no confidently parsed future events
+2026-12-20 13:24:12,083 INFO Mahatma Gandhi University (MGU), Sikkim: 0 upcoming conferences
+2026-12-20 13:24:12,393 INFO Silver Oak University: no confidently parsed future events
+2026-12-20 13:24:12,393 INFO Silver Oak University: 0 upcoming conferences
+2026-12-20 13:24:12,430 WARNING Lalit Narayan Mithila University: No public pages retrieved
+2026-12-20 13:24:17,919 WARNING Wildlife Institute of India: No public pages retrieved
+2026-12-20 13:24:19,429 INFO Tamilnadu Dr. Ambedkar Law University: no confidently parsed future events
+2026-12-20 13:24:19,430 INFO Tamilnadu Dr. Ambedkar Law University: 0 upcoming conferences
+2026-12-20 13:24:22,198 WARNING Tata Institute of Social Sciences: No public pages retrieved
+2026-12-20 13:24:23,372 INFO Kannada University: no confidently parsed future events
+2026-12-20 13:24:23,373 INFO Kannada University: 0 upcoming conferences
+2026-12-20 13:24:24,821 WARNING Ignoring wrong pointing object 18 0 (offset 0)
+2026-12-20 13:24:24,822 WARNING Ignoring wrong pointing object 53 0 (offset 0)
+2026-12-20 13:24:26,716 INFO Nilamber-Pitamber University: no confidently parsed future events
+2026-12-20 13:24:26,716 INFO Nilamber-Pitamber University: 0 upcoming conferences
+2026-12-20 13:24:27,880 WARNING Dr. B.R Ambedkar Open University: No public pages retrieved
+2026-12-20 13:24:28,106 INFO Visva Bharati: no confidently parsed future events
+2026-12-20 13:24:28,106 INFO Visva Bharati: 0 upcoming conferences
+2026-12-20 13:24:28,515 INFO Chennai Mathematical Institute: no confidently parsed future events
+2026-12-20 13:24:28,516 INFO Chennai Mathematical Institute: 0 upcoming conferences
+2026-12-20 13:24:28,802 WARNING Mind Power University: No public pages retrieved
+2026-12-20 13:24:29,349 WARNING Indian Veterinary Research Institute: No public pages retrieved
+2026-12-20 13:24:29,394 INFO Acropolis Institute of Law: no confidently parsed future events
+2026-12-20 13:24:29,395 INFO Acropolis Institute of Law: 0 upcoming conferences
+2026-12-20 13:24:30,896 INFO Sardar Patel University of Police, Security & Criminal Justice: no confidently parsed future events
+2026-12-20 13:24:30,896 INFO Sardar Patel University of Police, Security & Criminal Justice: 0 upcoming conferences
+2026-12-20 13:24:34,547 INFO Banki College: no confidently parsed future events
+2026-12-20 13:24:34,547 INFO Banki College: 0 upcoming conferences
+2026-12-20 13:24:41,517 INFO Jodhpur National University: no confidently parsed future events
+2026-12-20 13:24:41,518 INFO Jodhpur National University: 0 upcoming conferences
+2026-12-20 13:24:43,119 INFO Charuchandra College: no confidently parsed future events
+2026-12-20 13:24:43,120 INFO Charuchandra College: 0 upcoming conferences
+2026-12-20 13:24:45,166 INFO University of Design, Innovation and Technology: no confidently parsed future events
+2026-12-20 13:24:45,167 INFO University of Design, Innovation and Technology: 0 upcoming conferences
+2026-12-20 13:24:45,714 INFO Maharaja Agrasen Himalayan Garhwal University: no confidently parsed future events
+2026-12-20 13:24:45,714 INFO Maharaja Agrasen Himalayan Garhwal University: 0 upcoming conferences
+2026-12-20 13:24:48,516 INFO Pratap University: no confidently parsed future events
+2026-12-20 13:24:48,516 INFO Pratap University: 0 upcoming conferences
+2026-12-20 13:24:48,813 INFO Binod Bihari Mahto Koyalanchal University: no confidently parsed future events
+2026-12-20 13:24:48,813 INFO Binod Bihari Mahto Koyalanchal University: 0 upcoming conferences
+2026-12-20 13:24:55,139 WARNING Tamil Nadu Physical Education and Sports University: No public pages retrieved
+2026-12-20 13:24:57,568 INFO Manav Bharti University: no confidently parsed future events
+2026-12-20 13:24:57,568 INFO Manav Bharti University: 0 upcoming conferences
+2026-12-20 13:24:57,594 WARNING Barkatullaah University: No public pages retrieved
+2026-12-20 13:25:00,826 INFO Dr. Ram Manohar Lohia Institute of Medical Sciences: no confidently parsed future events
+2026-12-20 13:25:00,826 INFO Dr. Ram Manohar Lohia Institute of Medical Sciences: 0 upcoming conferences
+2026-12-20 13:25:01,091 INFO Cachar College: no confidently parsed future events
+2026-12-20 13:25:01,091 INFO Cachar College: 0 upcoming conferences
+2026-12-20 13:25:03,676 INFO Aliah University: no confidently parsed future events
+2026-12-20 13:25:03,677 INFO Aliah University: 0 upcoming conferences
+2026-12-20 13:25:06,855 INFO Makhanlal Chaturvedi National University of Journalism & Communication: no confidently parsed future events
+2026-12-20 13:25:06,857 INFO Makhanlal Chaturvedi National University of Journalism & Communication: 0 upcoming conferences
+2026-12-20 13:25:06,882 INFO Namrup College: no confidently parsed future events
+2026-12-20 13:25:06,882 INFO Namrup College: 0 upcoming conferences
+2026-12-20 13:25:11,678 INFO Sparsh Himalaya University: no confidently parsed future events
+2026-12-20 13:25:11,679 INFO Sparsh Himalaya University: 0 upcoming conferences
+2026-12-20 13:25:12,874 WARNING Maharashtra National Law University, Aurangabad: No public pages retrieved
+2026-12-20 13:25:14,992 INFO Mahatma Gandhi Chitrakoot Gramodaya Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:25:14,992 INFO Mahatma Gandhi Chitrakoot Gramodaya Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:25:15,772 INFO Hindustan Institute of Technology and Science (HITS): no confidently parsed future events
+2026-12-20 13:25:15,772 INFO Hindustan Institute of Technology and Science (HITS): 0 upcoming conferences
+2026-12-20 13:25:17,800 INFO Maharishi Markandeshwar University: no confidently parsed future events
+2026-12-20 13:25:17,800 INFO Maharishi Markandeshwar University: 0 upcoming conferences
+2026-12-20 13:25:18,131 WARNING Abasaheb Garware College: No public pages retrieved
+2026-12-20 13:25:18,152 INFO Sher-e-Kashmir University of Agricultural Science & Technology: no confidently parsed future events
+2026-12-20 13:25:18,152 INFO Sher-e-Kashmir University of Agricultural Science & Technology: 0 upcoming conferences
+2026-12-20 13:25:18,740 WARNING Indain Institute of Foreigen Trade: No public pages retrieved
+2026-12-20 13:25:18,981 WARNING Jadavpur University: No public pages retrieved
+2026-12-20 13:25:22,589 INFO Lovely Professional University: 2 upcoming conferences
+2026-12-20 13:25:23,657 INFO IMS Unison University: no confidently parsed future events
+2026-12-20 13:25:23,658 INFO IMS Unison University: 0 upcoming conferences
+2026-12-20 13:25:30,239 WARNING Maharishi University of Management and Technology: No public pages retrieved
+2026-12-20 13:25:31,349 WARNING Ignoring wrong pointing object 26 0 (offset 0)
+2026-12-20 13:25:31,353 WARNING Ignoring wrong pointing object 30 0 (offset 0)
+2026-12-20 13:25:31,353 WARNING Ignoring wrong pointing object 59 0 (offset 0)
+2026-12-20 13:25:35,634 INFO COER University: no confidently parsed future events
+2026-12-20 13:25:35,634 INFO COER University: 0 upcoming conferences
+2026-12-20 13:25:36,495 INFO Centurion University of Technology and Management: no confidently parsed future events
+2026-12-20 13:25:36,495 INFO Centurion University of Technology and Management: 0 upcoming conferences
+2026-12-20 13:25:37,360 INFO Vignan's Foundation for Science, Technology and Research: no confidently parsed future events
+2026-12-20 13:25:37,360 INFO Vignan's Foundation for Science, Technology and Research: 0 upcoming conferences
+2026-12-20 13:25:41,618 WARNING Dr. N.T.R. University of Health Sciences: No public pages retrieved
+2026-12-20 13:25:41,786 WARNING Kerala University: No public pages retrieved
+2026-12-20 13:25:49,209 INFO HRIT University: no confidently parsed future events
+2026-12-20 13:25:49,209 INFO HRIT University: 0 upcoming conferences
+2026-12-20 13:25:51,649 INFO Shaheed Bhagat Singh State University: no confidently parsed future events
+2026-12-20 13:25:51,651 INFO Shaheed Bhagat Singh State University: 0 upcoming conferences
+2026-12-20 13:25:51,653 INFO Spicer Adventist University: no confidently parsed future events
+2026-12-20 13:25:51,653 INFO Spicer Adventist University: 0 upcoming conferences
+2026-12-20 13:25:55,977 INFO Karnatak University: no confidently parsed future events
+2026-12-20 13:25:55,977 INFO Karnatak University: 0 upcoming conferences
+2026-12-20 13:25:58,478 WARNING Lakulish Yoga University: No public pages retrieved
+2026-12-20 13:25:58,484 INFO Bir Tikendrajit University: no confidently parsed future events
+2026-12-20 13:25:58,485 INFO Bir Tikendrajit University: 0 upcoming conferences
+2026-12-20 13:26:00,940 INFO Arka Jain University: no confidently parsed future events
+2026-12-20 13:26:00,941 INFO Arka Jain University: 0 upcoming conferences
+2026-12-20 13:26:03,331 WARNING Purnea University: No public pages retrieved
+2026-12-20 13:26:10,097 INFO Indian Institute of Management Shillong: 2 upcoming conferences
+2026-12-20 13:26:11,600 INFO Sri Sathya Sai Institute of Higher Learning: no confidently parsed future events
+2026-12-20 13:26:11,601 INFO Sri Sathya Sai Institute of Higher Learning: 0 upcoming conferences
+2026-12-20 13:26:16,321 INFO Dr. A.P.J. Abdul Kalam Technical University: no confidently parsed future events
+2026-12-20 13:26:16,322 INFO Dr. A.P.J. Abdul Kalam Technical University: 0 upcoming conferences
+2026-12-20 13:26:17,197 INFO IIS: no confidently parsed future events
+2026-12-20 13:26:17,197 INFO IIS: 0 upcoming conferences
+2026-12-20 13:26:17,436 WARNING Sri Balaji Vidyapeeth: No public pages retrieved
+2026-12-20 13:26:23,401 INFO Indian Statistical Institute: no confidently parsed future events
+2026-12-20 13:26:23,401 INFO Indian Statistical Institute: 0 upcoming conferences
+2026-12-20 13:26:24,253 WARNING Calcutta University: No public pages retrieved
+2026-12-20 13:26:26,375 INFO Dr. B.R. Ambedkar University: no confidently parsed future events
+2026-12-20 13:26:26,376 INFO Dr. B.R. Ambedkar University: 0 upcoming conferences
+2026-12-20 13:26:30,366 WARNING Mumbai University: No public pages retrieved
+2026-12-20 13:26:34,951 INFO Adichunchanagiri University: no confidently parsed future events
+2026-12-20 13:26:34,952 INFO Adichunchanagiri University: 0 upcoming conferences
+2026-12-20 13:26:35,668 INFO Rourkela Institute of Technology: no confidently parsed future events
+2026-12-20 13:26:35,670 INFO Rourkela Institute of Technology: 0 upcoming conferences
+2026-12-20 13:26:36,760 WARNING Kerala University of Health Sciences: No public pages retrieved
+2026-12-20 13:26:39,316 INFO Vivekananda Global University: no confidently parsed future events
+2026-12-20 13:26:39,316 INFO Vivekananda Global University: 0 upcoming conferences
+2026-12-20 13:26:40,180 INFO Kashi Naresh University: no confidently parsed future events
+2026-12-20 13:26:40,180 INFO Kashi Naresh University: 0 upcoming conferences
+2026-12-20 13:26:44,965 WARNING Central Sanskrit University: No public pages retrieved
+2026-12-20 13:26:46,098 INFO Gyanveer University: no confidently parsed future events
+2026-12-20 13:26:46,099 INFO Gyanveer University: 0 upcoming conferences
+2026-12-20 13:26:47,303 INFO Sri Konda Laxman Telangana State Horticultural University: no confidently parsed future events
+2026-12-20 13:26:47,304 INFO Sri Konda Laxman Telangana State Horticultural University: 0 upcoming conferences
+2026-12-20 13:26:47,782 INFO O.P. Jindal University: no confidently parsed future events
+2026-12-20 13:26:47,783 INFO O.P. Jindal University: 0 upcoming conferences
+2026-12-20 13:26:51,497 INFO Rama University: no confidently parsed future events
+2026-12-20 13:26:51,498 INFO Rama University: 0 upcoming conferences
+2026-12-20 13:26:54,726 INFO Manonmaniam Sundarnar University: no confidently parsed future events
+2026-12-20 13:26:54,726 INFO Manonmaniam Sundarnar University: 0 upcoming conferences
+2026-12-20 13:26:57,324 INFO Jawaharlal Nehru Architecture and Fine Arts University: no confidently parsed future events
+2026-12-20 13:26:57,325 INFO Jawaharlal Nehru Architecture and Fine Arts University: 0 upcoming conferences
+2026-12-20 13:26:58,688 INFO Shridhar University: no confidently parsed future events
+2026-12-20 13:26:58,689 INFO Shridhar University: 0 upcoming conferences
+2026-12-20 13:26:58,745 INFO International Management Institute: no confidently parsed future events
+2026-12-20 13:26:58,745 INFO International Management Institute: 0 upcoming conferences
+2026-12-20 13:26:58,796 WARNING Sardar Vallabh Bhai Patel University of Agriculture & Technology: No public pages retrieved
+2026-12-20 13:26:59,975 INFO Chennai Institute of Technology: no confidently parsed future events
+2026-12-20 13:26:59,975 INFO Chennai Institute of Technology: 0 upcoming conferences
+2026-12-20 13:27:02,168 WARNING Atal Bihari Bajpayee Vishwavidyalaya (Formerly Bilaspur Vishwavidyalaya): No public pages retrieved
+2026-12-20 13:27:06,082 INFO The Aryavart International University: no confidently parsed future events
+2026-12-20 13:27:06,082 INFO The Aryavart International University: 0 upcoming conferences
+2026-12-20 13:27:06,938 INFO K. N. University: no confidently parsed future events
+2026-12-20 13:27:06,938 INFO K. N. University: 0 upcoming conferences
+2026-12-20 13:27:13,593 INFO Thakur College of Engineering and Technology (TCET): no confidently parsed future events
+2026-12-20 13:27:13,593 INFO Thakur College of Engineering and Technology (TCET): 0 upcoming conferences
+2026-12-20 13:27:18,864 INFO MATS University: no confidently parsed future events
+2026-12-20 13:27:18,864 INFO MATS University: 0 upcoming conferences
+2026-12-20 13:27:22,713 INFO Sparsh Himalaya University: no confidently parsed future events
+2026-12-20 13:27:22,714 INFO Sparsh Himalaya University: 0 upcoming conferences
+2026-12-20 13:27:24,108 INFO Durga Soren University: no confidently parsed future events
+2026-12-20 13:27:24,108 INFO Durga Soren University: 0 upcoming conferences
+2026-12-20 13:27:28,474 INFO Diamond Harbour Women's University: no confidently parsed future events
+2026-12-20 13:27:28,474 INFO Diamond Harbour Women's University: 0 upcoming conferences
+2026-12-20 13:27:37,810 INFO COEP Technological University: no confidently parsed future events
+2026-12-20 13:27:37,811 INFO COEP Technological University: 0 upcoming conferences
+2026-12-20 13:27:41,861 INFO Sage University: 5 upcoming conferences
+2026-12-20 13:27:42,221 INFO Malwanchal University: no confidently parsed future events
+2026-12-20 13:27:42,221 INFO Malwanchal University: 0 upcoming conferences
+2026-12-20 13:27:49,006 WARNING Bharathiar University: No public pages retrieved
+2026-12-20 13:27:49,708 INFO Kalinga Institute of Industrial Technology: 1 upcoming conferences
+2026-12-20 13:27:56,889 INFO Chanakya University: no confidently parsed future events
+2026-12-20 13:27:56,890 INFO Chanakya University: 0 upcoming conferences
+2026-12-20 13:28:02,534 INFO Shree Guru Gobind Singh Tricentenary University: no confidently parsed future events
+2026-12-20 13:28:02,535 INFO Shree Guru Gobind Singh Tricentenary University: 0 upcoming conferences
+2026-12-20 13:28:06,602 INFO Krishnaguru Adhyatmik Visvavidyalaya: no confidently parsed future events
+2026-12-20 13:28:06,603 INFO Krishnaguru Adhyatmik Visvavidyalaya: 0 upcoming conferences
+2026-12-20 13:28:07,942 INFO National law School of India University: no confidently parsed future events
+2026-12-20 13:28:07,943 INFO National law School of India University: 0 upcoming conferences
+2026-12-20 13:28:11,713 INFO Maharishi Markandeshwar: no confidently parsed future events
+2026-12-20 13:28:11,713 INFO Maharishi Markandeshwar: 0 upcoming conferences
+2026-12-20 13:28:11,805 INFO Nistarini Women's College: no confidently parsed future events
+2026-12-20 13:28:11,805 INFO Nistarini Women's College: 0 upcoming conferences
+2026-12-20 13:28:11,916 WARNING Bhatkhande Sanskriti Vishwavidyalaya: No public pages retrieved
+2026-12-20 13:28:16,108 INFO Khongnangthaba University: no confidently parsed future events
+2026-12-20 13:28:16,109 INFO Khongnangthaba University: 0 upcoming conferences
+2026-12-20 13:28:18,379 WARNING Dr. B. R. Ambedkar University of Social Sciences: No public pages retrieved
+2026-12-20 13:28:24,226 INFO Sam Higginbottom University of Agriculture Technology and Sciences: no confidently parsed future events
+2026-12-20 13:28:24,226 INFO Sam Higginbottom University of Agriculture Technology and Sciences: 0 upcoming conferences
+2026-12-20 13:28:25,356 INFO Himalayan University: no confidently parsed future events
+2026-12-20 13:28:25,357 INFO Himalayan University: 0 upcoming conferences
+2026-12-20 13:28:25,609 INFO Maharaja Ranjit Singh Punjab Technical University: no confidently parsed future events
+2026-12-20 13:28:25,610 INFO Maharaja Ranjit Singh Punjab Technical University: 0 upcoming conferences
+2026-12-20 13:28:34,241 INFO Kedarnath Girdharilal Khatri Degree College: no confidently parsed future events
+2026-12-20 13:28:34,242 INFO Kedarnath Girdharilal Khatri Degree College: 0 upcoming conferences
+2026-12-20 13:28:35,080 INFO The Charutar Vidya Mandal(CVM) University: no confidently parsed future events
+2026-12-20 13:28:35,082 INFO The Charutar Vidya Mandal(CVM) University: 0 upcoming conferences
+2026-12-20 13:28:37,566 INFO Uluberia College: no confidently parsed future events
+2026-12-20 13:28:37,566 INFO Uluberia College: 0 upcoming conferences
+2026-12-20 13:28:40,802 WARNING Koneru Lakshmaiah Education Foundation: No public pages retrieved
+2026-12-20 13:28:44,827 INFO Jaipur National University: no confidently parsed future events
+2026-12-20 13:28:44,827 INFO Jaipur National University: 0 upcoming conferences
+2026-12-20 13:28:45,280 INFO National Dairy Research Institute: 1 upcoming conferences
+2026-12-20 13:28:45,280 WARNING Gondwana University: No public pages retrieved
+2026-12-20 13:28:49,860 INFO Tamil University: no confidently parsed future events
+2026-12-20 13:28:49,860 INFO Tamil University: 0 upcoming conferences
+2026-12-20 13:28:50,036 INFO Bidhannagar College: no confidently parsed future events
+2026-12-20 13:28:50,036 INFO Bidhannagar College: 0 upcoming conferences
+2026-12-20 13:28:51,030 WARNING Prestige Institute of Management and Research (PIMR): No public pages retrieved
+2026-12-20 13:28:51,683 WARNING Guru Gobind Singh Indraprastha Vishwavidyalaya: No public pages retrieved
+2026-12-20 13:29:02,573 INFO VELS Institute of Science Technology & Advanced Studies (VISTAS): no confidently parsed future events
+2026-12-20 13:29:02,573 INFO VELS Institute of Science Technology & Advanced Studies (VISTAS): 0 upcoming conferences
+2026-12-20 13:29:05,112 INFO Assam Don Bosco University: no confidently parsed future events
+2026-12-20 13:29:05,113 INFO Assam Don Bosco University: 0 upcoming conferences
+2026-12-20 13:29:06,150 INFO The University of North West Himalayas: no confidently parsed future events
+2026-12-20 13:29:06,151 INFO The University of North West Himalayas: 0 upcoming conferences
+2026-12-20 13:29:08,451 INFO Mewar University: no confidently parsed future events
+2026-12-20 13:29:08,451 INFO Mewar University: 0 upcoming conferences
+2026-12-20 13:29:12,141 INFO Rabindranath Tagore University: no confidently parsed future events
+2026-12-20 13:29:12,141 INFO Rabindranath Tagore University: 0 upcoming conferences
+2026-12-20 13:29:22,457 INFO I.K. Gujaral Punjab Technical University: no confidently parsed future events
+2026-12-20 13:29:22,457 INFO I.K. Gujaral Punjab Technical University: 0 upcoming conferences
+2026-12-20 13:29:25,297 INFO United Institute of Pharmacy: no confidently parsed future events
+2026-12-20 13:29:25,297 INFO United Institute of Pharmacy: 0 upcoming conferences
+2026-12-20 13:29:27,817 INFO Madhav Institute of Technology and Science: no confidently parsed future events
+2026-12-20 13:29:27,818 INFO Madhav Institute of Technology and Science: 0 upcoming conferences
+2026-12-20 13:29:34,563 INFO Rajiv Gandhi University: no confidently parsed future events
+2026-12-20 13:29:34,563 INFO Rajiv Gandhi University: 0 upcoming conferences
+2026-12-20 13:29:34,630 INFO K. K. Modi University: no confidently parsed future events
+2026-12-20 13:29:34,630 INFO K. K. Modi University: 0 upcoming conferences
+2026-12-20 13:29:38,607 INFO Techno India University: no confidently parsed future events
+2026-12-20 13:29:38,610 INFO Techno India University: 0 upcoming conferences
+2026-12-20 13:29:42,021 WARNING Biswa Bangla Biswabidyalay: No public pages retrieved
+2026-12-20 13:29:44,665 INFO Sanskriti University: no confidently parsed future events
+2026-12-20 13:29:44,666 INFO Sanskriti University: 0 upcoming conferences
+2026-12-20 13:29:57,348 WARNING Sri Venkateswara Institute of Medical Sciences: No public pages retrieved
+2026-12-20 13:29:58,753 INFO Jai Prakash University: no confidently parsed future events
+2026-12-20 13:29:58,754 INFO Jai Prakash University: 0 upcoming conferences
+2026-12-20 13:29:59,025 INFO Mohan Babu University: no confidently parsed future events
+2026-12-20 13:29:59,025 INFO Mohan Babu University: 0 upcoming conferences
+2026-12-20 13:30:03,278 INFO UKA Tarsadia University: no confidently parsed future events
+2026-12-20 13:30:03,278 INFO UKA Tarsadia University: 0 upcoming conferences
+2026-12-20 13:30:03,587 WARNING C. U. Shah University: No public pages retrieved
+2026-12-20 13:30:05,939 WARNING Indian Maritime University: No public pages retrieved
+2026-12-20 13:30:05,942 INFO Kuvempu University: no confidently parsed future events
+2026-12-20 13:30:05,950 INFO Kuvempu University: 0 upcoming conferences
+2026-12-20 13:30:09,022 WARNING Gujarat Biotechnology University: No public pages retrieved
+2026-12-20 13:30:09,687 INFO Plaksha University: no confidently parsed future events
+2026-12-20 13:30:09,688 INFO Plaksha University: 0 upcoming conferences
+2026-12-20 13:30:12,927 WARNING Jeppiaar University: No public pages retrieved
+2026-12-20 13:30:14,337 INFO BML Munjal University: no confidently parsed future events
+2026-12-20 13:30:14,337 INFO BML Munjal University: 0 upcoming conferences
+2026-12-20 13:30:17,198 INFO Chandragupt Institute of Management: no confidently parsed future events
+2026-12-20 13:30:17,198 INFO Chandragupt Institute of Management: 0 upcoming conferences
+2026-12-20 13:30:17,472 INFO Lala Lajpatrai College of Commerce & Economics: no confidently parsed future events
+2026-12-20 13:30:17,473 INFO Lala Lajpatrai College of Commerce & Economics: 0 upcoming conferences
+2026-12-20 13:30:19,817 INFO National Brain Research Centre: no confidently parsed future events
+2026-12-20 13:30:19,818 INFO National Brain Research Centre: 0 upcoming conferences
+2026-12-20 13:30:29,016 INFO Agriculture University: no confidently parsed future events
+2026-12-20 13:30:29,017 INFO Agriculture University: 0 upcoming conferences
+2026-12-20 13:30:29,880 INFO Shri Lal Bahadur Shastri National Sanskrit University: no confidently parsed future events
+2026-12-20 13:30:29,881 INFO Shri Lal Bahadur Shastri National Sanskrit University: 0 upcoming conferences
+2026-12-20 13:30:32,522 INFO Tamil Nadu Teacher Education University: no confidently parsed future events
+2026-12-20 13:30:32,522 INFO Tamil Nadu Teacher Education University: 0 upcoming conferences
+2026-12-20 13:30:33,967 INFO West Bengal University of Animal and Fishery Sciences: no confidently parsed future events
+2026-12-20 13:30:33,968 INFO West Bengal University of Animal and Fishery Sciences: 0 upcoming conferences
+2026-12-20 13:30:33,973 INFO Pandit Sundarlal Sharma (Open) University: no confidently parsed future events
+2026-12-20 13:30:33,974 INFO Pandit Sundarlal Sharma (Open) University: 0 upcoming conferences
+2026-12-20 13:30:34,687 WARNING Maharaja Sriram Chandra Bhanja Deo University(Earlier North Orissa University): No public pages retrieved
+2026-12-20 13:30:37,846 INFO Babasaheb Bhimrao Ambedkar Bihar University: no confidently parsed future events
+2026-12-20 13:30:37,846 INFO Babasaheb Bhimrao Ambedkar Bihar University: 0 upcoming conferences
+2026-12-20 13:30:38,321 INFO Desh Bhagat University: no confidently parsed future events
+2026-12-20 13:30:38,321 INFO Desh Bhagat University: 0 upcoming conferences
+2026-12-20 13:30:39,165 INFO City College, Kolkata: no confidently parsed future events
+2026-12-20 13:30:39,165 INFO City College, Kolkata: 0 upcoming conferences
+2026-12-20 13:30:47,801 INFO Madanapalle Institute of Technology & Science (MITS ): no confidently parsed future events
+2026-12-20 13:30:47,801 INFO Madanapalle Institute of Technology & Science (MITS ): 0 upcoming conferences
+2026-12-20 13:30:52,205 INFO Dr. D.Y. Patil Vidyapeeth: no confidently parsed future events
+2026-12-20 13:30:52,206 INFO Dr. D.Y. Patil Vidyapeeth: 0 upcoming conferences
+2026-12-20 13:30:53,804 INFO Punjab Institute of Medical Sciences: no confidently parsed future events
+2026-12-20 13:30:53,805 INFO Punjab Institute of Medical Sciences: 0 upcoming conferences
+2026-12-20 13:30:57,755 INFO Shri Guru Ram Rai University: no confidently parsed future events
+2026-12-20 13:30:57,755 INFO Shri Guru Ram Rai University: 0 upcoming conferences
+2026-12-20 13:30:57,852 INFO Vasireddy Venkatadri International Technological University: no confidently parsed future events
+2026-12-20 13:30:57,852 INFO Vasireddy Venkatadri International Technological University: 0 upcoming conferences
+2026-12-20 13:31:02,363 INFO CMR University: no confidently parsed future events
+2026-12-20 13:31:02,363 INFO CMR University: 0 upcoming conferences
+2026-12-20 13:31:03,162 INFO Karmaveer Bhaurao Patil University: no confidently parsed future events
+2026-12-20 13:31:03,162 INFO Karmaveer Bhaurao Patil University: 0 upcoming conferences
+2026-12-20 13:31:15,760 INFO Sri Venkateswara Vedic University: no confidently parsed future events
+2026-12-20 13:31:15,760 INFO Sri Venkateswara Vedic University: 0 upcoming conferences
+2026-12-20 13:31:15,897 INFO Seethalakshmi Ramaswami College: no confidently parsed future events
+2026-12-20 13:31:15,897 INFO Seethalakshmi Ramaswami College: 0 upcoming conferences
+2026-12-20 13:31:19,937 INFO Malla Reddy (MR): no confidently parsed future events
+2026-12-20 13:31:19,938 INFO Malla Reddy (MR): 0 upcoming conferences
+2026-12-20 13:31:22,975 INFO Shree Om University: no confidently parsed future events
+2026-12-20 13:31:22,975 INFO Shree Om University: 0 upcoming conferences
+2026-12-20 13:31:26,966 WARNING Rayalaseema University: No public pages retrieved
+2026-12-20 13:31:32,254 INFO Laxminarayan Innovation Technological (LIT) University: no confidently parsed future events
+2026-12-20 13:31:32,254 INFO Laxminarayan Innovation Technological (LIT) University: 0 upcoming conferences
+2026-12-20 13:31:32,530 INFO Hislop College: no confidently parsed future events
+2026-12-20 13:31:32,533 INFO Hislop College: 0 upcoming conferences
+2026-12-20 13:31:34,846 INFO ITM Skills University: no confidently parsed future events
+2026-12-20 13:31:34,847 INFO ITM Skills University: 0 upcoming conferences
+2026-12-20 13:31:38,361 INFO Mata Gujri University: no confidently parsed future events
+2026-12-20 13:31:38,361 INFO Mata Gujri University: 0 upcoming conferences
+2026-12-20 13:31:39,989 INFO IILM University: no confidently parsed future events
+2026-12-20 13:31:39,990 INFO IILM University: 0 upcoming conferences
+2026-12-20 13:31:40,977 WARNING Sri Devraj Urs Academy of Higher Education and Research: No public pages retrieved
+2026-12-20 13:31:41,020 WARNING Assam Rajiv Gandhi University of Co-operative Management: No public pages retrieved
+2026-12-20 13:31:41,608 INFO JSS Science & Technology University: no confidently parsed future events
+2026-12-20 13:31:41,609 INFO JSS Science & Technology University: 0 upcoming conferences
+2026-12-20 13:31:42,726 INFO IFTM University: no confidently parsed future events
+2026-12-20 13:31:42,726 INFO IFTM University: 0 upcoming conferences
+2026-12-20 13:31:49,030 WARNING Karnataka Samskrit University: No public pages retrieved
+2026-12-20 13:31:51,713 INFO Maharaja Bir Bikram University: no confidently parsed future events
+2026-12-20 13:31:51,713 INFO Maharaja Bir Bikram University: 0 upcoming conferences
+2026-12-20 13:31:52,220 INFO Rajiv Gandhi University of Knowledge Technology: no confidently parsed future events
+2026-12-20 13:31:52,221 INFO Rajiv Gandhi University of Knowledge Technology: 0 upcoming conferences
+2026-12-20 13:31:55,122 INFO Sai Nath University: no confidently parsed future events
+2026-12-20 13:31:55,123 INFO Sai Nath University: 0 upcoming conferences
+2026-12-20 13:31:55,760 WARNING Mysore University: No public pages retrieved
+2026-12-20 13:31:56,190 INFO Noble University: no confidently parsed future events
+2026-12-20 13:31:56,190 INFO Noble University: 0 upcoming conferences
+2026-12-20 13:31:58,826 INFO RIMT University: no confidently parsed future events
+2026-12-20 13:31:58,826 INFO RIMT University: 0 upcoming conferences
+2026-12-20 13:32:01,796 INFO Ashoka University: no confidently parsed future events
+2026-12-20 13:32:01,797 INFO Ashoka University: 0 upcoming conferences
+2026-12-20 13:32:03,235 WARNING Burdwan University: No public pages retrieved
+2026-12-20 13:32:05,125 WARNING Apeejay Stya University: No public pages retrieved
+2026-12-20 13:32:05,283 INFO Srimanta Sankaradeva University of Health Sciences: no confidently parsed future events
+2026-12-20 13:32:05,284 INFO Srimanta Sankaradeva University of Health Sciences: 0 upcoming conferences
+2026-12-20 13:32:05,309 INFO ITM University: 1 upcoming conferences
+2026-12-20 13:32:13,213 WARNING Lingaya's Vidyapeeth: No public pages retrieved
+2026-12-20 13:32:13,262 WARNING Sri Siddhartha Academy of Higher Education: No public pages retrieved
+2026-12-20 13:32:17,636 INFO Woxsen University: no confidently parsed future events
+2026-12-20 13:32:17,637 INFO Woxsen University: 0 upcoming conferences
+2026-12-20 13:32:17,688 INFO Santipur College: no confidently parsed future events
+2026-12-20 13:32:17,688 INFO Santipur College: 0 upcoming conferences
+2026-12-20 13:32:20,715 WARNING Datta Meghe Institute of Higher Education and Research: No public pages retrieved
+2026-12-20 13:32:22,225 INFO University of Petroleum and Energy Studies: no confidently parsed future events
+2026-12-20 13:32:22,225 INFO University of Petroleum and Energy Studies: 0 upcoming conferences
+2026-12-20 13:32:22,272 WARNING Bengaluru North University: No public pages retrieved
+2026-12-20 13:32:24,089 INFO P. P. Savani University: no confidently parsed future events
+2026-12-20 13:32:24,089 INFO P. P. Savani University: 0 upcoming conferences
+2026-12-20 13:32:36,584 INFO Kamdhenu University: no confidently parsed future events
+2026-12-20 13:32:36,584 INFO Kamdhenu University: 0 upcoming conferences
+2026-12-20 13:32:42,217 INFO Kashmir University: no confidently parsed future events
+2026-12-20 13:32:42,218 INFO Kashmir University: 0 upcoming conferences
+2026-12-20 13:32:43,196 INFO Akal University: no confidently parsed future events
+2026-12-20 13:32:43,196 INFO Akal University: 0 upcoming conferences
+2026-12-20 13:32:52,686 INFO Renaissance University: no confidently parsed future events
+2026-12-20 13:32:52,687 INFO Renaissance University: 0 upcoming conferences
+2026-12-20 13:33:02,875 INFO G. M. University: no confidently parsed future events
+2026-12-20 13:33:02,876 INFO G. M. University: 0 upcoming conferences
+2026-12-20 13:33:04,351 INFO RV University: 1 upcoming conferences
+2026-12-20 13:33:08,638 WARNING Jigyasa University ( Formerly name Himgiri Zee University): No public pages retrieved
+2026-12-20 13:33:10,858 INFO Acharya Nagarjuna University: no confidently parsed future events
+2026-12-20 13:33:10,858 INFO Acharya Nagarjuna University: 0 upcoming conferences
+2026-12-20 13:33:15,045 INFO Dadar Athornan Institute: no confidently parsed future events
+2026-12-20 13:33:15,045 INFO Dadar Athornan Institute: 0 upcoming conferences
+2026-12-20 13:33:21,080 INFO LNCT University: no confidently parsed future events
+2026-12-20 13:33:21,081 INFO LNCT University: 0 upcoming conferences
+2026-12-20 13:33:36,249 INFO The Indira Gandhi National Tribal University: no confidently parsed future events
+2026-12-20 13:33:36,249 INFO The Indira Gandhi National Tribal University: 0 upcoming conferences
+2026-12-20 13:33:36,250 WARNING Nalanda Open University: No public pages retrieved
+2026-12-20 13:33:43,862 INFO Karnavati University: no confidently parsed future events
+2026-12-20 13:33:43,862 INFO Karnavati University: 0 upcoming conferences
+2026-12-20 13:33:45,118 INFO Flame University: 1 upcoming conferences
+2026-12-20 13:33:51,909 INFO Apex university: no confidently parsed future events
+2026-12-20 13:33:51,909 INFO Apex university: 0 upcoming conferences
+2026-12-20 13:33:52,701 INFO Annamacharya University: no confidently parsed future events
+2026-12-20 13:33:52,702 INFO Annamacharya University: 0 upcoming conferences
+2026-12-20 13:33:54,817 WARNING Guru Ghasidas Vishwavidyalaya: No public pages retrieved
+2026-12-20 13:33:55,969 INFO Raghunathpur College: no confidently parsed future events
+2026-12-20 13:33:55,969 INFO Raghunathpur College: 0 upcoming conferences
+2026-12-20 13:34:02,959 INFO AURO University, Surat: no confidently parsed future events
+2026-12-20 13:34:02,959 INFO AURO University, Surat: 0 upcoming conferences
+2026-12-20 13:34:03,102 WARNING Sri Guru Ram Das University of Health Sciences: No public pages retrieved
+2026-12-20 13:34:04,145 WARNING Ignoring wrong pointing object 6 0 (offset 0)
+2026-12-20 13:34:04,145 WARNING Ignoring wrong pointing object 10 0 (offset 0)
+2026-12-20 13:34:04,145 WARNING Ignoring wrong pointing object 12 0 (offset 0)
+2026-12-20 13:34:04,146 WARNING Ignoring wrong pointing object 26 0 (offset 0)
+2026-12-20 13:34:04,146 WARNING Ignoring wrong pointing object 65 0 (offset 0)
+2026-12-20 13:34:04,146 WARNING Ignoring wrong pointing object 66 0 (offset 0)
+2026-12-20 13:34:05,577 INFO Pandit Deendayal Upadhyaya Shekhawati University: no confidently parsed future events
+2026-12-20 13:34:05,577 INFO Pandit Deendayal Upadhyaya Shekhawati University: 0 upcoming conferences
+2026-12-20 13:34:05,613 INFO Vivek University: no confidently parsed future events
+2026-12-20 13:34:05,613 INFO Vivek University: 0 upcoming conferences
+2026-12-20 13:34:06,924 INFO Saveetha Institute of Medical and Technical Sciences: no confidently parsed future events
+2026-12-20 13:34:06,925 INFO Saveetha Institute of Medical and Technical Sciences: 0 upcoming conferences
+2026-12-20 13:34:08,911 INFO Khallikote Unitary University: no confidently parsed future events
+2026-12-20 13:34:08,912 INFO Khallikote Unitary University: 0 upcoming conferences
+2026-12-20 13:34:10,516 INFO Chaudhary Bansi Lal University: no confidently parsed future events
+2026-12-20 13:34:10,517 INFO Chaudhary Bansi Lal University: 0 upcoming conferences
+2026-12-20 13:34:11,044 WARNING Kanyashree University: No public pages retrieved
+2026-12-20 13:34:11,737 WARNING Jangipur College: No public pages retrieved
+2026-12-20 13:34:15,060 WARNING Krantiguru Shyamji Krishna Verma Kachchh University: No public pages retrieved
+2026-12-20 13:34:15,173 INFO Camellia Institute of Technology: no confidently parsed future events
+2026-12-20 13:34:15,173 INFO Camellia Institute of Technology: 0 upcoming conferences
+2026-12-20 13:34:15,688 WARNING Awadesh Pratap Singh University: No public pages retrieved
+2026-12-20 13:34:21,045 INFO Assam Engineering Institute: no confidently parsed future events
+2026-12-20 13:34:21,045 INFO Assam Engineering Institute: 0 upcoming conferences
+2026-12-20 13:34:21,459 INFO Pragjyotish College: no confidently parsed future events
+2026-12-20 13:34:21,459 INFO Pragjyotish College: 0 upcoming conferences
+2026-12-20 13:34:24,413 INFO Harcourt Butler Technical University: no confidently parsed future events
+2026-12-20 13:34:24,414 INFO Harcourt Butler Technical University: 0 upcoming conferences
+2026-12-20 13:34:29,993 INFO Adesh University: no confidently parsed future events
+2026-12-20 13:34:29,994 INFO Adesh University: 0 upcoming conferences
+2026-12-20 13:34:31,201 INFO Maharishi Mahesh Yogi Vedic Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:34:31,201 INFO Maharishi Mahesh Yogi Vedic Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:34:32,373 INFO OPJS University: no confidently parsed future events
+2026-12-20 13:34:32,374 INFO OPJS University: 0 upcoming conferences
+2026-12-20 13:34:38,119 INFO Indira Gandhi University: no confidently parsed future events
+2026-12-20 13:34:38,119 INFO Indira Gandhi University: 0 upcoming conferences
+2026-12-20 13:34:38,259 WARNING Loyola College: No public pages retrieved
+2026-12-20 13:34:49,971 INFO Gujarat Vidyapith: no confidently parsed future events
+2026-12-20 13:34:49,971 INFO Gujarat Vidyapith: 0 upcoming conferences
+2026-12-20 13:34:50,212 INFO The Madura College: no confidently parsed future events
+2026-12-20 13:34:50,212 INFO The Madura College: 0 upcoming conferences
+2026-12-20 13:34:51,056 INFO Assam Down Town University: 1 upcoming conferences
+2026-12-20 13:34:51,086 INFO Montfort Social Institute: no confidently parsed future events
+2026-12-20 13:34:51,087 INFO Montfort Social Institute: 0 upcoming conferences
+2026-12-20 13:34:55,986 WARNING Fakir Mohan University: No public pages retrieved
+2026-12-20 13:34:59,762 INFO William Carey University: no confidently parsed future events
+2026-12-20 13:34:59,763 INFO William Carey University: 0 upcoming conferences
+2026-12-20 13:35:01,811 INFO Ahmedabad University: 2 upcoming conferences
+2026-12-20 13:35:04,635 INFO Noorul Islam Centre for Higher Education: no confidently parsed future events
+2026-12-20 13:35:04,635 INFO Noorul Islam Centre for Higher Education: 0 upcoming conferences
+2026-12-20 13:35:10,012 INFO Rajju Shroff Rofel University (RSRU): no confidently parsed future events
+2026-12-20 13:35:10,013 INFO Rajju Shroff Rofel University (RSRU): 0 upcoming conferences
+2026-12-20 13:35:14,088 INFO Bejoy Narayan Mahavidyalaya: no confidently parsed future events
+2026-12-20 13:35:14,088 INFO Bejoy Narayan Mahavidyalaya: 0 upcoming conferences
+2026-12-20 13:35:15,542 INFO Purnea University: no confidently parsed future events
+2026-12-20 13:35:15,542 INFO Purnea University: 0 upcoming conferences
+2026-12-20 13:35:16,978 INFO Manipal Academy of Higher Education: no confidently parsed future events
+2026-12-20 13:35:16,978 INFO Manipal Academy of Higher Education: 0 upcoming conferences
+2026-12-20 13:35:21,616 INFO Jain: no confidently parsed future events
+2026-12-20 13:35:21,616 INFO Jain: 0 upcoming conferences
+2026-12-20 13:35:35,639 INFO Sir Padmapat Singhania University: no confidently parsed future events
+2026-12-20 13:35:35,639 INFO Sir Padmapat Singhania University: 0 upcoming conferences
+2026-12-20 13:35:36,059 INFO Dev Bhoomi Uttarakhand University: no confidently parsed future events
+2026-12-20 13:35:36,059 INFO Dev Bhoomi Uttarakhand University: 0 upcoming conferences
+2026-12-20 13:35:51,216 INFO Narsee Monjee Institute of Management Studies: no confidently parsed future events
+2026-12-20 13:35:51,216 INFO Narsee Monjee Institute of Management Studies: 0 upcoming conferences
+2026-12-20 13:35:52,536 WARNING Swami Ramanand Teerth Marathwada University: No public pages retrieved
+2026-12-20 13:36:09,619 INFO Pravara Institute of Medical Sciences: no confidently parsed future events
+2026-12-20 13:36:09,619 INFO Pravara Institute of Medical Sciences: 0 upcoming conferences
+2026-12-20 13:36:09,985 INFO Publication: Conference Awards | Not stated | Not stated
+2026-12-20 13:36:10,290 INFO Publication: NATIONAL CONFERENCE ON Fostering Unified Transformative Pathways Towar | Journal (selected papers; announced) | Scopus (selected papers; organizer claim)
+2026-12-20 13:36:10,425 INFO Publication: International Conference on “Driving Innovation in Drug Discovery, Pha | Not stated | Not stated
+2026-12-20 13:36:10,542 INFO Publication: IRIFAS 2026 | The 2nd National Conference on Interdisciplinary Researc | Not stated | Not stated
+2026-12-20 13:36:10,832 INFO Publication: Conference Faculty of Science, Technology and Architecture (FoSTA) | Not stated | Not stated
+2026-12-20 13:36:10,989 INFO Publication: 34th Annual Conference of IAAVR | Not stated | Not stated
+2026-12-20 13:36:11,194 INFO Publication: IEEE International Conference on Emerging Materials, Measurement Techn | IEEE Xplore (planned) | Not stated
+2026-12-20 13:36:12,133 INFO Publication: International Conference on Education Quality (ICEQ 2027) | Taylor & Francis (planned) | Scopus (proposed)
+2026-12-20 13:36:12,299 INFO Publication: SSX-2027 | Decennial Conferenceof SSX-IndiaA Decade of Advancing Drug  | Not stated | Not stated
+2026-12-20 13:36:12,388 INFO Publication: ICNRM 2027 – International Conference on Natural Resource Management | Journal (announced); Proceedings (announced) | Scopus (organizer claim); Web of Science (organizer claim)
+2026-12-20 13:36:12,521 INFO Publication: Water Elixir Meet 2027 (WE Meet 2.0): An International Conference | Not stated | Not stated
+2026-12-20 13:36:13,042 INFO Publication: Conference Full Paper Template | Proceedings (planned) | Not stated
+2026-12-20 13:36:13,077 INFO Publication: Conference Chair, Convener & Organizing Secretary(s) | Journal (planned); Proceedings (planned) | Scopus (proposed); Web of Science (proposed)
+2026-12-20 13:36:13,133 INFO Publication: 1st International Conference on Sustainable Urban Futures (ICSUF 2027) | Journal (planned); Proceedings (planned) | Not stated
+2026-12-20 13:36:13,192 INFO Publication: 2nd International Conference on Advanced Scientific Computing and Mach | Not stated | Not stated
+2026-12-20 13:36:13,284 INFO Publication: 2027 IEEE International Conference on Intelligent, Resilient, and Sust | IEEE Xplore (planned) | Not stated
+2026-12-20 13:36:13,624 INFO Publication: PM27 International Conference on Powder Metallurgy & Particulate Mater | Proceedings (announced) | Scopus (organizer claim)
+2026-12-20 13:36:13,796 INFO Publication: METAMORPHOSIS 2027 TECHNICAL SYMPOSIUM | Not stated | Not stated
+2026-12-20 13:36:13,826 INFO Publication: Conference Management System | Not stated | Not stated
+2026-12-20 13:36:13,849 INFO Publication: International conference on Resilient Coasts: Ecosystem Services, Envi | Not stated | Not stated
+2026-12-20 13:36:13,876 INFO Publication: Jaipuria 14th International Youth Conference &#8211; Resilient Futures | Not stated | Not stated
+2026-12-20 13:36:13,882 INFO Publication: 2nd GLOBAL ASSAMESE CONVENTION 2027 | AdtU | Not stated | Not stated
+2026-12-20 13:36:14,463 INFO Publication: ANUBHUTI 2027: 3rd International Conference on Mental Health & Well-Be | Not stated | Not stated
+2026-12-20 13:36:14,495 INFO Publication: 7th International Conference on Heritage Management Education and Prac | Journal (selected papers; announced); Proceedings (announced) | Not stated
+2026-12-20 13:36:14,534 INFO Publication: International Conference on Intelligent Manufacturing and Sustainable  | Not stated | Not stated
+2026-12-20 13:36:14,607 INFO Publication: International Conference on Economics & Business 2027 | Proceedings (selected papers; announced) | Scopus (selected papers; organizer claim)
+2026-12-20 13:36:14,674 INFO Publication: Jaipuria Noida Announces the 4th International Conference, SEED 2027 | Not stated | Not stated
+2026-12-20 13:36:14,874 INFO Publication: International Conference 2027 | Not checked | Not checked
+2026-12-20 13:36:15,024 INFO Publication: 3rd International Conference on Applied Economics and Finance (ICAEF 2 | Not stated | Not stated
+2026-12-20 13:36:15,045 INFO Publication: INDIC 2027 Conference UEM | Journal (announced) | Scopus (organizer claim)
+2026-12-20 13:36:15,059 INFO Publication: National Conference of Psychology 2027: Bridging Theory and Practice | Not stated | Not stated
+2026-12-20 13:36:15,132 INFO Publication: International Conference 2027 | Not checked | Not checked
+2026-12-20 13:36:15,591 INFO Publication: Conference Secretariat | Proceedings (planned) | Scopus (organizer claim)
+2026-12-20 13:36:15,777 INFO Publication: IEEE 7th International Conference on VLSI Systems, Architecture, Techn | Not stated | Not stated
+2026-12-20 13:36:15,777 INFO Publication: IUTAM Symposium: New Horizons in Solid Mechanics: Multiscale Mechanics | Not checked | Not checked
+2026-12-20 13:36:15,778 INFO Publication: 6 International Conference on Numerical Methods in Multiphase Flow | Not checked | Not checked
+2026-12-20 13:36:16,450 INFO Publication: Global Symposium on Infrastructure for Atmanirbhar India (GSIA 2027) | Not stated | Not stated
+2026-12-20 13:36:16,454 INFO Publication: 2nd International Conference on Diamond and Emergent Materials – Scien | Not checked | Not checked
+2026-12-20 13:36:16,454 INFO Publication: Third International Conference on Advancements in Materials, Manufactu | Journal (announced); Proceedings (announced) | Not stated
+2026-12-20 13:36:16,561 INFO Publication: 21st National Conference on Interdependence, Integration & Co-creation | Not stated | Not stated
+2026-12-20 13:36:17,130 INFO Publication: 1st International Conference on AI in Healthcare (ICAIHC 2027) | Not checked | Not checked
+2026-12-20 13:36:17,256 INFO Publication: International Conference on Sustainable Energy, Automation, Mechatroni | IEEE Xplore (planned) | Not stated
+2026-12-20 13:36:17,294 INFO Publication: IUTAM Symposium on Environmental and Extreme Multiphase Flow | Not checked | Not checked
+2026-12-20 13:36:17,777 INFO Publication: Eleventh International Conference on Coastal and Port Engineering in D | Not checked | Not checked
+2026-12-20 13:36:18,304 INFO Publication: IIT Kharagpur Platinum Jubilee Conference on Advanced Materials and Ma | Not checked | Not checked
+2026-12-20 13:36:18,353 INFO Publication: International Conference on Blue Economy and Ocean Sustainability | Not checked | Not checked
+2026-12-20 13:36:18,408 INFO Publication: 2nd International Conference on Advances in Materials, Modeling, and A | Proceedings (announced) | Scopus (organizer claim)
+2026-12-20 13:36:21,258 INFO Publication: An International Conference on Climate Change and Epistemic Recovery:  | Not stated | Not stated
+2026-12-20 13:36:29,045 INFO Publication: International Conference on Additive Manufacturing & Characterization | Not checked | Not checked
+2026-12-20 13:36:29,538 INFO Details: NATIONAL CONFERENCE ON Fostering Unified Transformative Pathways  | checked | {}
+2026-12-20 13:36:29,583 INFO Details: Conference Awards | checked | {'Abstract': {'value': '2026-12-18', 'url': 'https://sageuniversity.in/sage_events/irifas-2026/', 'excerpt': 'Abstract Submission Deadline: 18 december 2026', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:31,214 INFO Details: Conference Full Paper Template | checked | {'Submission (type not stated)': {'value': '2026-11-30', 'url': 'https://www.iimshillong.ac.in/events-and-conferences/conferences/lead-2027', 'excerpt': 'Submission Deadline : | 30th November 2026', 'kind': 'Submission (type not stated)', 'extended': False}}
+2026-12-20 13:36:31,294 INFO Details: Conference Faculty of Science, Technology and Architecture (FoSTA | checked | {}
+2026-12-20 13:36:31,790 INFO Details: IEEE International Conference on Emerging Materials, Measurement  | checked | {}
+2026-12-20 13:36:31,977 INFO Details: 34th Annual Conference of IAAVR | checked | {}
+2026-12-20 13:36:32,055 INFO Details: 1st International Conference on Sustainable Urban Futures (ICSUF  | checked | {'Paper': {'value': '2027-01-25', 'url': 'https://icsuf2027.in/', 'excerpt': 'Revised Paper Submission | Submission of revised full papers incorporating reviewer feedback. | 25 January 2027', 'kind': 'Paper', 'extended': True}}
+2026-12-20 13:36:32,594 INFO Details: 2nd GLOBAL ASSAMESE CONVENTION 2027 | AdtU | checked | {}
+2026-12-20 13:36:32,803 INFO Details: International Conference on Economics & Business 2027 | checked | {'Paper': {'value': '2026-11-22', 'url': 'https://rvu.edu.in/events/international-conference-2027/', 'excerpt': 'Paper Submission Deadline | 22 November 2026 (23:59)', 'kind': 'Paper', 'extended': False}}
+2026-12-20 13:36:32,840 INFO Details: Water Elixir Meet 2027 (WE Meet 2.0): An International Conference | checked | {}
+2026-12-20 13:36:32,918 INFO Details: IRIFAS 2026 | The 2nd National Conference on Interdisciplinary Re | checked | {}
+2026-12-20 13:36:33,160 INFO Details: ICNRM 2027 – International Conference on Natural Resource Managem | checked | {}
+2026-12-20 13:36:33,306 INFO Details: 2027 IEEE International Conference on Intelligent, Resilient, and | checked | {'Paper': {'value': '2026-09-20', 'url': 'https://www.daiict.ac.in/events/7160', 'excerpt': 'Paper Submission: | 20 July – 20 September 2026', 'kind': 'Paper', 'extended': False}}
+2026-12-20 13:36:33,644 INFO Details: International Conference on Education Quality (ICEQ 2027) | checked | {'Paper': {'value': '2026-11-25', 'url': 'https://www.lpu.in/conferences/iceq/important-dates.php', 'excerpt': 'Last Date of Full Paper Submission | November 25, 2026', 'kind': 'Paper', 'extended': False}, 'Abstract': {'value': '2026-11-01', 'url': 'https://www.lpu.in/conferences/iceq/important-dates.php', 'excerpt': 'Last Date of Abstract Submission | November 1, 2026', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:33,981 INFO Details: SSX-2027 | Decennial Conferenceof SSX-IndiaA Decade of Advancing  | checked | {}
+2026-12-20 13:36:34,168 INFO Details: Global Symposium on Infrastructure for Atmanirbhar India (GSIA 20 | checked | {'Submission (type not stated)': {'value': '2026-11-01', 'url': 'https://www.bits-pilani.ac.in/wp-content/uploads/Updated-Brochure-A4-GSIA-latest.pdf', 'excerpt': 'Submission Deadline for Abstracts November 1, 2026', 'kind': 'Submission (type not stated)', 'extended': False}}
+2026-12-20 13:36:34,436 INFO Details: Conference Chair, Convener & Organizing Secretary(s) | checked | {'Paper': {'value': '2027-01-01', 'url': 'https://www.kiet.edu/TABPH2027/', 'excerpt': 'Paper Submission | 01 January 2027', 'kind': 'Paper', 'extended': False}}
+2026-12-20 13:36:34,515 INFO Details: Conference Management System | checked | {}
+2026-12-20 13:36:34,572 INFO Details: PM27 International Conference on Powder Metallurgy & Particulate  | checked | {'Paper': {'value': '2027-02-10', 'url': 'https://cce.iith.ac.in/PM27_Conference_Page.html', 'excerpt': 'Complete Paper Submission | Authors must submit the complete paper by | 10 February 2027', 'kind': 'Paper', 'extended': False}, 'Abstract': {'value': '2027-01-01', 'url': 'https://cce.iith.ac.in/PM27_Conference_Page.html', 'excerpt': 'Abstract Submission | 01 January 2027', 'kind': 'Abstract', 'extended': False}, 'Submission (type not stated)': {'value': '', 'kind': 'Submission (type not stated)', 'conflict': True, 'alternatives': [{'value': '2027-02-15', 'url': 'https://cce.iith.ac.in/PM27_Conference_Page.html', 'excerpt': 'Submission deadline: | 15 February 2027. Detailed product descriptions and photographs/figures must be submitted. PM parts must be on display to qualify.', 'kind': 'Submission (type not stated)', 'extended': False}, {'value': '2027-01-01', 'url': 'https://cce.iith.ac.in/PM27_Conference_Page.html', 'excerpt': 'Submission deadline: | 01 January 2027', 'kind': 'Submission (type not stated)', 'extended': False}]}}
+2026-12-20 13:36:34,813 INFO Details: 2nd International Conference on Advanced Scientific Computing and | checked | {'Paper': {'value': '2026-11-30', 'url': 'https://www.bits-pilani.ac.in/event/2nd-international-conference-on-advanced-scientific-computing-and-machine-learning-ascml-2027/', 'excerpt': 'Full Paper Submission Deadline (For publication in the Proceedings): | November 30, 2026', 'kind': 'Paper', 'extended': False}, 'Abstract': {'value': '2026-11-30', 'url': 'https://www.bits-pilani.ac.in/event/2nd-international-conference-on-advanced-scientific-computing-and-machine-learning-ascml-2027/', 'excerpt': 'Abstract Submission Deadline (for contributed talk/oral presentation): | November 30, 2026', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:34,896 INFO Details: METAMORPHOSIS 2027 TECHNICAL SYMPOSIUM | checked | {}
+2026-12-20 13:36:35,261 INFO Details: ANUBHUTI 2027: 3rd International Conference on Mental Health & We | checked | {}
+2026-12-20 13:36:35,305 INFO Details: International Conference 2027 | not_event_specific | {}
+2026-12-20 13:36:35,456 INFO Details: An International Conference on Climate Change and Epistemic Recov | checked | {'Abstract': {'value': '2026-10-01', 'url': 'https://www.bits-pilani.ac.in/event/an-international-conference-on-climate-change-and-epistemic-recovery-indigenous-pathways-ccer-ip-2027/', 'excerpt': 'Submission of Abstract: | 1st October, 2026', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:35,610 INFO Details: 7th International Conference on Heritage Management Education and | checked | {'Paper': {'value': '2025-12-31', 'url': 'https://ahduni.edu.in/all-events/7th-international-conference-on-heritage-management-education-and-practice/', 'excerpt': 'Full paper submission is optional. Registered participants who wish to get their full paper published in the June 2026 issue of the Journal of Heritage Management can submit it by December 31, 2025 (subject to the Journal’s separate peer review proce', 'kind': 'Paper', 'extended': False}, 'Abstract': {'value': '2026-12-20', 'url': 'https://ahduni.edu.in/all-events/7th-international-conference-on-heritage-management-education-and-practice/', 'excerpt': 'Abstract Submission Deadline | Sunday, December 20, 2026', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:35,822 INFO Details: International Conference on Intelligent Manufacturing and Sustain | checked | {'Submission (type not stated)': {'value': '2026-12-15', 'url': 'https://www.kiet.edu/icimsm27/dates/', 'excerpt': 'Extended Submission Deadline | 15 December 2026', 'kind': 'Submission (type not stated)', 'extended': True}}
+2026-12-20 13:36:36,175 INFO Details: Jaipuria 14th International Youth Conference &#8211; Resilient Fu | checked | {'Abstract': {'value': '2026-10-31', 'url': 'https://www.jaipuria.ac.in/event/jaipuria-14th-international-youth-conference/', 'excerpt': 'Last date for submission of abstract: October 31, 2026. Present at the 14th International Youth Conference.', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:36,414 INFO Details: International conference on Resilient Coasts: Ecosystem Services, | checked | {}
+2026-12-20 13:36:36,876 INFO Details: Jaipuria Noida Announces the 4th International Conference, SEED 2 | checked | {}
+2026-12-20 13:36:37,036 INFO Details: 2nd International Conference on Advances in Materials, Modeling,  | checked | {'Paper': {'value': '2027-02-28', 'url': 'https://www.amrita.edu/events/amma-sri/', 'excerpt': 'Full Paper Submission | February 28, 2027', 'kind': 'Paper', 'extended': False}, 'Abstract': {'value': '2027-01-10', 'url': 'https://www.amrita.edu/events/amma-sri/', 'excerpt': 'Abstract Submission | January 10, 2027', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:37,329 INFO Details: Third International Conference on Advancements in Materials, Manu | checked | {'Paper': {'value': '2027-02-15', 'url': 'https://www.amrita.edu/events/international-conference-on-advancements-in-materials-manufacturing-automation/', 'excerpt': 'Full Paper Submission | February 15, 2027', 'kind': 'Paper', 'extended': False}, 'Abstract': {'value': '2026-12-30', 'url': 'https://www.amrita.edu/events/international-conference-on-advancements-in-materials-manufacturing-automation/', 'excerpt': 'Abstract Submission | December 30, 2026', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:37,458 INFO Details: INDIC 2027 Conference UEM | checked | {'Paper': {'value': '2027-03-25', 'url': 'https://uem.edu.in/news-events/call-for-papers-indic-2027-1st-international-conference-on-indian-knowledge-systems-at-uem-jaipur/', 'excerpt': 'Full Paper Submission: 25 March 2027', 'kind': 'Paper', 'extended': False}, 'Abstract': {'value': '2027-01-20', 'url': 'https://uem.edu.in/news-events/call-for-papers-indic-2027-1st-international-conference-on-indian-knowledge-systems-at-uem-jaipur/', 'excerpt': 'Abstract Submission: 20 January 2027', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:38,093 INFO Details: Conference Secretariat | checked | {'Paper': {'value': '2027-01-31', 'url': 'https://www.kiet.edu/iceet27/', 'excerpt': 'Paper Submission Deadline | 31 January 2027', 'kind': 'Paper', 'extended': False}, 'Submission (type not stated)': {'value': '2027-01-31', 'url': 'https://www.kiet.edu/iceet27/', 'excerpt': 'Submission Deadline: | 31 January 2027.', 'kind': 'Submission (type not stated)', 'extended': False}}
+2026-12-20 13:36:38,165 INFO Details: International Conference 2027 | not_event_specific | {}
+2026-12-20 13:36:38,167 INFO Details: IUTAM Symposium: New Horizons in Solid Mechanics: Multiscale Mech | not_event_specific | {}
+2026-12-20 13:36:38,169 INFO Details: 6 International Conference on Numerical Methods in Multiphase Flo | not_event_specific | {}
+2026-12-20 13:36:38,242 INFO Details: 1st International Conference on AI in Healthcare (ICAIHC 2027) | not_event_specific | {}
+2026-12-20 13:36:38,242 INFO Details: 2nd International Conference on Diamond and Emergent Materials –  | not_event_specific | {}
+2026-12-20 13:36:38,272 INFO Details: IIT Kharagpur Platinum Jubilee Conference on Advanced Materials a | not_event_specific | {}
+2026-12-20 13:36:38,274 INFO Details: Eleventh International Conference on Coastal and Port Engineering | not_event_specific | {}
+2026-12-20 13:36:38,278 INFO Details: International Conference on Additive Manufacturing & Characteriza | not_event_specific | {}
+2026-12-20 13:36:38,696 INFO Details: IEEE 7th International Conference on VLSI Systems, Architecture,  | checked | {'Paper': {'value': '2027-07-31', 'url': 'https://www.amrita.edu/events/vlsi-sata/', 'excerpt': 'Deadline for Paper Submission | July 31, 2027', 'kind': 'Paper', 'extended': False}}
+2026-12-20 13:36:38,755 INFO Details: International Conference on Sustainable Energy, Automation, Mecha | checked | {'Paper': {'value': '2027-04-15', 'url': 'https://www.amrita.edu/events/icseams-2027/', 'excerpt': 'Paper Submission Deadline | April 15, 2027', 'kind': 'Paper', 'extended': False}}
+2026-12-20 13:36:38,983 INFO Details: IUTAM Symposium on Environmental and Extreme Multiphase Flow | unavailable | {}
+2026-12-20 13:36:39,673 INFO Details: International Conference on Blue Economy and Ocean Sustainability | unavailable | {}
+2026-12-20 13:36:39,709 INFO Details: 21st National Conference on Interdependence, Integration & Co-cre | checked | {}
+2026-12-20 13:36:39,730 INFO Details: International Conference on “Driving Innovation in Drug Discovery | checked | {'Abstract': {'value': '2026-12-08', 'url': 'https://www.galgotiasuniversity.edu.in/p/international-conference-on-driving-innovation-in-drug-discovery-pharmaceutical-education-and-research-for-better-healthcare', 'excerpt': 'Abstract Submission Deadline: 8 December 2026', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:39,928 INFO Details: 3rd International Conference on Applied Economics and Finance (IC | checked | {'Paper': {'value': '2027-02-05', 'url': 'https://www.bits-pilani.ac.in/icaef2027/', 'excerpt': 'Last Date for Full-Length Paper Submission | 05 February 2027', 'kind': 'Paper', 'extended': False}}
+2026-12-20 13:36:40,159 INFO Details: National Conference of Psychology 2027: Bridging Theory and Pract | checked | {'Abstract': {'value': '2026-12-31', 'url': 'https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice', 'excerpt': 'Abstract Submission deadline | 31st December, 2026', 'kind': 'Abstract', 'extended': False}}
+2026-12-20 13:36:40,705 INFO Published 105 upcoming conferences (432 successful sources, 134 newly parsed rows) to E:\LearnwithHemant\V189\scripts\conference_tracker\output
+2026-12-20 13:37:07,717 INFO Institution directory: 1443 total known sites
+2026-12-20 13:37:08,456 INFO ROR University page 8: 1444 institutions known
+2026-12-20 13:37:09,588 INFO ROR College page 8: 1463 institutions known
+2026-12-20 13:37:10,665 INFO ROR Institute page 8: 1477 institutions known
+2026-12-20 13:37:11,794 INFO ROR University page 9: 1477 institutions known
+2026-12-20 13:37:12,899 INFO ROR College page 9: 1495 institutions known
+2026-12-20 13:37:13,962 INFO ROR Institute page 9: 1514 institutions known
+2026-12-20 13:37:15,111 INFO ROR University page 10: 1514 institutions known
+2026-12-20 13:37:16,229 INFO ROR College page 10: 1532 institutions known
+2026-12-20 13:37:17,276 INFO ROR Institute page 10: 1543 institutions known
+2026-12-20 13:37:19,140 INFO NPTEL Conferences: 14 upcoming conferences
+2026-12-20 13:37:19,697 INFO Poornima University: 1 upcoming conferences
+2026-12-20 13:37:19,886 INFO Poornima University: 1 upcoming conferences
+2026-12-20 13:37:21,550 INFO University of Engineering & Management: 1 upcoming conferences
+2026-12-20 13:37:22,013 INFO IIM Indore: 1 upcoming conferences
+2026-12-20 13:37:22,051 INFO IEEE Hyderabad Section: 3 upcoming conferences
+2026-12-20 13:37:23,953 INFO KIIT Deemed to be University: 5 upcoming conferences
+2026-12-20 13:37:26,350 INFO INFLIBNET INFYMEET: 3 upcoming conferences
+2026-12-20 13:37:32,805 INFO BITS Pilani: 1 upcoming conferences
+2026-12-20 13:37:37,236 INFO BITS Pilani: 2 upcoming conferences
+2026-12-20 13:37:38,935 WARNING BITS Pilani: HTTP Error 404: Not Found
+2026-12-20 13:37:46,521 INFO Academic Connect (public event discovery): 3 upcoming conferences
+2026-12-20 13:37:51,065 WARNING Indian Institute of Technology Jodhpur: No public pages retrieved
+2026-12-20 13:37:52,375 INFO IIT Hyderabad: 2 upcoming conferences
+2026-12-20 13:37:53,009 INFO Swami Keshvanand Institute of Technology: 1 upcoming conferences
+2026-12-20 13:37:54,313 INFO Poornima University: no confidently parsed future events
+2026-12-20 13:37:54,313 INFO Poornima University: 0 upcoming conferences
+2026-12-20 13:37:55,467 INFO Arya College of Engineering: 1 upcoming conferences
+2026-12-20 13:37:55,975 INFO Manipal University Jaipur: 3 upcoming conferences
+2026-12-20 13:37:58,325 INFO Poornima Institute of Engineering and Technology: 3 upcoming conferences
+2026-12-20 13:37:58,551 WARNING IIT Jodhpur: No public pages retrieved
+2026-12-20 13:37:58,859 INFO Poornima University: 1 upcoming conferences
+2026-12-20 13:37:58,995 INFO Poornima University: 1 upcoming conferences
+2026-12-20 13:37:59,356 INFO JK Lakshmipat University: 1 upcoming conferences
+2026-12-20 13:38:00,490 INFO University of Engineering and Management: no confidently parsed future events
+2026-12-20 13:38:00,491 INFO University of Engineering and Management: 0 upcoming conferences
+2026-12-20 13:38:00,966 INFO Poornima University: no confidently parsed future events
+2026-12-20 13:38:00,967 INFO Poornima University: 0 upcoming conferences
+2026-12-20 13:38:01,033 INFO Jaipuria School of Business: 1 upcoming conferences
+2026-12-20 13:38:02,027 INFO Lloyd Business School: 1 upcoming conferences
+2026-12-20 13:38:02,291 INFO NIT Jamshedpur: no confidently parsed future events
+2026-12-20 13:38:02,292 INFO NIT Jamshedpur: 0 upcoming conferences
+2026-12-20 13:38:02,549 INFO University of Engineering and Management: 1 upcoming conferences
+2026-12-20 13:38:02,743 INFO NIT Rourkela: 1 upcoming conferences
+2026-12-20 13:38:03,226 INFO Vellore Institute of Technology: 1 upcoming conferences
+2026-12-20 13:38:03,947 INFO IIT Bombay: 2 upcoming conferences
+2026-12-20 13:38:04,460 INFO IIT Delhi: 1 upcoming conferences
+2026-12-20 13:38:04,729 INFO IIT Kharagpur: 1 upcoming conferences
+2026-12-20 13:38:04,732 INFO IIT Kharagpur: 2 upcoming conferences
+2026-12-20 13:38:06,407 INFO IIT Kharagpur: 1 upcoming conferences
+2026-12-20 13:38:07,328 INFO IIT Kharagpur: 2 upcoming conferences
+2026-12-20 13:38:07,893 WARNING Indian Institute of Technology Kanpur: No public pages retrieved
+2026-12-20 13:38:07,893 INFO IIT Kharagpur: 2 upcoming conferences
+2026-12-20 13:38:08,013 INFO IIT Kharagpur: 1 upcoming conferences
+2026-12-20 13:38:08,769 WARNING IIT Kanpur: No public pages retrieved
+2026-12-20 13:38:09,186 INFO IIT Madras: no confidently parsed future events
+2026-12-20 13:38:09,187 INFO IIT Madras: 0 upcoming conferences
+2026-12-20 13:38:10,525 INFO Girijananda Chowdhury University: 1 upcoming conferences
+2026-12-20 13:38:10,675 INFO Kalinga Institute of Industrial Technology: 1 upcoming conferences
+2026-12-20 13:38:10,741 INFO IIT (BHU) Varanasi: 1 upcoming conferences
+2026-12-20 13:38:11,763 INFO Gauhati University: 1 upcoming conferences
+2026-12-20 13:38:12,261 INFO Gauhati University: 1 upcoming conferences
+2026-12-20 13:38:12,320 INFO Indian Institute of Technology Guwahati: 1 upcoming conferences
+2026-12-20 13:38:13,171 INFO MITS School of Biotechnology: 1 upcoming conferences
+2026-12-20 13:38:13,214 INFO Federal Institute of Science and Technology: no confidently parsed future events
+2026-12-20 13:38:13,220 INFO Federal Institute of Science and Technology: 0 upcoming conferences
+2026-12-20 13:38:13,473 INFO Assam Don Bosco University: no confidently parsed future events
+2026-12-20 13:38:13,474 INFO Assam Don Bosco University: 0 upcoming conferences
+2026-12-20 13:38:13,751 INFO Vishwakarma University: 4 upcoming conferences
+2026-12-20 13:38:13,779 INFO University of Calicut: 1 upcoming conferences
+2026-12-20 13:38:16,020 INFO Golaghat Engineering College: 1 upcoming conferences
+2026-12-20 13:38:18,225 INFO KIIT: 1 upcoming conferences
+2026-12-20 13:38:18,283 INFO St. Joseph's College of Commerce: 2 upcoming conferences
+2026-12-20 13:38:18,500 INFO Amrita Vishwa Vidyapeetham: 1 upcoming conferences
+2026-12-20 13:38:18,582 WARNING Government Medical College: No public pages retrieved
+2026-12-20 13:38:19,243 WARNING Government Medical College: No public pages retrieved
+2026-12-20 13:38:21,148 INFO Conference Alerts India (discovery only): 1 upcoming conferences
+2026-12-20 13:38:22,293 WARNING Madras Medical College: No public pages retrieved
+2026-12-20 13:38:25,117 INFO Vellore Institute of Technology: 1 upcoming conferences
+2026-12-20 13:38:31,988 WARNING Government Medical College: No public pages retrieved
+2026-12-20 13:38:34,419 INFO Annai Velankanni College: no confidently parsed future events
+2026-12-20 13:38:34,419 INFO Annai Velankanni College: 0 upcoming conferences
+2026-12-20 13:38:34,575 WARNING Government Medical College: No public pages retrieved
+2026-12-20 13:38:34,644 WARNING Government Polytechnic College, Rajkot: No public pages retrieved
+2026-12-20 13:38:37,201 WARNING Indian Institute of Technology Jodhpur: No public pages retrieved
+2026-12-20 13:38:40,347 INFO Ramakrishna Mission Vivekananda Centenary College: no confidently parsed future events
+2026-12-20 13:38:40,348 INFO Ramakrishna Mission Vivekananda Centenary College: 0 upcoming conferences
+2026-12-20 13:38:41,059 WARNING Indian Institute of Dalit Studies: No public pages retrieved
+2026-12-20 13:38:44,427 INFO IIM Indore: 2 upcoming conferences
+2026-12-20 13:38:53,059 INFO Jawaharlal Nehru Medical College: no confidently parsed future events
+2026-12-20 13:38:53,076 INFO Jawaharlal Nehru Medical College: 0 upcoming conferences
+2026-12-20 13:39:02,125 INFO Manipal University Jaipur: 4 upcoming conferences
+2026-12-20 13:39:02,282 INFO Siddhartha Medical College: no confidently parsed future events
+2026-12-20 13:39:02,298 INFO Siddhartha Medical College: 0 upcoming conferences
+2026-12-20 13:39:02,712 WARNING National Institute of Ocean Technology: No public pages retrieved
+2026-12-20 13:39:04,725 WARNING Men-Tsee-Khang: No public pages retrieved
+2026-12-20 13:39:09,076 WARNING Government College Kodanchery: No public pages retrieved
+2026-12-20 13:39:18,731 INFO St. John's College, Palayamkottai: no confidently parsed future events
+2026-12-20 13:39:18,731 INFO St. John's College, Palayamkottai: 0 upcoming conferences
+2026-12-20 13:39:24,193 INFO Northern Institute of Pharmacy & Research: no confidently parsed future events
+2026-12-20 13:39:24,194 INFO Northern Institute of Pharmacy & Research: 0 upcoming conferences
+2026-12-20 13:39:28,646 INFO BITS Pilani: 7 upcoming conferences
+2026-12-20 13:39:29,009 INFO National Institute of Open Schooling: no confidently parsed future events
+2026-12-20 13:39:29,010 INFO National Institute of Open Schooling: 0 upcoming conferences
+2026-12-20 13:39:38,131 INFO Indian Institute of Plantation Management: no confidently parsed future events
+2026-12-20 13:39:38,131 INFO Indian Institute of Plantation Management: 0 upcoming conferences
+2026-12-20 13:39:40,397 WARNING Mahindra United World College India: No public pages retrieved
+2026-12-20 13:39:42,761 INFO Mahatma Gandhi Institute of Technology: no confidently parsed future events
+2026-12-20 13:39:42,762 INFO Mahatma Gandhi Institute of Technology: 0 upcoming conferences
+2026-12-20 13:39:42,791 WARNING Government Medical College: No public pages retrieved
+2026-12-20 13:39:46,359 INFO Maharani Laxmi Bai Medical College: no confidently parsed future events
+2026-12-20 13:39:46,360 INFO Maharani Laxmi Bai Medical College: 0 upcoming conferences
+2026-12-20 13:39:46,362 WARNING St. Joseph's College: No public pages retrieved
+2026-12-20 13:39:52,881 WARNING Goa Medical College: No public pages retrieved
+2026-12-20 13:39:53,301 WARNING Mudra Institute of Communications Ahmedabad: No public pages retrieved
+2026-12-20 13:39:53,444 INFO Kanhai Lal Sahu College, Nawada: no confidently parsed future events
+2026-12-20 13:39:53,445 INFO Kanhai Lal Sahu College, Nawada: 0 upcoming conferences
+2026-12-20 13:39:58,059 INFO Indian Institute of Management Amritsar: no confidently parsed future events
+2026-12-20 13:39:58,060 INFO Indian Institute of Management Amritsar: 0 upcoming conferences
+2026-12-20 13:39:59,827 WARNING Alwar Pharmacy College: No public pages retrieved
+2026-12-20 13:40:00,414 INFO Indian Institute of Management Kashipur: no confidently parsed future events
+2026-12-20 13:40:00,417 INFO Indian Institute of Management Kashipur: 0 upcoming conferences
+2026-12-20 13:40:03,441 INFO Srinath University: no confidently parsed future events
+2026-12-20 13:40:03,441 INFO Srinath University: 0 upcoming conferences
+2026-12-20 13:40:03,522 INFO Great Lakes Institute of Management: no confidently parsed future events
+2026-12-20 13:40:03,523 INFO Great Lakes Institute of Management: 0 upcoming conferences
+2026-12-20 13:40:05,102 INFO International Institute of Management Studies: no confidently parsed future events
+2026-12-20 13:40:05,103 INFO International Institute of Management Studies: 0 upcoming conferences
+2026-12-20 13:40:12,802 INFO SVS Medical College: no confidently parsed future events
+2026-12-20 13:40:12,802 INFO SVS Medical College: 0 upcoming conferences
+2026-12-20 13:40:15,473 INFO Sant Gahira Guru Vishwavidyalaya (formerly Sarguja University): no confidently parsed future events
+2026-12-20 13:40:15,474 INFO Sant Gahira Guru Vishwavidyalaya (formerly Sarguja University): 0 upcoming conferences
+2026-12-20 13:40:15,956 WARNING Jeppiaar Engineering College: No public pages retrieved
+2026-12-20 13:40:16,155 INFO Madhav Institute of Technology & Science: 2 upcoming conferences
+2026-12-20 13:40:17,826 INFO Sanjay Ghodawat Institute: no confidently parsed future events
+2026-12-20 13:40:17,827 INFO Sanjay Ghodawat Institute: 0 upcoming conferences
+2026-12-20 13:40:17,845 WARNING Jharkhand State Open University: No public pages retrieved
+2026-12-20 13:40:18,320 INFO Sri Karan Narendra Agriculture University: no confidently parsed future events
+2026-12-20 13:40:18,320 INFO Sri Karan Narendra Agriculture University: 0 upcoming conferences
+2026-12-20 13:40:18,720 INFO Vallabhbhai Patel Chest Institute: no confidently parsed future events
+2026-12-20 13:40:18,721 INFO Vallabhbhai Patel Chest Institute: 0 upcoming conferences
+2026-12-20 13:40:24,783 WARNING IIMT University: No public pages retrieved
+2026-12-20 13:40:25,712 INFO Tamilnadu National Law University: no confidently parsed future events
+2026-12-20 13:40:25,713 INFO Tamilnadu National Law University: 0 upcoming conferences
+2026-12-20 13:40:32,520 INFO Sri Guru Gobind Singh College: no confidently parsed future events
+2026-12-20 13:40:32,521 INFO Sri Guru Gobind Singh College: 0 upcoming conferences
+2026-12-20 13:40:34,568 INFO Balagarh Bijoy Krishna Mahavidyalaya: no confidently parsed future events
+2026-12-20 13:40:34,570 INFO Balagarh Bijoy Krishna Mahavidyalaya: 0 upcoming conferences
+2026-12-20 13:40:44,227 INFO Narasaraopeta Engineering College: no confidently parsed future events
+2026-12-20 13:40:44,228 INFO Narasaraopeta Engineering College: 0 upcoming conferences
+2026-12-20 13:40:49,279 INFO Amrita Vishwa Vidyapeetham: 5 upcoming conferences
+2026-12-20 13:40:56,120 INFO Pragjyotishpur University: no confidently parsed future events
+2026-12-20 13:40:56,121 INFO Pragjyotishpur University: 0 upcoming conferences
+2026-12-20 13:40:59,437 INFO Central University of Kashmir: no confidently parsed future events
+2026-12-20 13:40:59,438 INFO Central University of Kashmir: 0 upcoming conferences
+2026-12-20 13:41:00,664 INFO Ramakrishna Mission Vivekananda Educational and Research Institute: no confidently parsed future events
+2026-12-20 13:41:00,664 INFO Ramakrishna Mission Vivekananda Educational and Research Institute: 0 upcoming conferences
+2026-12-20 13:41:01,339 INFO Indian Institute of Geomagnetism: no confidently parsed future events
+2026-12-20 13:41:01,340 INFO Indian Institute of Geomagnetism: 0 upcoming conferences
+2026-12-20 13:41:01,949 WARNING Sidho-Kanho-Birsha University: No public pages retrieved
+2026-12-20 13:41:02,295 INFO Ajeenkya D.Y. Patil University: no confidently parsed future events
+2026-12-20 13:41:02,296 INFO Ajeenkya D.Y. Patil University: 0 upcoming conferences
+2026-12-20 13:41:05,620 WARNING Fhrai Institute of Hospitality Management: No public pages retrieved
+2026-12-20 13:41:06,100 INFO Bareilly International University: no confidently parsed future events
+2026-12-20 13:41:06,100 INFO Bareilly International University: 0 upcoming conferences
+2026-12-20 13:41:10,013 WARNING XIM university: No public pages retrieved
+2026-12-20 13:41:11,121 INFO Rani Rashmoni Green University(formerly West Bengal Green University.): no confidently parsed future events
+2026-12-20 13:41:11,122 INFO Rani Rashmoni Green University(formerly West Bengal Green University.): 0 upcoming conferences
+2026-12-20 13:41:13,756 INFO Sri Satya Sai University of Technology & Medical Sciences: no confidently parsed future events
+2026-12-20 13:41:13,757 INFO Sri Satya Sai University of Technology & Medical Sciences: 0 upcoming conferences
+2026-12-20 13:41:14,918 INFO Mahatma Gandhi Udyanikee and Vanikee Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:41:14,919 INFO Mahatma Gandhi Udyanikee and Vanikee Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:41:15,751 INFO Rangaraya Medical College: no confidently parsed future events
+2026-12-20 13:41:15,751 INFO Rangaraya Medical College: 0 upcoming conferences
+2026-12-20 13:41:19,590 INFO St. Aloysius: no confidently parsed future events
+2026-12-20 13:41:19,591 INFO St. Aloysius: 0 upcoming conferences
+2026-12-20 13:41:20,759 WARNING Rayalaseema University: No public pages retrieved
+2026-12-20 13:41:30,047 WARNING Dr. B.R.Ambedkar Open University: No public pages retrieved
+2026-12-20 13:41:36,905 INFO Krishnagar Government College: no confidently parsed future events
+2026-12-20 13:41:36,905 INFO Krishnagar Government College: 0 upcoming conferences
+2026-12-20 13:41:37,941 WARNING Kazi Nazrul University: No public pages retrieved
+2026-12-20 13:41:41,638 INFO Fergusson College: no confidently parsed future events
+2026-12-20 13:41:41,638 INFO Fergusson College: 0 upcoming conferences
+2026-12-20 13:41:44,291 INFO Babu Banarasi Das University: no confidently parsed future events
+2026-12-20 13:41:44,291 INFO Babu Banarasi Das University: 0 upcoming conferences
+2026-12-20 13:41:50,044 INFO Central University of Tamil Nadu: no confidently parsed future events
+2026-12-20 13:41:50,044 INFO Central University of Tamil Nadu: 0 upcoming conferences
+2026-12-20 13:41:53,668 INFO Indian Social Institute: no confidently parsed future events
+2026-12-20 13:41:53,669 INFO Indian Social Institute: 0 upcoming conferences
+2026-12-20 13:41:53,856 INFO Kerala Kalamandalam: no confidently parsed future events
+2026-12-20 13:41:53,856 INFO Kerala Kalamandalam: 0 upcoming conferences
+2026-12-20 13:41:53,894 INFO Sabarmati University (formerly Calorx Teachers' University): no confidently parsed future events
+2026-12-20 13:41:53,894 INFO Sabarmati University (formerly Calorx Teachers' University): 0 upcoming conferences
+2026-12-20 13:41:58,789 INFO Veer Narmad South Gujarat University: no confidently parsed future events
+2026-12-20 13:41:58,789 INFO Veer Narmad South Gujarat University: 0 upcoming conferences
+2026-12-20 13:42:05,539 INFO Annamalai University: no confidently parsed future events
+2026-12-20 13:42:05,539 INFO Annamalai University: 0 upcoming conferences
+2026-12-20 13:42:07,279 INFO Kalinga University: no confidently parsed future events
+2026-12-20 13:42:07,280 INFO Kalinga University: 0 upcoming conferences
+2026-12-20 13:42:07,334 WARNING Shridhar University: No public pages retrieved
+2026-12-20 13:42:08,336 WARNING Central University of Punjab: No public pages retrieved
+2026-12-20 13:42:10,264 INFO Bhimabhoi College: no confidently parsed future events
+2026-12-20 13:42:10,265 INFO Bhimabhoi College: 0 upcoming conferences
+2026-12-20 13:42:11,391 WARNING Hidayatullah National Law University: No public pages retrieved
+2026-12-20 13:42:11,497 INFO Kishkinda University: no confidently parsed future events
+2026-12-20 13:42:11,497 INFO Kishkinda University: 0 upcoming conferences
+2026-12-20 13:42:20,049 INFO Bidhan Chandra Krishi Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:42:20,050 INFO Bidhan Chandra Krishi Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:42:20,524 INFO Bangabasi College: no confidently parsed future events
+2026-12-20 13:42:20,524 INFO Bangabasi College: 0 upcoming conferences
+2026-12-20 13:42:20,594 INFO The Rajiv Gandhi National University of Law: no confidently parsed future events
+2026-12-20 13:42:20,595 INFO The Rajiv Gandhi National University of Law: 0 upcoming conferences
+2026-12-20 13:42:21,186 WARNING Shri Shankaracharya Professional University: No public pages retrieved
+2026-12-20 13:42:23,094 INFO Acharaya N.G.Ranga Agricultural University: no confidently parsed future events
+2026-12-20 13:42:23,095 INFO Acharaya N.G.Ranga Agricultural University: 0 upcoming conferences
+2026-12-20 13:42:23,412 WARNING The LNM Institute of Information Technology: No public pages retrieved
+2026-12-20 13:42:29,510 INFO KLS Gogte Institute of Technology: no confidently parsed future events
+2026-12-20 13:42:29,511 INFO KLS Gogte Institute of Technology: 0 upcoming conferences
+2026-12-20 13:42:29,535 WARNING Mahatma Phule Krishi Vidyapeeth: No public pages retrieved
+2026-12-20 13:42:30,522 INFO Indian Institute of Teacher Education: no confidently parsed future events
+2026-12-20 13:42:30,523 INFO Indian Institute of Teacher Education: 0 upcoming conferences
+2026-12-20 13:42:31,169 INFO Nehru Gram Bharati: no confidently parsed future events
+2026-12-20 13:42:31,169 INFO Nehru Gram Bharati: 0 upcoming conferences
+2026-12-20 13:42:33,616 INFO Dr. Ram Manohar Lohiya National Law University: no confidently parsed future events
+2026-12-20 13:42:33,617 INFO Dr. Ram Manohar Lohiya National Law University: 0 upcoming conferences
+2026-12-20 13:42:35,976 INFO Khalsa University, Amritsar: no confidently parsed future events
+2026-12-20 13:42:35,980 INFO Khalsa University, Amritsar: 0 upcoming conferences
+2026-12-20 13:42:39,271 INFO Sambalpur University: no confidently parsed future events
+2026-12-20 13:42:39,271 INFO Sambalpur University: 0 upcoming conferences
+2026-12-20 13:42:42,426 INFO GNA University: no confidently parsed future events
+2026-12-20 13:42:42,427 INFO GNA University: 0 upcoming conferences
+2026-12-20 13:42:42,833 INFO Auniati University: no confidently parsed future events
+2026-12-20 13:42:42,834 INFO Auniati University: 0 upcoming conferences
+2026-12-20 13:42:44,317 INFO Netaji Subhas Open University: 1 upcoming conferences
+2026-12-20 13:42:44,562 INFO Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya: no confidently parsed future events
+2026-12-20 13:42:44,562 INFO Sri Chandrasekharendra Saraswathi Viswa Mahavidyalaya: 0 upcoming conferences
+2026-12-20 13:42:46,291 WARNING Jawaharlal Nehru Technological University: No public pages retrieved
+2026-12-20 13:42:48,711 WARNING VIT Bhopal University: No public pages retrieved
+2026-12-20 13:42:49,984 INFO Bihar Agricultural University: no confidently parsed future events
+2026-12-20 13:42:49,984 INFO Bihar Agricultural University: 0 upcoming conferences
+2026-12-20 13:42:51,018 WARNING Cochin Unviersity of Science & Technology: No public pages retrieved
+2026-12-20 13:42:54,448 INFO Indian Institute of Public Administration: no confidently parsed future events
+2026-12-20 13:42:54,448 INFO Indian Institute of Public Administration: 0 upcoming conferences
+2026-12-20 13:42:57,538 INFO Sardar Patel University: no confidently parsed future events
+2026-12-20 13:42:57,539 INFO Sardar Patel University: 0 upcoming conferences
+2026-12-20 13:43:01,745 INFO Indian Institute of Public Health: no confidently parsed future events
+2026-12-20 13:43:01,745 INFO Indian Institute of Public Health: 0 upcoming conferences
+2026-12-20 13:43:03,745 WARNING Odisha University of Health Sciences: No public pages retrieved
+2026-12-20 13:43:08,952 INFO Dhanamanjuri University: no confidently parsed future events
+2026-12-20 13:43:08,953 INFO Dhanamanjuri University: 0 upcoming conferences
+2026-12-20 13:43:09,182 INFO Jain Kanya Pathshala PG College, Muzaffarnagar: no confidently parsed future events
+2026-12-20 13:43:09,182 INFO Jain Kanya Pathshala PG College, Muzaffarnagar: 0 upcoming conferences
+2026-12-20 13:43:09,954 INFO Sam Higginbottom Institute of Agriculture, Technology & Sciences: no confidently parsed future events
+2026-12-20 13:43:09,954 INFO Sam Higginbottom Institute of Agriculture, Technology & Sciences: 0 upcoming conferences
+2026-12-20 13:43:11,417 INFO National Institute of Design: no confidently parsed future events
+2026-12-20 13:43:11,417 INFO National Institute of Design: 0 upcoming conferences
+2026-12-20 13:43:13,248 INFO Madhav University: no confidently parsed future events
+2026-12-20 13:43:13,249 INFO Madhav University: 0 upcoming conferences
+2026-12-20 13:43:17,461 WARNING University of Horticultural Sciences: No public pages retrieved
+2026-12-20 13:43:21,841 INFO Institute of Management Technology: no confidently parsed future events
+2026-12-20 13:43:21,842 INFO Institute of Management Technology: 0 upcoming conferences
+2026-12-20 13:43:22,080 WARNING Rashtrasant Tukadoji Maharaj Nagpur University: No public pages retrieved
+2026-12-20 13:43:22,108 INFO Chirayu University: no confidently parsed future events
+2026-12-20 13:43:22,109 INFO Chirayu University: 0 upcoming conferences
+2026-12-20 13:43:27,632 INFO Savitribai Phule Pune University: no confidently parsed future events
+2026-12-20 13:43:27,632 INFO Savitribai Phule Pune University: 0 upcoming conferences
+2026-12-20 13:43:29,114 WARNING Indraprastha Institute of Information Technology: No public pages retrieved
+2026-12-20 13:43:31,725 INFO Sadhu Ramchand Murmu University of Jhargram: no confidently parsed future events
+2026-12-20 13:43:31,726 INFO Sadhu Ramchand Murmu University of Jhargram: 0 upcoming conferences
+2026-12-20 13:43:34,733 INFO Sri Sri Aniruddhdeva Sports University: no confidently parsed future events
+2026-12-20 13:43:34,733 INFO Sri Sri Aniruddhdeva Sports University: 0 upcoming conferences
+2026-12-20 13:43:38,434 WARNING Bhagwan Mahavir University: No public pages retrieved
+2026-12-20 13:43:43,236 INFO MGM University: no confidently parsed future events
+2026-12-20 13:43:43,236 INFO MGM University: 0 upcoming conferences
+2026-12-20 13:43:46,350 INFO Banaras Hindu University: no confidently parsed future events
+2026-12-20 13:43:46,350 INFO Banaras Hindu University: 0 upcoming conferences
+2026-12-20 13:43:47,334 WARNING Gujarat National Law University: No public pages retrieved
+2026-12-20 13:43:47,605 INFO Pandu College: no confidently parsed future events
+2026-12-20 13:43:47,612 INFO Pandu College: 0 upcoming conferences
+2026-12-20 13:43:52,426 INFO Maharashtra National Law University, Nagpur: no confidently parsed future events
+2026-12-20 13:43:52,427 INFO Maharashtra National Law University, Nagpur: 0 upcoming conferences
+2026-12-20 13:43:52,517 WARNING Universal Engineering College: No public pages retrieved
+2026-12-20 13:43:53,439 WARNING P K Das Institute of Social Sciences, Health Sciences and Technology: No public pages retrieved
+2026-12-20 13:43:57,980 INFO Sri Sri University: no confidently parsed future events
+2026-12-20 13:43:57,981 INFO Sri Sri University: 0 upcoming conferences
+2026-12-20 13:44:00,903 INFO Forest Research Institute: no confidently parsed future events
+2026-12-20 13:44:00,912 INFO Forest Research Institute: 0 upcoming conferences
+2026-12-20 13:44:05,727 INFO Assam University: no confidently parsed future events
+2026-12-20 13:44:05,727 INFO Assam University: 0 upcoming conferences
+2026-12-20 13:44:10,817 INFO Maulana Azad University: no confidently parsed future events
+2026-12-20 13:44:10,818 INFO Maulana Azad University: 0 upcoming conferences
+2026-12-20 13:44:10,838 WARNING Doon University: No public pages retrieved
+2026-12-20 13:44:13,788 INFO Sido Kanhu Murmu University: no confidently parsed future events
+2026-12-20 13:44:13,789 INFO Sido Kanhu Murmu University: 0 upcoming conferences
+2026-12-20 13:44:18,123 INFO Punjab Agriculture University: no confidently parsed future events
+2026-12-20 13:44:18,124 INFO Punjab Agriculture University: 0 upcoming conferences
+2026-12-20 13:44:19,077 INFO Surendranagar University: no confidently parsed future events
+2026-12-20 13:44:19,077 INFO Surendranagar University: 0 upcoming conferences
+2026-12-20 13:44:23,257 INFO Dhanalakshmi Srinivasan Institute of Science and Research: no confidently parsed future events
+2026-12-20 13:44:23,258 INFO Dhanalakshmi Srinivasan Institute of Science and Research: 0 upcoming conferences
+2026-12-20 13:44:24,839 INFO Chhatrapati Shivaji Maharaj University: no confidently parsed future events
+2026-12-20 13:44:24,840 INFO Chhatrapati Shivaji Maharaj University: 0 upcoming conferences
+2026-12-20 13:44:25,420 INFO Arunachal University of Studies: no confidently parsed future events
+2026-12-20 13:44:25,420 INFO Arunachal University of Studies: 0 upcoming conferences
+2026-12-20 13:44:27,594 INFO K K University: no confidently parsed future events
+2026-12-20 13:44:27,594 INFO K K University: 0 upcoming conferences
+2026-12-20 13:44:30,160 WARNING Raja Peary Mohan College: No public pages retrieved
+2026-12-20 13:44:31,143 INFO Sacred Heart College: 2 upcoming conferences
+2026-12-20 13:44:36,261 INFO S. K. S. International University: no confidently parsed future events
+2026-12-20 13:44:36,261 INFO S. K. S. International University: 0 upcoming conferences
+2026-12-20 13:44:38,158 WARNING Seacom Skills University: No public pages retrieved
+2026-12-20 13:44:38,190 INFO Baba Amte Divyang University: no confidently parsed future events
+2026-12-20 13:44:38,191 INFO Baba Amte Divyang University: 0 upcoming conferences
+2026-12-20 13:44:44,455 INFO Bahona College: no confidently parsed future events
+2026-12-20 13:44:44,455 INFO Bahona College: 0 upcoming conferences
+2026-12-20 13:44:47,202 INFO Annapoorana Medical College and Hospitals: no confidently parsed future events
+2026-12-20 13:44:47,202 INFO Annapoorana Medical College and Hospitals: 0 upcoming conferences
+2026-12-20 13:44:47,881 INFO Indian Institute of Technology Hyderabad: no confidently parsed future events
+2026-12-20 13:44:47,881 INFO Indian Institute of Technology Hyderabad: 0 upcoming conferences
+2026-12-20 13:44:48,322 INFO Banasthai Vidyapith: no confidently parsed future events
+2026-12-20 13:44:48,323 INFO Banasthai Vidyapith: 0 upcoming conferences
+2026-12-20 13:44:49,360 INFO Mansarovar Global University: no confidently parsed future events
+2026-12-20 13:44:49,361 INFO Mansarovar Global University: 0 upcoming conferences
+2026-12-20 13:44:49,368 INFO Integral University: no confidently parsed future events
+2026-12-20 13:44:49,368 INFO Integral University: 0 upcoming conferences
+2026-12-20 13:44:54,341 INFO Baba Mast Nath University: no confidently parsed future events
+2026-12-20 13:44:54,342 INFO Baba Mast Nath University: 0 upcoming conferences
+2026-12-20 13:44:59,703 WARNING Rani Durgavati Vishwavidyalaya: No public pages retrieved
+2026-12-20 13:44:59,760 WARNING Bangalore University: No public pages retrieved
+2026-12-20 13:45:06,124 WARNING Maharaja Suhel Dev State University: No public pages retrieved
+2026-12-20 13:45:12,356 INFO Haridev Joshi University of Journalism and Mass Communication: no confidently parsed future events
+2026-12-20 13:45:12,388 INFO Haridev Joshi University of Journalism and Mass Communication: 0 upcoming conferences
+2026-12-20 13:45:16,148 INFO Vikram University: no confidently parsed future events
+2026-12-20 13:45:16,149 INFO Vikram University: 0 upcoming conferences
+2026-12-20 13:45:16,733 INFO The Sanskrit College and University: no confidently parsed future events
+2026-12-20 13:45:16,734 INFO The Sanskrit College and University: 0 upcoming conferences
+2026-12-20 13:45:23,000 INFO Vijayanagara Sri Krishnadevaraya University: no confidently parsed future events
+2026-12-20 13:45:23,000 INFO Vijayanagara Sri Krishnadevaraya University: 0 upcoming conferences
+2026-12-20 13:45:26,131 INFO Thapar Institute of Engineering & Technology: no confidently parsed future events
+2026-12-20 13:45:26,132 INFO Thapar Institute of Engineering & Technology: 0 upcoming conferences
+2026-12-20 13:45:29,187 INFO Mangalore University: no confidently parsed future events
+2026-12-20 13:45:29,188 INFO Mangalore University: 0 upcoming conferences
+2026-12-20 13:45:32,232 INFO National Sports University: no confidently parsed future events
+2026-12-20 13:45:32,233 INFO National Sports University: 0 upcoming conferences
+2026-12-20 13:45:32,942 INFO Gujarat University: no confidently parsed future events
+2026-12-20 13:45:32,943 INFO Gujarat University: 0 upcoming conferences
+2026-12-20 13:45:33,613 WARNING Mysore Medical College: No public pages retrieved
+2026-12-20 13:45:39,969 INFO Dr. Y.S.Parmar University of Horticulture & Forestry: no confidently parsed future events
+2026-12-20 13:45:39,970 INFO Dr. Y.S.Parmar University of Horticulture & Forestry: 0 upcoming conferences
+2026-12-20 13:45:42,322 INFO Chitkara University: no confidently parsed future events
+2026-12-20 13:45:42,322 INFO Chitkara University: 0 upcoming conferences
+2026-12-20 13:45:46,232 INFO Basirhat College: no confidently parsed future events
+2026-12-20 13:45:46,232 INFO Basirhat College: 0 upcoming conferences
+2026-12-20 13:45:51,817 INFO Arunodaya University: no confidently parsed future events
+2026-12-20 13:45:51,817 INFO Arunodaya University: 0 upcoming conferences
+2026-12-20 13:45:55,657 INFO Sreenidhi University: no confidently parsed future events
+2026-12-20 13:45:55,657 INFO Sreenidhi University: 0 upcoming conferences
+2026-12-20 13:45:59,090 INFO Avinashilingam Institute for Home Science & Higher Education for Women: no confidently parsed future events
+2026-12-20 13:45:59,090 INFO Avinashilingam Institute for Home Science & Higher Education for Women: 0 upcoming conferences
+2026-12-20 13:46:00,884 WARNING Kamdhenu University: No public pages retrieved
+2026-12-20 13:46:00,993 INFO Sardar Beant Singh State University: no confidently parsed future events
+2026-12-20 13:46:00,994 INFO Sardar Beant Singh State University: 0 upcoming conferences
+2026-12-20 13:46:02,393 INFO Dr. Harisingh Gour Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:46:02,393 INFO Dr. Harisingh Gour Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:46:03,066 WARNING Abhyuday University: No public pages retrieved
+2026-12-20 13:46:08,080 WARNING Sandip University: No public pages retrieved
+2026-12-20 13:46:15,537 INFO Shobhit University: no confidently parsed future events
+2026-12-20 13:46:15,538 INFO Shobhit University: 0 upcoming conferences
+2026-12-20 13:46:15,600 WARNING MNR University: No public pages retrieved
+2026-12-20 13:46:18,135 WARNING Central Institute of Indian Languages: No public pages retrieved
+2026-12-20 13:46:21,732 INFO Srinivas University: no confidently parsed future events
+2026-12-20 13:46:21,732 INFO Srinivas University: 0 upcoming conferences
+2026-12-20 13:46:21,970 WARNING Skipping broken line b'14f9   14ff   10300': Odd-length string
+2026-12-20 13:46:21,970 WARNING Skipping broken line b'1500   1517   10307': Odd-length string
+2026-12-20 13:46:21,971 WARNING Skipping broken line b'1518   151b   10320': Odd-length string
+2026-12-20 13:46:21,971 WARNING Skipping broken line b'151c   1572   1d300': Odd-length string
+2026-12-20 13:46:21,971 WARNING Skipping broken line b'1573   1574   1d538': Odd-length string
+2026-12-20 13:46:21,971 WARNING Skipping broken line b'1575   1578   1d53b': Odd-length string
+2026-12-20 13:46:21,972 WARNING Skipping broken line b'1579   157d   1d540': Odd-length string
+2026-12-20 13:46:21,972 WARNING Skipping broken line b'157f   1585   1d54a': Odd-length string
+2026-12-20 13:46:21,972 WARNING Skipping broken line b'1586   159f   1d552': Odd-length string
+2026-12-20 13:46:21,972 WARNING Skipping broken line b'15a0   15d3   1d5d4': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'15d4   15ff   1d756': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'1600   160d   1d782': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'160e   1617   1d7d8': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'1618   1621   1d7ec': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'1622   1685   1f030': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'1686   1694   1f0a0': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'1695   16a2   1f0b1': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'16a3   16b1   1f0c1': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'16b2   16c0   1f0d1': Odd-length string
+2026-12-20 13:46:21,973 WARNING Skipping broken line b'16c1   16c8   1f311': Odd-length string
+2026-12-20 13:46:21,974 WARNING Skipping broken line b'16c9   16ca   1f42d': Odd-length string
+2026-12-20 13:46:21,974 WARNING Skipping broken line b'16cd   16f0   1f600': Odd-length string
+2026-12-20 13:46:21,974 WARNING Skipping broken line b'16f1   16f7   1f625': Odd-length string
+2026-12-20 13:46:21,974 WARNING Skipping broken line b'16f8   16ff   1f62d': Odd-length string
+2026-12-20 13:46:21,974 WARNING Skipping broken line b'1700   170b   1f635': Odd-length string
+2026-12-20 13:46:21,975 WARNING Got invalid hex string: Odd-length string (b'1d546')
+2026-12-20 13:46:21,975 WARNING Got invalid hex string: Odd-length string (b'1f431')
+2026-12-20 13:46:21,976 WARNING Got invalid hex string: Odd-length string (b'1f435')
+2026-12-20 13:46:21,976 WARNING Got invalid hex string: Odd-length string (b'1f643')
+2026-12-20 13:46:22,103 INFO Dhenkanal Autonomous College: no confidently parsed future events
+2026-12-20 13:46:22,103 INFO Dhenkanal Autonomous College: 0 upcoming conferences
+2026-12-20 13:46:24,770 INFO Maharishi Mahesh Yogi Ramayan University, Ayodhya, Uttar Pradesh: no confidently parsed future events
+2026-12-20 13:46:24,770 INFO Maharishi Mahesh Yogi Ramayan University, Ayodhya, Uttar Pradesh: 0 upcoming conferences
+2026-12-20 13:46:25,174 WARNING Mohammad Ali Jauhar University: No public pages retrieved
+2026-12-20 13:46:25,657 INFO Bannari Amman Institute of Technology: no confidently parsed future events
+2026-12-20 13:46:25,658 INFO Bannari Amman Institute of Technology: 0 upcoming conferences
+2026-12-20 13:46:26,091 WARNING Manipur University: No public pages retrieved
+2026-12-20 13:46:29,214 WARNING Gujarat Ayurveda University: No public pages retrieved
+2026-12-20 13:46:29,381 WARNING Xcellon School of Business: No public pages retrieved
+2026-12-20 13:46:33,191 INFO Vidyalankar Institute of Technology: no confidently parsed future events
+2026-12-20 13:46:33,192 INFO Vidyalankar Institute of Technology: 0 upcoming conferences
+2026-12-20 13:46:33,399 INFO Sikkim Sardar Patel University: no confidently parsed future events
+2026-12-20 13:46:33,400 INFO Sikkim Sardar Patel University: 0 upcoming conferences
+2026-12-20 13:46:35,650 INFO Cluster University: no confidently parsed future events
+2026-12-20 13:46:35,651 INFO Cluster University: 0 upcoming conferences
+2026-12-20 13:46:36,329 INFO Bundelkhand College, Jhansi: no confidently parsed future events
+2026-12-20 13:46:36,329 INFO Bundelkhand College, Jhansi: 0 upcoming conferences
+2026-12-20 13:46:40,282 WARNING Mody University of Science & Technology: No public pages retrieved
+2026-12-20 13:46:40,741 INFO University of Visvesvaraya College of Engineering: no confidently parsed future events
+2026-12-20 13:46:40,741 INFO University of Visvesvaraya College of Engineering: 0 upcoming conferences
+2026-12-20 13:46:41,125 WARNING University of Patanjali: No public pages retrieved
+2026-12-20 13:46:42,002 INFO M.B.M. University: no confidently parsed future events
+2026-12-20 13:46:42,002 INFO M.B.M. University: 0 upcoming conferences
+2026-12-20 13:46:42,099 WARNING Rajasthan Technical University: No public pages retrieved
+2026-12-20 13:46:56,828 INFO St. Mary's Rehabilitation University: no confidently parsed future events
+2026-12-20 13:46:56,829 INFO St. Mary's Rehabilitation University: 0 upcoming conferences
+2026-12-20 13:46:56,983 WARNING Stanley Medical College: No public pages retrieved
+2026-12-20 13:47:01,072 INFO Swami Vivekananda Yoga Anusandhana Samsthana: no confidently parsed future events
+2026-12-20 13:47:01,073 INFO Swami Vivekananda Yoga Anusandhana Samsthana: 0 upcoming conferences
+2026-12-20 13:47:02,866 WARNING Islamic University of Sciences & Technology University: No public pages retrieved
+2026-12-20 13:47:03,195 INFO Centurion University of Technolgy and Management: no confidently parsed future events
+2026-12-20 13:47:03,198 INFO Centurion University of Technolgy and Management: 0 upcoming conferences
+2026-12-20 13:47:09,380 INFO The Tamil Nadu Dr.J Jayalalithaa Music and Fine Arts University: no confidently parsed future events
+2026-12-20 13:47:09,381 INFO The Tamil Nadu Dr.J Jayalalithaa Music and Fine Arts University: 0 upcoming conferences
+2026-12-20 13:47:11,810 WARNING Ayush and Health Sciences University of Chhattisgarh: No public pages retrieved
+2026-12-20 13:47:12,244 WARNING Multiple definitions in dictionary at byte 0x8083d for key /Info
+2026-12-20 13:47:12,245 WARNING Multiple definitions in dictionary at byte 0x80849 for key /Info
+2026-12-20 13:47:12,245 WARNING Multiple definitions in dictionary at byte 0x80855 for key /Info
+2026-12-20 13:47:13,404 WARNING Multiple definitions in dictionary at byte 0x1228a0 for key /Info
+2026-12-20 13:47:13,405 WARNING Multiple definitions in dictionary at byte 0x1228ad for key /Info
+2026-12-20 13:47:13,405 WARNING Multiple definitions in dictionary at byte 0x1228ba for key /Info
+2026-12-20 13:47:16,649 WARNING Multiple definitions in dictionary at byte 0x80f9c for key /Info
+2026-12-20 13:47:16,650 WARNING Multiple definitions in dictionary at byte 0x80fa8 for key /Info
+2026-12-20 13:47:16,650 WARNING Multiple definitions in dictionary at byte 0x80fb4 for key /Info
+2026-12-20 13:47:19,758 INFO Kaloji Narayana Rao University of Health Sciences: no confidently parsed future events
+2026-12-20 13:47:19,759 INFO Kaloji Narayana Rao University of Health Sciences: 0 upcoming conferences
+2026-12-20 13:47:33,356 INFO C. G. C University, Mohali: no confidently parsed future events
+2026-12-20 13:47:33,357 INFO C. G. C University, Mohali: 0 upcoming conferences
+2026-12-20 13:47:43,593 INFO Bihar Animal Sciences University: no confidently parsed future events
+2026-12-20 13:47:43,594 INFO Bihar Animal Sciences University: 0 upcoming conferences
+2026-12-20 13:47:50,225 INFO JDSG College: no confidently parsed future events
+2026-12-20 13:47:50,225 INFO JDSG College: 0 upcoming conferences
+2026-12-20 13:47:50,317 INFO MIT Vishwaprayag University, Solapur: no confidently parsed future events
+2026-12-20 13:47:50,321 INFO MIT Vishwaprayag University, Solapur: 0 upcoming conferences
+2026-12-20 13:47:54,357 INFO K.L.E. Academy of Higher Education and Research: no confidently parsed future events
+2026-12-20 13:47:54,357 INFO K.L.E. Academy of Higher Education and Research: 0 upcoming conferences
+2026-12-20 13:47:54,786 WARNING Raja Mansingh Tomar Music & Arts University: No public pages retrieved
+2026-12-20 13:47:56,057 WARNING Tamilnadu Veterinary & Animal Sciences University: No public pages retrieved
+2026-12-20 13:47:59,260 INFO Satyajit Ray Film and Television Institute (SRFTI): no confidently parsed future events
+2026-12-20 13:47:59,260 INFO Satyajit Ray Film and Television Institute (SRFTI): 0 upcoming conferences
+2026-12-20 13:48:01,504 WARNING P. V. Narsimha Rao Telangana Veterinary University: No public pages retrieved
+2026-12-20 13:48:06,940 INFO The ICFAI University: no confidently parsed future events
+2026-12-20 13:48:06,941 INFO The ICFAI University: 0 upcoming conferences
+2026-12-20 13:48:07,171 INFO Ponnaiyah Ramajayam Institute of Science & Technology (PRIST): no confidently parsed future events
+2026-12-20 13:48:07,171 INFO Ponnaiyah Ramajayam Institute of Science & Technology (PRIST): 0 upcoming conferences
+2026-12-20 13:48:09,548 INFO Maharashtra Institute of Technology University of Meghalaya(Formerly University of Technology & Management): no confidently parsed future events
+2026-12-20 13:48:09,548 INFO Maharashtra Institute of Technology University of Meghalaya(Formerly University of Technology & Management): 0 upcoming conferences
+2026-12-20 13:48:13,897 INFO Sri Venkateswara Veterinary University: no confidently parsed future events
+2026-12-20 13:48:13,898 INFO Sri Venkateswara Veterinary University: 0 upcoming conferences
+2026-12-20 13:48:15,435 WARNING Thiruvalluvar University: No public pages retrieved
+2026-12-20 13:48:17,200 INFO Himachal Pradesh Technical University: no confidently parsed future events
+2026-12-20 13:48:17,200 INFO Himachal Pradesh Technical University: 0 upcoming conferences
+2026-12-20 13:48:17,359 INFO Kumaun University: no confidently parsed future events
+2026-12-20 13:48:17,360 INFO Kumaun University: 0 upcoming conferences
+2026-12-20 13:48:19,070 INFO National Institute of Technology Agartala: no confidently parsed future events
+2026-12-20 13:48:19,070 INFO National Institute of Technology Agartala: 0 upcoming conferences
+2026-12-20 13:48:22,539 INFO Shri Ramswaroop Memorial University: no confidently parsed future events
+2026-12-20 13:48:22,539 INFO Shri Ramswaroop Memorial University: 0 upcoming conferences
+2026-12-20 13:48:24,270 INFO Magadh University: no confidently parsed future events
+2026-12-20 13:48:24,270 INFO Magadh University: 0 upcoming conferences
+2026-12-20 13:48:25,035 INFO The Institute of Chartered Financial Analysts of India University: no confidently parsed future events
+2026-12-20 13:48:25,035 INFO The Institute of Chartered Financial Analysts of India University: 0 upcoming conferences
+2026-12-20 13:48:37,383 INFO Maharaja Ganga Singh University: no confidently parsed future events
+2026-12-20 13:48:37,384 INFO Maharaja Ganga Singh University: 0 upcoming conferences
+2026-12-20 13:48:41,462 INFO PSN Institute of Higher Education and Research: no confidently parsed future events
+2026-12-20 13:48:41,463 INFO PSN Institute of Higher Education and Research: 0 upcoming conferences
+2026-12-20 13:48:41,498 INFO Madhusudan Law University: no confidently parsed future events
+2026-12-20 13:48:41,503 INFO Madhusudan Law University: 0 upcoming conferences
+2026-12-20 13:48:48,701 WARNING Karnataka State Open University: No public pages retrieved
+2026-12-20 13:48:51,011 INFO GMR Institute of Technology (GMRIT): no confidently parsed future events
+2026-12-20 13:48:51,026 INFO GMR Institute of Technology (GMRIT): 0 upcoming conferences
+2026-12-20 13:48:56,006 INFO Sushant University (Formerly Ansal University): no confidently parsed future events
+2026-12-20 13:48:56,006 INFO Sushant University (Formerly Ansal University): 0 upcoming conferences
+2026-12-20 13:49:00,653 INFO Sigma University: no confidently parsed future events
+2026-12-20 13:49:00,653 INFO Sigma University: 0 upcoming conferences
+2026-12-20 13:49:01,197 INFO Government Medical College: no confidently parsed future events
+2026-12-20 13:49:01,197 INFO Government Medical College: 0 upcoming conferences
+2026-12-20 13:49:01,505 INFO PES University: no confidently parsed future events
+2026-12-20 13:49:01,505 INFO PES University: 0 upcoming conferences
+2026-12-20 13:49:06,524 INFO Indian Institute of Space Science and Technology: no confidently parsed future events
+2026-12-20 13:49:06,525 INFO Indian Institute of Space Science and Technology: 0 upcoming conferences
+2026-12-20 13:49:07,379 WARNING National Institute of Technology, Puducherry: No public pages retrieved
+2026-12-20 13:49:08,014 WARNING Uttarakhand Technical University: No public pages retrieved
+2026-12-20 13:49:12,611 INFO Biju Patnaik University of Technology: no confidently parsed future events
+2026-12-20 13:49:12,611 INFO Biju Patnaik University of Technology: 0 upcoming conferences
+2026-12-20 13:49:13,898 INFO The West Bengal National University of Juridical Science: no confidently parsed future events
+2026-12-20 13:49:13,898 INFO The West Bengal National University of Juridical Science: 0 upcoming conferences
+2026-12-20 13:49:14,301 INFO Gokul Global University: no confidently parsed future events
+2026-12-20 13:49:14,302 INFO Gokul Global University: 0 upcoming conferences
+2026-12-20 13:49:15,888 INFO St Anthony's College: no confidently parsed future events
+2026-12-20 13:49:15,888 INFO St Anthony's College: 0 upcoming conferences
+2026-12-20 13:49:16,571 INFO Kerala University of Digital Sciences Innovation and Technology: no confidently parsed future events
+2026-12-20 13:49:16,572 INFO Kerala University of Digital Sciences Innovation and Technology: 0 upcoming conferences
+2026-12-20 13:49:20,052 INFO Gandhi Institute of Technology and Management (GITAM): no confidently parsed future events
+2026-12-20 13:49:20,052 INFO Gandhi Institute of Technology and Management (GITAM): 0 upcoming conferences
+2026-12-20 13:49:23,192 INFO Bhagwant University: no confidently parsed future events
+2026-12-20 13:49:23,196 INFO Bhagwant University: 0 upcoming conferences
+2026-12-20 13:49:23,576 WARNING Govind Guru Tribal University: No public pages retrieved
+2026-12-20 13:49:24,964 INFO Bharath Institute of Higher Education & Research: no confidently parsed future events
+2026-12-20 13:49:24,964 INFO Bharath Institute of Higher Education & Research: 0 upcoming conferences
+2026-12-20 13:49:25,349 INFO Cooch Behar Panchanan Barma University: no confidently parsed future events
+2026-12-20 13:49:25,350 INFO Cooch Behar Panchanan Barma University: 0 upcoming conferences
+2026-12-20 13:49:25,809 WARNING Defence Institute of Advanced Technology: No public pages retrieved
+2026-12-20 13:49:28,409 INFO Munger University: no confidently parsed future events
+2026-12-20 13:49:28,409 INFO Munger University: 0 upcoming conferences
+2026-12-20 13:49:28,962 INFO Indus University: no confidently parsed future events
+2026-12-20 13:49:28,963 INFO Indus University: 0 upcoming conferences
+2026-12-20 13:49:34,126 INFO Roland Institute of Pharmaceutical Sciences: no confidently parsed future events
+2026-12-20 13:49:34,126 INFO Roland Institute of Pharmaceutical Sciences: 0 upcoming conferences
+2026-12-20 13:49:34,944 INFO Abstract Math Institute: no confidently parsed future events
+2026-12-20 13:49:34,945 INFO Abstract Math Institute: 0 upcoming conferences
+2026-12-20 13:49:35,056 WARNING Jai Narain Vyas University: No public pages retrieved
+2026-12-20 13:49:35,794 WARNING Harish-Chandra Research Institute: No public pages retrieved
+2026-12-20 13:49:38,503 INFO Kurnool Medical College: no confidently parsed future events
+2026-12-20 13:49:38,504 INFO Kurnool Medical College: 0 upcoming conferences
+2026-12-20 13:49:50,380 INFO Dr. Abdul Haq Urdu University: no confidently parsed future events
+2026-12-20 13:49:50,380 INFO Dr. Abdul Haq Urdu University: 0 upcoming conferences
+2026-12-20 13:49:51,948 WARNING Maharana Pratap University of Agriculture & Technology: No public pages retrieved
+2026-12-20 13:50:01,417 INFO Mangalmay Institute of Management and Technology: no confidently parsed future events
+2026-12-20 13:50:01,418 INFO Mangalmay Institute of Management and Technology: 0 upcoming conferences
+2026-12-20 13:50:12,625 INFO Swami Vivekananda University: no confidently parsed future events
+2026-12-20 13:50:12,673 INFO Swami Vivekananda University: 0 upcoming conferences
+2026-12-20 13:50:34,771 INFO Loreto College: no confidently parsed future events
+2026-12-20 13:50:34,818 INFO Loreto College: 0 upcoming conferences
+2026-12-20 13:50:41,270 INFO National Institute of Technology Karnataka: no confidently parsed future events
+2026-12-20 13:50:41,270 INFO National Institute of Technology Karnataka: 0 upcoming conferences
+2026-12-20 13:50:44,422 INFO Acharya Institute of Technology: no confidently parsed future events
+2026-12-20 13:50:44,422 INFO Acharya Institute of Technology: 0 upcoming conferences
+2026-12-20 13:50:46,618 INFO Junagarh Agricultural University: no confidently parsed future events
+2026-12-20 13:50:46,619 INFO Junagarh Agricultural University: 0 upcoming conferences
+2026-12-20 13:50:49,154 WARNING Rajasthan University of Veterinary & Animal Sciences: No public pages retrieved
+2026-12-20 13:50:57,295 INFO Central Institute of Technology(CIT): no confidently parsed future events
+2026-12-20 13:50:57,295 INFO Central Institute of Technology(CIT): 0 upcoming conferences
+2026-12-20 13:51:00,265 INFO Don Bosco Institute of Technology: no confidently parsed future events
+2026-12-20 13:51:00,265 INFO Don Bosco Institute of Technology: 0 upcoming conferences
+2026-12-20 13:51:00,430 INFO Raj Rishi Bhartrihari Matsya University: no confidently parsed future events
+2026-12-20 13:51:00,431 INFO Raj Rishi Bhartrihari Matsya University: 0 upcoming conferences
+2026-12-20 13:51:09,659 INFO Dr. Babasaheb Ambedkar Open University: no confidently parsed future events
+2026-12-20 13:51:09,660 INFO Dr. Babasaheb Ambedkar Open University: 0 upcoming conferences
+2026-12-20 13:51:12,617 INFO Institute of Technology, Gopeshwar: no confidently parsed future events
+2026-12-20 13:51:12,618 INFO Institute of Technology, Gopeshwar: 0 upcoming conferences
+2026-12-20 13:51:14,312 INFO Chhattisgarh Swami Vivekanad Technical Universty: no confidently parsed future events
+2026-12-20 13:51:14,313 INFO Chhattisgarh Swami Vivekanad Technical Universty: 0 upcoming conferences
+2026-12-20 13:51:21,592 INFO National Law University Tripura: no confidently parsed future events
+2026-12-20 13:51:21,592 INFO National Law University Tripura: 0 upcoming conferences
+2026-12-20 13:51:26,507 INFO Shyam University: no confidently parsed future events
+2026-12-20 13:51:26,507 INFO Shyam University: 0 upcoming conferences
+2026-12-20 13:51:33,504 WARNING Dhanalakshmi Srinivasan University: No public pages retrieved
+2026-12-20 13:51:44,626 INFO Saiva Bhanu Kshatriya College: no confidently parsed future events
+2026-12-20 13:51:44,626 INFO Saiva Bhanu Kshatriya College: 0 upcoming conferences
+2026-12-20 13:51:46,765 INFO Sharda University Agra: no confidently parsed future events
+2026-12-20 13:51:46,765 INFO Sharda University Agra: 0 upcoming conferences
+2026-12-20 13:51:48,338 INFO XIM University: 3 upcoming conferences
+2026-12-20 13:51:48,416 WARNING Shaheed Mahendra Karma Vishvidyalaya: No public pages retrieved
+2026-12-20 13:51:51,519 WARNING Institute of Public Enterprise: No public pages retrieved
+2026-12-20 13:51:54,120 WARNING Hemchand Yadav Vishwavidyalaya(Earlier known as Durg Vishwavidyalaya): No public pages retrieved
+2026-12-20 13:51:57,636 INFO SDGI Global University: no confidently parsed future events
+2026-12-20 13:51:57,636 INFO SDGI Global University: 0 upcoming conferences
+2026-12-20 13:51:59,102 INFO Institute of Infrastructure Technology Research and Management: no confidently parsed future events
+2026-12-20 13:51:59,102 INFO Institute of Infrastructure Technology Research and Management: 0 upcoming conferences
+2026-12-20 13:51:59,292 WARNING Indira Gandhi Delhi Technical University for Women: No public pages retrieved
+2026-12-20 13:52:00,184 INFO The Apollo University: no confidently parsed future events
+2026-12-20 13:52:00,184 INFO The Apollo University: 0 upcoming conferences
+2026-12-20 13:52:04,513 INFO Salbari College: no confidently parsed future events
+2026-12-20 13:52:04,513 INFO Salbari College: 0 upcoming conferences
+2026-12-20 13:52:04,861 INFO G.L. Bajaj Institute of Technology and Management Greater Noida: no confidently parsed future events
+2026-12-20 13:52:04,862 INFO G.L. Bajaj Institute of Technology and Management Greater Noida: 0 upcoming conferences
+2026-12-20 13:52:06,112 WARNING North Eastern Regional Institute of Science & Technology: No public pages retrieved
+2026-12-20 13:52:09,216 INFO National Institute of Technology Uttarakhand: 4 upcoming conferences
+2026-12-20 13:52:09,347 INFO VIT-AP University: no confidently parsed future events
+2026-12-20 13:52:09,348 INFO VIT-AP University: 0 upcoming conferences
+2026-12-20 13:52:11,850 WARNING NIST University: No public pages retrieved
+2026-12-20 13:52:16,748 INFO Krantisurya Tantya Bhil Vishwavidyalaya: no confidently parsed future events
+2026-12-20 13:52:16,749 INFO Krantisurya Tantya Bhil Vishwavidyalaya: 0 upcoming conferences
+2026-12-20 13:52:18,393 INFO Vishnu Institute of Technology: no confidently parsed future events
+2026-12-20 13:52:18,393 INFO Vishnu Institute of Technology: 0 upcoming conferences
+2026-12-20 13:52:23,562 INFO RK University: no confidently parsed future events
+2026-12-20 13:52:23,563 INFO RK University: 0 upcoming conferences
+2026-12-20 13:52:23,724 INFO ATLAS SKILLTECH UNIVERSITY: no confidently parsed future events
+2026-12-20 13:52:23,725 INFO ATLAS SKILLTECH UNIVERSITY: 0 upcoming conferences

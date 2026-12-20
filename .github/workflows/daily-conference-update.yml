@@ -1,0 +1,61 @@
+name: Daily Research Conference Update
+on:
+  schedule:
+    - cron: '30 22 * * *' # 04:00 IST next day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-conference-update.yml'
+      - 'scripts/conference_tracker/*.py'
+      - 'scripts/conference_tracker/sources.json'
+      - 'scripts/conference_tracker/institutions.csv'
+      - 'scripts/conference_tracker/requirements.txt'
+      - 'scripts/publish_conferences.py'
+      - 'scripts/conference_*.css'
+      - 'scripts/conference_*.html'
+permissions:
+  contents: write
+concurrency:
+  group: job-data-writes-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r scripts/conference_tracker/requirements.txt
+      - name: Discover conferences
+        env:
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+        run: python scripts/conference_tracker/conference_tracker.py
+      - name: Publish compact website page
+        run: |
+          python scripts/publish_conferences.py scripts/conference_tracker/output/index.html
+          python scripts/validate_conference_publish.py
+      - name: Commit refreshed data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/conferences/ scripts/conference_tracker/state/ scripts/conference_tracker/output/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Auto update research conferences'
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Upload discovery diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: conference-discovery-diagnostics
+          path: |
+            scripts/conference_tracker/state/run.log
+            scripts/conference_tracker/state/institution_coverage.csv
+            scripts/conference_tracker/state/coverage.json
+          if-no-files-found: ignore

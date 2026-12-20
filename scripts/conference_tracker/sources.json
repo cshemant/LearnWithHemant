@@ -1,0 +1,470 @@
+{
+  "institutions_per_day": 500,
+  "max_pages_per_institution": 36,
+  "request_timeout_seconds": 12,
+  "workers": 12,
+  "max_months_ahead": 30,
+  "ror_enabled": true,
+  "ror_queries": [
+    "University",
+    "College",
+    "Institute"
+  ],
+  "official_sources": [
+    {
+      "kind": "infymeet",
+      "url": "https://infymeet.inflibnet.ac.in/",
+      "name": "INFLIBNET INFYMEET"
+    },
+    {
+      "kind": "nptel",
+      "url": "https://nptel.ac.in/conferences?status=Upcoming",
+      "name": "NPTEL Conferences"
+    },
+    {
+      "kind": "table",
+      "url": "https://www.vupune.ac.in/academicss/conferences-at-vu",
+      "name": "Vishwakarma University",
+      "city": "Pune",
+      "at_campus": true
+    },
+    {
+      "kind": "institution",
+      "url": "https://www.jaipur.manipal.edu/fosta/conference.php",
+      "name": "Manipal University Jaipur",
+      "city": "Jaipur",
+      "at_campus": true
+    },
+    {
+      "kind": "institution",
+      "url": "https://cce.iith.ac.in/Conference-website.html",
+      "name": "IIT Hyderabad",
+      "city": "Hyderabad"
+    },
+    {
+      "kind": "institution",
+      "url": "https://iimidr.ac.in/research-publications/conferences/",
+      "name": "IIM Indore",
+      "city": "Indore"
+    },
+    {
+      "kind": "event",
+      "url": "https://sinset.poornima.edu.in/index.html",
+      "name": "Poornima University",
+      "city": "Jaipur",
+      "title": "International Conference on Sustainable Innovations in Natural Sciences, Engineering and Technology (SINSET 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://iciset.poornima.edu.in/",
+      "name": "Poornima University",
+      "city": "Jaipur",
+      "title": "1st International Conference on Intelligent Systems and Emerging Technologies"
+    },
+    {
+      "kind": "event",
+      "url": "https://event.kiit.ac.in/aisc2026/",
+      "name": "KIIT Deemed to be University",
+      "city": "Bhubaneswar",
+      "title": "51st All India Sociological Conference"
+    },
+    {
+      "kind": "event",
+      "url": "https://uem.edu.in/news-events/call-for-papers-indic-2027-1st-international-conference-on-indian-knowledge-systems-at-uem-jaipur/",
+      "name": "University of Engineering & Management",
+      "city": "Jaipur",
+      "title": "International Conference on Indian Knowledge Systems (INDIC 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://iimidr.ac.in/research-publications/conferences/cere-2027/",
+      "name": "IIM Indore",
+      "city": "Indore",
+      "title": "17th International Conference on Excellence in Research and Education (CERE 2027)"
+    },
+    {
+      "kind": "institution",
+      "url": "https://www.poornima.edu.in/",
+      "name": "Poornima University",
+      "city": "Jaipur"
+    },
+    {
+      "kind": "ieee_section",
+      "url": "https://ieeehyd.org/flagship-programs/conferences/upcoming-conferences/",
+      "name": "IEEE Hyderabad Section"
+    },
+    {
+      "kind": "academic_connect",
+      "url": "https://www.academicconnect.in/ac/api.php?action=list&kind=event&past=0",
+      "name": "Academic Connect (public event discovery)"
+    },
+    {
+      "kind": "alerts",
+      "url": "https://www.conferencealerts.in/india",
+      "name": "Conference Alerts India (discovery only)"
+    },
+    {
+      "kind": "institution",
+      "url": "https://www.jaipur.manipal.edu/conference.php",
+      "name": "Manipal University Jaipur",
+      "city": "Jaipur",
+      "at_campus": true
+    },
+    {
+      "kind": "institution",
+      "url": "https://vit.ac.in/all-events",
+      "name": "Vellore Institute of Technology",
+      "city": "Vellore"
+    },
+    {
+      "kind": "institution",
+      "url": "https://www.bits-pilani.ac.in/events/",
+      "name": "BITS Pilani",
+      "city": "Pilani"
+    },
+    {
+      "kind": "institution",
+      "url": "https://events.iitj.ac.in/",
+      "name": "Indian Institute of Technology Jodhpur",
+      "city": "Jodhpur"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.bits-pilani.ac.in/event/3rd-international-conference-on-applied-economics-and-finance-icaef-2027/",
+      "name": "BITS Pilani",
+      "city": "Pilani",
+      "title": "3rd International Conference on Applied Economics and Finance (ICAEF 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.bits-pilani.ac.in/gsia2027/",
+      "name": "BITS Pilani",
+      "city": "Pilani",
+      "title": "Global Symposium on Infrastructure for Atmanirbhar India (GSIA 2027)"
+    },
+    {
+      "kind": "document",
+      "url": "https://www.bits-pilani.ac.in/wp-content/uploads/ASCML_2027_Poster_updated.pdf",
+      "name": "BITS Pilani",
+      "city": "Pilani"
+    },
+    {
+      "kind": "event",
+      "url": "https://events.iitj.ac.in/QF2T2027/",
+      "name": "Indian Institute of Technology Jodhpur",
+      "city": "Jodhpur",
+      "title": "National Conference 2027: From Quantum Foundations to Quantum Technologies"
+    },
+    {
+      "kind": "event",
+      "url": "https://events.iitj.ac.in/NAOP2027/",
+      "name": "IIT Jodhpur",
+      "city": "Jodhpur",
+      "title": "36th Annual Convention of the National Academy of Psychology (NAOP 2027)"
+    },
+    {
+      "kind": "document",
+      "url": "https://rssi.skit.ac.in/uploads/downloads/RSSI-2027-Brochure.pdf?v=20260927",
+      "name": "Swami Keshvanand Institute of Technology",
+      "city": "Jaipur",
+      "title": "International Conference on Resilient, Smart and Sustainable Infrastructure (RSSI 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.aryacollege.org/icaietss-2027/",
+      "name": "Arya College of Engineering",
+      "city": "Jaipur",
+      "title": "International Conference on Artificial Intelligence, Emerging Technology and Smart Systems (ICAIETSS 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://sankalp.jklu.edu.in/",
+      "name": "JK Lakshmipat University",
+      "city": "Jaipur",
+      "title": "JKLU SANKALP 2027 International Conference"
+    },
+    {
+      "kind": "event",
+      "url": "https://iciks.poornimainstitute.edu.in/",
+      "name": "Poornima Institute of Engineering and Technology",
+      "city": "Jaipur",
+      "title": "International Conference on Indian Knowledge Systems (PRAKASH 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://pace.poornima.edu.in/",
+      "name": "Poornima University",
+      "city": "Jaipur",
+      "title": "International Conference on Pioneering Advancements in Civil Engineering (PACE 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://icetda.poornima.edu.in/",
+      "name": "Poornima University",
+      "city": "Jaipur",
+      "title": "4th International Conference on Emerging Trends in Design and Arts (ICETDA 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://iemecon2026.uem.edu.in/assets/about_us.html",
+      "name": "University of Engineering and Management",
+      "city": "Jaipur",
+      "title": "14th International Conference on Intelligent Embedded, MicroElectronics, Communication and Optical Networks (IEMECON 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://iciemsc2027.uem.edu.in/",
+      "name": "University of Engineering and Management",
+      "city": "Jaipur",
+      "title": "International Conference on IOTs, Electro Mechanics and Soft Computing (ICIEMSC 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://conference.poornima.edu.in/icscis/index.html",
+      "name": "Poornima University",
+      "city": "Jaipur",
+      "title": "2nd International Conference on Sustainable Computing and Intelligent Systems (ICSCIS 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.lloydbusinessschool.edu.in/icsd/",
+      "name": "Lloyd Business School",
+      "city": "Greater Noida",
+      "title": "International Conference on Innovative Practices for Sustainable Development (ICSD 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://jsb.jaipuria.edu.in/conference/",
+      "name": "Jaipuria School of Business",
+      "city": "Ghaziabad",
+      "title": "International Conference on Responsible AI, Innovation & Sustainable Business Ecosystems (RAISE 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://vit.ac.in/conference/emsi/",
+      "name": "Vellore Institute of Technology",
+      "city": "Vellore",
+      "title": "49th Annual Meeting & International Conference of Environmental Mutagen Society of India (EMSI 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://giest27.org/",
+      "name": "NIT Rourkela",
+      "city": "Rourkela",
+      "title": "2027 IEEE 3rd International Conference on Green Industrial Electronics and Sustainable Technologies (GIEST)"
+    },
+    {
+      "kind": "event",
+      "url": "https://wierise.org/",
+      "name": "NIT Jamshedpur",
+      "city": "Jamshedpur",
+      "title": "WIE-RISE 2027 IEEE International Conference"
+    },
+    {
+      "kind": "institution",
+      "url": "https://iitk.ac.in/ooa/events-2026-27.php",
+      "name": "IIT Kanpur",
+      "city": "Kanpur"
+    },
+    {
+      "kind": "event",
+      "url": "https://nbec2027.iitkgp.ac.in/",
+      "name": "IIT Kharagpur",
+      "city": "Kharagpur",
+      "title": "Platinum Jubilee Conference on Nano Bio Energy Confluence (NBEC 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.som.iitb.ac.in/mipt/",
+      "name": "IIT Bombay",
+      "city": "Mumbai",
+      "title": "International Conference on Management, Innovation, Intellectual Property and Technology Transfer for Viksit Bharat (MIPT Meet 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://icts2027.iitd.ac.in/",
+      "name": "IIT Delhi",
+      "city": "New Delhi",
+      "title": "15th International Congress on Thermal Stresses (ICTS 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://acscm2027.iitkgp.ac.in/index.html",
+      "name": "IIT Kharagpur",
+      "city": "Kharagpur",
+      "title": "Platinum Jubilee Conference on Advanced Catalysis for Sustainable Chemical Manufacturing (ACSCM 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://qst.iitkgp.ac.in/",
+      "name": "IIT Kharagpur",
+      "city": "Kharagpur",
+      "title": "International Conference on Quantum Science and Technology (QST 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.aivb27iitkgp.com/",
+      "name": "IIT Kharagpur",
+      "city": "Kharagpur",
+      "title": "International Conference on GEO-AI for Viksit Bharat 2027"
+    },
+    {
+      "kind": "event",
+      "url": "https://fos2027.iitkgp.ac.in/",
+      "name": "IIT Kharagpur",
+      "city": "Kharagpur",
+      "title": "Platinum Jubilee Conference on Fractional Order Systems in Precision Robotics and Automation (FOS 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://icsuf2027.in/",
+      "name": "IIT Kharagpur",
+      "city": "Kharagpur",
+      "title": "1st International Conference on Sustainable Urban Futures (ICSUF 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://iitk.ac.in/ooa/events/2026-27/SCOPE2026/",
+      "name": "Indian Institute of Technology Kanpur",
+      "city": "Kanpur",
+      "title": "2nd International Conference on Sustainability, Circularity, Outreach and Policy for Environment (SCOPE)"
+    },
+    {
+      "kind": "event",
+      "url": "https://conferences.iitbhu.ac.in/ICMOTA-2027/",
+      "name": "IIT (BHU) Varanasi",
+      "city": "Varanasi",
+      "title": "2nd International Conference on Mathematical Optimization Theory and Applications (ICMOTA 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://doms.iitm.ac.in/incis2027/?cfspage=CFS%2FSubmission+Template+and+Guidelines",
+      "name": "IIT Madras",
+      "city": "Chennai",
+      "title": "3rd India Conference on Information Systems (InCIS 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://gcuniversity.ac.in/international-conference-2027-hybrid-mode-on-22nd-23rd-january2027/",
+      "name": "Girijananda Chowdhury University",
+      "city": "Guwahati",
+      "title": "International Conference on Tech meets Tradition: Artificial Intelligence, Sustainability and Indian Knowledge Systems for Viksit Bharat @2047"
+    },
+    {
+      "kind": "event",
+      "url": "https://icdcit.kiit.ac.in/",
+      "name": "Kalinga Institute of Industrial Technology",
+      "city": "Bhubaneswar",
+      "title": "23rd International Conference on Distributed Computing and Intelligent Technology (ICDCIT 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://riverscapes2027.gauhati.ac.in/",
+      "name": "Gauhati University",
+      "city": "Guwahati",
+      "title": "International Conference on River Cultures, Regional Development and Sustainability (Riverscapes 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://cobmai.msb.ac.in/",
+      "name": "MITS School of Biotechnology",
+      "city": "Bhubaneswar",
+      "title": "International Conference on Convergence of Biotechnology, Microbiology & Artificial Intelligence (CoBMAI 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://gauhati.ac.in/event/ieee-international-conference-on-emerging-materials-measurement-technologies-and-machine-intelligence-em%C2%B3i-2027/",
+      "name": "Gauhati University",
+      "city": "Guwahati",
+      "title": "IEEE International Conference on Emerging Materials, Measurement Technologies and Machine Intelligence (EM³I 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.iitg.ac.in/grm/index.php",
+      "name": "Indian Institute of Technology Guwahati",
+      "city": "Guwahati",
+      "title": "Graduate Research Meet (GRM 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://fisat.ac.in/news/cisc-2027-international-conference-on-innovation-in-open-source-circuits/",
+      "name": "Federal Institute of Science and Technology",
+      "city": "Angamaly",
+      "title": "International Conference on Innovation in Open-Source Circuits (CISC 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://wp.dbuniversity.ac.in/dept-of-chemistry/international-conference-2027/",
+      "name": "Assam Don Bosco University",
+      "city": "Tapesia",
+      "title": "International Conference on Sustainable Chemical and Biological Research (ICSCBR 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://physics.uoc.ac.in/conference2026/sites.google.com/view/conference-on-advances-in-phy/home.html",
+      "name": "University of Calicut",
+      "city": "Calicut",
+      "title": "International Conference on Nuclear Physics 2027"
+    },
+    {
+      "kind": "event",
+      "url": "https://event.kiit.ac.in/icmbl-2027/",
+      "name": "KIIT",
+      "city": "Bhubaneswar",
+      "title": "International Conference on Marching Beyond the Libraries (ICMBL 2027)"
+    },
+    {
+      "kind": "event",
+      "url": "https://gecassam.ac.in/international-conference-on-environmental-pollution-and-climate-change-challanges-and-remedial-measures/",
+      "name": "Golaghat Engineering College",
+      "city": "Golaghat",
+      "title": "International Conference on Environmental Pollution and Climate Change: Challenges and Remedial Measures"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.sjcc.edu.in/Conference/ICBELTS26/",
+      "name": "St. Joseph's College of Commerce",
+      "city": "Bengaluru",
+      "title": "International Conference on Envisioning Sustainable Global Futures: Converging Perspectives from Business, Economics, Literature, Technology and Society (ICBELTS 2027)"
+    },
+    {
+      "kind": "institution",
+      "url": "https://www.amrita.edu/events/",
+      "name": "Amrita Vishwa Vidyapeetham"
+    },
+    {
+      "kind": "event",
+      "url": "https://www.amrita.edu/events/icseams-2027/",
+      "name": "Amrita Vishwa Vidyapeetham",
+      "city": "Bengaluru",
+      "title": "International Conference on Sustainable Energy, Automation, Mechatronics, and Storage (ICSEAMS 2027)",
+      "related_pages": [
+        "https://www.amrita.edu/events/icseams-2027/authors/"
+      ]
+    }
+  ],
+  "max_contact_pages_per_run": 15,
+  "ror_pages_per_query": 3,
+  "alerts_detail_limit": 100,
+  "ocr_enabled": true,
+  "alerts_rotation_pages": 24,
+  "ugc_enabled": true,
+  "publication_child_pages": 2,
+  "publication_cache_days": 7,
+  "max_publication_events_per_run": 120,
+  "detail_child_pages": 5,
+  "detail_cache_days": 2,
+  "max_detail_events_per_run": 120,
+  "min_pages_per_institution": 15,
+  "sitemap_limit": 24,
+  "search_queries_per_run": 40,
+  "source_cache_days": 180,
+  "sitemap_candidate_limit": 180,
+  "event_entry_paths": [
+    "events/",
+    "conferences/",
+    "research/conferences/",
+    "notices/",
+    "news/"
+  ]
+}

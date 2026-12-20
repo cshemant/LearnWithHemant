@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-20T13:36:40.705031+05:30",
+  "published": 105,
+  "registry_size": 1443,
+  "sources_attempted": 564,
+  "sources_successful": 432,
+  "institutions_scanned": 500,
+  "raw_rows_today": 134,
+  "previous_published": 65,
+  "net_change": 40,
+  "search_api_enabled": false,
+  "target": 500,
+  "target_reached": false
+}
