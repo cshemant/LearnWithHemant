@@ -35,12 +35,12 @@
     "publication_evidence": 76,
     "independent_index_source": 0
   },
-  "updated_at": "2026-12-20T23:57:35.442321+05:30",
+  "updated_at": "2026-12-20T23:59:38.152427+05:30",
   "last_productive_collection": "2026-12-20T23:54:52.783166+05:30",
   "published": 156,
   "open_due": 35,
-  "previous_published": 145,
-  "net_change": 11,
+  "previous_published": 156,
+  "net_change": 0,
   "target": 500,
   "target_reached": false
 }
