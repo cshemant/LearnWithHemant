@@ -1,9 +1,14 @@
 """Static, dependency-free student-facing HTML. All data are escaped server-side."""
 from __future__ import annotations
-import datetime as dt, html, re, urllib.parse
+import datetime as dt, html, re, urllib.parse, hashlib
 import conference_details as det
 import publication_tracker as pub
 import host_institutions as hosts
+
+def event_slug(r):
+    key=(r["external_url"].rstrip("/")+"|"+r["start_date"]+"|"+r["name"].casefold()).encode("utf-8")
+    slug=re.sub(r"[^a-z0-9]+","-",r["name"].lower()).strip("-")[:65].rstrip("-")
+    return (slug or "conference")+"-"+hashlib.sha256(key).hexdigest()[:12]
 
 def e(s):return html.escape(str(s or ""),quote=True)
 def fmt(s):
@@ -46,6 +51,11 @@ def host_details(d):
     hh=hosts.hosts(d)
     if not hh:return '<p class="muted">Hosting institution not found on checked event pages.</p>'
     return "".join(f'<div class="entry"><strong>{e(x["role"])}:</strong> {source_link(x,x["value"])} <span class="muted">· {e(x["type"])}</span>'+ (f' <span class="source">{a(x["type_source"],"UGC type")}</span>' if x.get("type_source") else "")+ ('<div class="muted">Institution identified on its event page; host role not explicit.</div>' if x["role"]=="Event institution" else "")+'</div>' for x in hh)
+def notification_html(d):
+    n=d.get("notification_date",{})
+    if n.get("conflict"):return '<p>Conflicting dates — '+ '; '.join(source_link(x,fmt(x.get("value"))) for x in n.get("alternatives",[]))+'</p>'
+    return '<p>'+source_link(n,fmt(n["value"]))+'</p>' if n.get("value") else '<span class="muted">Not stated on checked pages</span>'
+
 def details_panel(r):
     d=r["details"]
     fees=d.get("fees",[])
@@ -63,9 +73,9 @@ def details_panel(r):
     checked=d.get("details_checked_on");info=f'Details last checked {fmt(checked)}' if checked else "Details not verified from a matching event source"
     if d.get("detail_check")=="stale":info+=" · Refresh failed; prior details may be outdated"
     return f'''<div class="panel">
-      <div class="panel-top"><div><h2>{e(r["name"])}</h2><p class="muted">{e(info)}</p></div><div class="official">{a(r["external_url"],"Official conference website")}</div></div>
+      <div class="panel-top"><div><h2>{e(r["name"])}</h2><p class="muted">{e(info)}</p></div><div class="official">{a(r["external_url"],"Official conference website")} · <a href="/research/conferences/event/{event_slug(r)}/">Conference details</a> <button type="button" class="reset calendar-button" data-calendar="event">Add event to calendar</button> <button type="button" class="reset calendar-button" data-calendar="deadline">Add deadline to calendar</button></div></div>
       <div class="detail-grid">
-        <section><h3>Submission dates</h3>{deadline_items(d)}<h3>Submit paper or abstract</h3>{detail_links(d.get("submission_links",[]),"Submission link")}<h3>Call for papers / guidelines</h3>{detail_links(d.get("instruction_links",[]),"Guidelines")}</section>
+        <section><h3>Submission dates</h3>{deadline_items(d)}<h3>Acceptance notification</h3>{notification_html(d)}<h3>Submit paper or abstract</h3>{detail_links(d.get("submission_links",[]),"Submission link")}<h3>Call for papers / guidelines</h3>{detail_links(d.get("instruction_links",[]),"Guidelines")}</section>
         <section><h3>Registration fees</h3>{fee_html}<h3>Conference mode</h3><p>{mode_html}</p><h3>Paper templates</h3>{detail_links(d.get("template_links",[]),"Template")}</section>
         <section><h3>Hosting institution</h3>{host_details(d)}<h3>Publication evidence</h3>{claims(r,"publication")}<h3>Indexing evidence</h3>{claims(r,"indexing")}{verification}<h3>Organizer contact</h3><p>{contact}</p></section>
       </div>
@@ -80,7 +90,7 @@ def render(items,display_date,today):
     for i,r in enumerate(items):
         d=r["details"];status,group,deadline=det.current_status(d,today,dt.date.fromisoformat(r["start_date"]))
         dates=d.get("deadlines",{});opens=d.get("opening_dates",{})
-        attrs={"institution-names":"|".join(x["value"] for x in hosts.hosts(d)),"institution-types":"|".join(hosts.types(d)),"tags":"|".join(r["publication_tags"]),"domains":"|".join(d["domains"]),"location":r["location"],"mode":d["mode"]["value"] if d.get("mode") else "Not stated","event":r["start_date"],"status":group,"deadline":deadline,"checked":d.get("details_checked_on",""),"stale":str(d.get("detail_check")=="stale").lower(),"verified":str(bool(d.get("index_verification"))).lower()}
+        attrs={"institution-names":"|".join(x["value"] for x in hosts.hosts(d)),"institution-types":"|".join(hosts.types(d)),"tags":"|".join(r["publication_tags"]),"domains":"|".join(d["domains"]),"location":r["location"],"mode":d["mode"]["value"] if d.get("mode") else "Not stated","event":r["start_date"],"event-slug":event_slug(r),"status":group,"deadline":deadline,"checked":d.get("details_checked_on",""),"stale":str(d.get("detail_check")=="stale").lower(),"verified":str(bool(d.get("index_verification"))).lower()}
         for name,kind in (("paper","Paper"),("abstract","Abstract"),("generic","Submission (type not stated)")):
             x=dates.get(kind,{})
             attrs[name]=x.get("value","");attrs[name+"-conflict"]=str(bool(x.get("conflict"))).lower()
@@ -115,13 +125,13 @@ th:nth-child(1){width:26%}th:nth-child(2){width:17%}th:nth-child(3){width:10%}th
 <div class="controls">
 <div class="control search"><label for="search">Search</label><input id="search" type="search" placeholder="Conference, institution, topic or city"></div>
 <div class="control"><label for="domain">Research domain</label><select id="domain"><option value="">All disciplines</option>__DOMAINS__</select></div>
-<div class="control"><label for="submission">Submission status</label><select id="submission"><option value="">All statuses</option><option value="open">Open / due today</option><option value="today">Due today</option><option value="conditional">Paper due; abstract passed</option><option value="upcoming">Not yet open</option><option value="passed">Deadline passed</option><option value="unknown">Unclear / not found</option></select></div>
+<div class="control"><label for="submission">Submission status</label><select id="submission"><option value="">All statuses</option><option value="open">Open / due today</option><option value="today">Due today</option><option value="7">Due in next 7 days</option><option value="30">Due in next 30 days</option><option value="conditional">Paper due; abstract passed</option><option value="upcoming">Not yet open</option><option value="passed">Deadline passed</option><option value="unknown">Unclear / not found</option></select></div>
 <div class="control"><label for="publication">Publication / indexing</label><select id="publication"><option value="">All publications</option>__PUBS__<option value="unknown">No claim found</option></select></div>
 <div class="control"><label for="location">Location</label><select id="location"><option value="">All locations</option>__LOCATIONS__</select></div>
 <div class="control"><label for="mode">Mode</label><select id="mode"><option value="">All modes</option><option>Hybrid</option><option>Online</option><option>In-person</option><option>Not stated</option></select></div>
 <button class="reset" id="reset" type="button">Reset</button>
 </div>
-<div class="results"><span id="count" aria-live="polite">__COUNT__ conferences</span><div class="result-actions"><label for="college">College / University</label><select id="college"><option value="">All colleges / universities</option>__INSTITUTIONS__<option value="__unknown__">Not verified</option></select><label for="institution">Institution type</label><select id="institution"><option value="">All institutions</option><option>IIT</option><option>NIT</option><option>IIIT</option><option>IIM</option><option>Government university</option><option>Private university</option><option>Deemed university</option><option>Other institution</option><option>Not classified</option></select><label for="verification">Index evidence</label><select id="verification"><option value="">All evidence</option><option value="true">Named source coverage found</option><option value="false">Not independently verified</option></select><label for="sort">Sort</label><select id="sort"><option value="event">Conference date</option><option value="deadline">Submission deadline</option></select></div></div>
+<div class="results"><span id="count" aria-live="polite">__COUNT__ conferences</span><div class="result-actions"><label for="college">College / University</label><select id="college"><option value="">All colleges / universities</option>__INSTITUTIONS__<option value="__unknown__">Not verified</option></select><label for="institution">Institution type</label><select id="institution"><option value="">All institutions</option><option>IIT</option><option>NIT</option><option>IIIT</option><option>IIM</option><option>Government university</option><option>Private university</option><option>Deemed university</option><option>Other institution</option><option>Not classified</option></select><label for="verification">Index evidence</label><select id="verification"><option value="">All evidence</option><option value="true">Named source coverage found</option><option value="false">Not independently verified</option></select><label for="sort">Sort</label><select id="sort"><option value="opportunity">Open submissions first</option><option value="event">Conference date</option><option value="deadline">Submission deadline</option></select></div></div>
 <div class="table-shell"><table aria-label="Upcoming research conferences"><thead><tr><th>Conference</th><th>College / University</th><th>Conference date</th><th>Submission deadline</th><th>Location / mode</th><th>Indexing</th><th>Publication source</th></tr></thead><tbody id="rows">__ROWS__</tbody></table><div id="empty" hidden>No conferences match these filters.</div></div>
 <p class="note">Click a conference name for host sources, fees, submission links, templates and evidence. College / University lists source-backed hosts or organizers, not necessarily the physical venue. University types come from the public UGC directory where matched; event institution means the hosting role is not explicit. Research domains are automatically classified from titles. Open means a source-backed deadline has not passed; confirm portal availability and eligibility. Indexing claims do not guarantee publication or indexing.</p>
 </main><script>
@@ -138,12 +148,17 @@ function status(row,today){const x=row.dataset;
 }
 function refreshStatus(){const today=indiaToday();for(const r of rows){const [label,group,date]=status(r,today);r.dataset.status=group;r.dataset.deadline=date;const el=r.querySelector('.submission-status');el.textContent=label;el.className='submission-status '+group;r.querySelector('.due-date').textContent=dayLabel(date);}}
 function detail(r){return $(r.querySelector('.name').getAttribute('aria-controls'))}
-function filterRows(){refreshStatus();const q=$('search').value.trim().toLowerCase(),d=$('domain').value,s=$('submission').value,p=$('publication').value,l=$('location').value,m=$('mode').value,it=$('institution').value,v=$('verification').value,c=$('college').value;let n=0,open=0;
- for(const r of rows){const x=r.dataset,t=x.tags.split('|').filter(Boolean),dom=x.domains.split('|');const matches=(!q||(r.textContent+' '+detail(r).textContent).toLowerCase().includes(q))&&(!d||dom.includes(d))&&(!s||(s==='open'?['open','today'].includes(x.status):x.status===s))&&(!p||(p==='unknown'?!t.length:t.includes(p)))&&(!l||x.location===l)&&(!m||x.mode===m)&&(!it||x.institutionTypes.split('|').includes(it))&&(!c||(c==='__unknown__'?!x.institutionNames:x.institutionNames.split('|').includes(c)))&&(!v||x.verified===v)&&x.status!=='past';r.hidden=!matches;if(!matches){detail(r).hidden=true;r.querySelector('.name').setAttribute('aria-expanded','false')}if(matches){n++;if(['open','today'].includes(x.status))open++;}}
+function filterRows(){refreshStatus();const q=$('search').value.trim().toLowerCase(),d=$('domain').value,s=$('submission').value,p=$('publication').value,l=$('location').value,m=$('mode').value,it=$('institution').value,v=$('verification').value,c=$('college').value;let n=0,open=0;const today=indiaToday();
+ for(const r of rows){const x=r.dataset,t=x.tags.split('|').filter(Boolean),dom=x.domains.split('|');const matches=(!q||(r.textContent+' '+detail(r).textContent).toLowerCase().includes(q))&&(!d||dom.includes(d))&&(!s||(s==='open'?['open','today'].includes(x.status):['7','30'].includes(s)?(['open','today'].includes(x.status)&&x.deadline&&(Date.parse(x.deadline)-Date.parse(today))/86400000<=Number(s)):x.status===s))&&(!p||(p==='unknown'?!t.length:t.includes(p)))&&(!l||x.location===l)&&(!m||x.mode===m)&&(!it||x.institutionTypes.split('|').includes(it))&&(!c||(c==='__unknown__'?!x.institutionNames:x.institutionNames.split('|').includes(c)))&&(!v||x.verified===v)&&x.status!=='past';r.hidden=!matches;if(!matches){detail(r).hidden=true;r.querySelector('.name').setAttribute('aria-expanded','false')}if(matches){n++;if(['open','today'].includes(x.status))open++;}}
  $('count').textContent=n+' conference'+(n===1?'':'s')+' · '+open+' open or due today';empty.hidden=n!==0;
- const sort=$('sort').value;for(const r of [...rows].sort((a,b)=>{const x=sort==='deadline'?(a.dataset.deadline||'9999-12-31'):a.dataset.event,y=sort==='deadline'?(b.dataset.deadline||'9999-12-31'):b.dataset.event;return x.localeCompare(y)||a.dataset.event.localeCompare(b.dataset.event)})){tbody.append(r,detail(r));}
+ for(const b of document.querySelectorAll('[data-quick]')){b.setAttribute('aria-pressed',String(b.dataset.quick===s))}
+ const all=rows.filter(r=>r.dataset.status!=='past'),openAll=all.filter(r=>['open','today'].includes(r.dataset.status)).length;
+ const allBtn=document.querySelector('[data-quick=""]'),openBtn=document.querySelector('[data-quick="open"]');
+ if(allBtn)allBtn.textContent='All ('+all.length+')';if(openBtn)openBtn.textContent='Open ('+openAll+')';
+ const sort=$('sort').value;for(const r of [...rows].sort((a,b)=>{if(sort==='opportunity'){const rank=r=>['open','today'].includes(r.dataset.status)?0:1;const diff=rank(a)-rank(b);if(diff)return diff;if(rank(a)===0)return (a.dataset.deadline||'9999-12-31').localeCompare(b.dataset.deadline||'9999-12-31')||a.dataset.event.localeCompare(b.dataset.event)}const x=sort==='deadline'?(a.dataset.deadline||'9999-12-31'):a.dataset.event,y=sort==='deadline'?(b.dataset.deadline||'9999-12-31'):b.dataset.event;return x.localeCompare(y)||a.dataset.event.localeCompare(b.dataset.event)})){tbody.append(r,detail(r));}
 }
-for(const id of controls)$(id).addEventListener(id==='search'?'input':'change',filterRows);$('sort').addEventListener('change',filterRows);$('reset').addEventListener('click',()=>{for(const id of controls)$(id).value='';$('sort').value='event';filterRows()});
+for(const id of controls)$(id).addEventListener(id==='search'?'input':'change',filterRows);$('sort').addEventListener('change',filterRows);$('reset').addEventListener('click',()=>{for(const id of controls)$(id).value='';$('sort').value='opportunity';filterRows()});
 for(const r of rows){const button=r.querySelector('.name');button.addEventListener('click',()=>{const panel=detail(r);panel.hidden=!panel.hidden;button.setAttribute('aria-expanded',String(!panel.hidden));});}
+for(const b of document.querySelectorAll('[data-quick]'))b.addEventListener('click',()=>{$('submission').value=b.dataset.quick;filterRows()});
 filterRows();
 </script></body></html>'''

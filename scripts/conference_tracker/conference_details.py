@@ -133,6 +133,25 @@ def resolve_deadlines(candidates):
         else:grouped[kind]={"value":"","kind":kind,"conflict":True,"alternatives":list(unique.values())[:6]}
     return grouped
 
+def notification_evidence(pages,event,api):
+    candidates=[]
+    label=re.compile(r"\b(?:notification of (?:paper |abstract )?acceptance|(?:paper |abstract )?acceptance notification|notification of (?:paper |abstract )?rejection|acceptance (?:of papers|results))\b",re.I)
+    for page in pages:
+        lines=[clean(v) for v in page["text"].splitlines() if clean(v)]
+        for i,line in enumerate(lines):
+            if len(line)>240 or not label.search(line):continue
+            dates=date_values(line,api)
+            context=line
+            if not dates and i+1<len(lines) and re.fullmatch(r"[\w ,./–-]{4,65}",lines[i+1]):
+                nxt=lines[i+1]
+                if not EXCLUDE_DATE.search(nxt) and not GENERIC_DEADLINE.search(nxt):
+                    dates=date_values(nxt,api);context+=" | "+nxt
+            for date in dates:
+                if 0<=(dt.date.fromisoformat(event["start_date"])-dt.date.fromisoformat(date)).days<=550:
+                    candidates.append(evidence(date,page["url"],context))
+    unique={x["value"]:x for x in candidates}
+    return next(iter(unique.values())) if len(unique)==1 else {"conflict":True,"alternatives":list(unique.values())[:6]} if unique else {}
+
 def current_status(details, today, event_date):
     if event_date<today:return ("Event passed","past","")
     d=details.get("deadlines",{})
@@ -261,7 +280,7 @@ def check_index(candidate,cfg,api):
     except Exception:return None
 
 def empty_details(event,check="not_checked"):
-    return {"hosting_institutions":[],"host_schema":1,"domains":domains(event["name"]),"domain_basis":"Conference title (automatic classification)","deadlines":{},"opening_dates":{},"mode":None,"fees":[],"submission_links":[],"instruction_links":[],"template_links":[],"index_verification":[],"index_candidates":[],"detail_check":check,"details_checked_on":""}
+    return {"hosting_institutions":[],"host_schema":1,"domains":domains(event["name"]),"domain_basis":"Conference title (automatic classification)","deadlines":{},"opening_dates":{},"notification_date":{},"mode":None,"fees":[],"submission_links":[],"instruction_links":[],"template_links":[],"index_verification":[],"index_candidates":[],"detail_check":check,"details_checked_on":""}
 
 def analyze_pages(event,pages,api,cfg=None,check_indexes=True):
     valid=[]
@@ -276,7 +295,7 @@ def analyze_pages(event,pages,api,cfg=None,check_indexes=True):
         all_dates+=deadline_candidates(page,event,api);fees+=scan_fees(page);modes+=scan_mode(page,event)
         ls=page_links(page);sub+=ls["submission"];instr+=ls["instructions"];templates+=ls["template"]
     sub.sort(key=lambda x:0 if re.search(r"cmt3\.research\.microsoft\.com|easychair\.org|openreview\.net|forms\.gle|docs\.google\.com/forms|oxfordabstracts\.com",x.get("target",""),re.I) else 1)
-    result.update(deadlines=resolve_deadlines(all_dates),opening_dates=opening_dates(valid,event,api),fees=uniq(sorted(fees,key=lambda x:0 if re.search(r"student|scholar|ph\.?d",x["value"],re.I) else 1),max_count=5),submission_links=uniq(sub,"target",4),instruction_links=uniq(instr,"target",3),template_links=uniq(templates,"target",4),details_checked_on=api.TODAY.isoformat())
+    result.update(notification_date=notification_evidence(valid,event,api),deadlines=resolve_deadlines(all_dates),opening_dates=opening_dates(valid,event,api),fees=uniq(sorted(fees,key=lambda x:0 if re.search(r"student|scholar|ph\.?d",x["value"],re.I) else 1),max_count=5),submission_links=uniq(sub,"target",4),instruction_links=uniq(instr,"target",3),template_links=uniq(templates,"target",4),details_checked_on=api.TODAY.isoformat())
     # Hybrid wins over clearly separate online/in-person statements; never guess based on registration.
     mode_names={m["value"] for m in modes}
     if "Hybrid" in mode_names:result["mode"]=next(m for m in modes if m["value"]=="Hybrid")
@@ -328,7 +347,13 @@ def enrich(rows,state,cfg,api,force=False):
         if not force and 0<=age<int(cfg.get("detail_cache_days",2)) and v.get("data",{}).get("detail_check")=="checked" and v.get("data",{}).get("host_schema")==1:r["details"]=v["data"]
         else:
             r["details"]=v.get("data",empty_details(r));pending.append(r)
-    pending.sort(key=lambda r:cache.get(pub.cache_key(r,api),{}).get("checked_at",""))
+    def priority(r):
+        v=cache.get(pub.cache_key(r,api),{})
+        checked=v.get("checked_at","")
+        deadlines=v.get("data",{}).get("deadlines",{})
+        near=any(api.TODAY.isoformat()<=x.get("value","")<=(api.TODAY+dt.timedelta(days=14)).isoformat() for x in deadlines.values())
+        return (not bool(near),checked) if checked else (False,"")
+    pending.sort(key=priority)
     budget=int(cfg.get("max_detail_events_per_run",120))
     with concurrent.futures.ThreadPoolExecutor(max_workers=min(8,max(1,int(cfg.get("workers",8))))) as pool:
         future={pool.submit(scan_event,r,cfg,api):r for r in pending[:budget]}

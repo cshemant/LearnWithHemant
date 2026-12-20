@@ -16,6 +16,7 @@ import conference_details as detail
 import portal_view as portal
 import host_institutions as hosts
 import cfp_queue
+import organizer_queue
 
 ROOT = Path(__file__).resolve().parent
 INDIA_TZ = dt.timezone(dt.timedelta(hours=5, minutes=30), "IST")
@@ -787,7 +788,11 @@ def build_search_targets(registry,state,cfg):
     cross=min(budget,int(cfg.get("cross_campus_search_queries",12)),len(topics))
     offset=(TODAY.toordinal()*4+dt.datetime.now(INDIA_TZ).hour//6)*max(1,cross)%max(1,len(topics))
     rotated=(topics[offset:]+topics[:offset])[:cross]
-    queries=[{"url":"discipline:"+topic,"name":topic,"query":f'India university college {topic} conference "call for papers" ({TODAY.year} OR {TODAY.year+1})'} for topic in rotated]
+    # Mix discovery intents without increasing the existing query budget.
+    # Many university notices use an abstract/paper deadline instead of "call for papers".
+    slot=TODAY.toordinal()*4+dt.datetime.now(INDIA_TZ).hour//6
+    intents=(' "call for papers"',' "abstract submission"',' "paper submission deadline"',' "conference brochure"')
+    queries=[{"url":"discipline:"+topic,"name":topic,"query":f'India university college {topic} conference{intents[(slot+i)%len(intents)]} ({TODAY.year} OR {TODAY.year+1})'} for i,topic in enumerate(rotated)]
     # Reserve queries for institutions that are more likely to host research.
     campus=sorted(registry.values(),key=lambda x:(history.get(x["url"],""),x.get("directory") not in ("UGC","ROR"),x["name"]))
     return queries+campus[:budget-cross]
@@ -1394,7 +1399,8 @@ def collect(cfg,state_dir,output=None):
     cached=state.setdefault("source_cache",{})
     # Prioritized indexed discovery before costly rotating campus crawls.
     cfp_stats=cfp_queue.collect(state,cfg,sys.modules[__name__],checkpoint)
-    success=0;results_count=cfp_stats["verified"];productive_sources=0;search_success=0
+    organizer_stats=organizer_queue.collect(state,cfg,sys.modules[__name__],checkpoint)
+    success=0;results_count=cfp_stats["verified"]+organizer_stats["verified"];productive_sources=0;search_success=0
     for source in search_targets:
         try:
             rs=search_discovery(source,cfg)
@@ -1459,7 +1465,7 @@ def collect(cfg,state_dir,output=None):
         "institutions_scanned_ever":sum(bool(scan_report.get(v["url"],{}).get("last_attempt")) for v in registry.values()),
         "priority_campuses_scanned":sum(s.get("scan_depth")=="deep" for s in selected),
         "aishe_seed_domains":sum(bool(s.get("aishe_id")) for s in registry.values()),
-        "sources_returning_no_rows":success-productive_sources,"cfp":cfp_stats,
+        "sources_returning_no_rows":success-productive_sources,"cfp":cfp_stats,"organizer_submissions":organizer_stats,
         "sources_failed":len(sources)-success}
     state["last_collection"]=report
     if results_count:state["last_productive_collection"]=report["completed_at"]
@@ -1505,7 +1511,12 @@ def publish_collected(cfg,output,state_dir):
     atomic_json(file,state)
     count=publish(rows,output)
     open_count=sum(detail.current_status(r.get("details",{}),TODAY,start_date(r["start_date"]))[1] in ("open","today") for r in rows)
-    atomic_json(state_dir/"coverage.json", {**report,"updated_at":dt.datetime.now(INDIA_TZ).isoformat(),
+    quality={"institution_identified":sum(bool(hosts.hosts(r.get("details",{}))) for r in rows),
+             "deadline_evidence":sum(any(v.get("value") and v.get("url") and not v.get("conflict") for v in r.get("details",{}).get("deadlines",{}).values()) for r in rows),
+             "conflicting_deadlines":sum(any(v.get("conflict") for v in r.get("details",{}).get("deadlines",{}).values()) for r in rows),
+             "publication_evidence":sum(bool(r.get("publication_claims")) for r in rows),
+             "independent_index_source":sum(bool(r.get("details",{}).get("index_verification")) for r in rows)}
+    atomic_json(state_dir/"coverage.json", {**report,"quality":quality,"updated_at":dt.datetime.now(INDIA_TZ).isoformat(),
         "last_productive_collection":state.get("last_productive_collection"),"published":count,"open_due":open_count,
         "previous_published":len(previous),"net_change":count-len(previous),
         "target":int(cfg.get("conference_target",500)),"target_reached":count>=int(cfg.get("conference_target",500))})

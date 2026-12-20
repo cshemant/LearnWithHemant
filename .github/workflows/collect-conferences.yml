@@ -33,6 +33,7 @@ jobs:
       - name: Collect one bounded batch
         timeout-minutes: 150
         env:
+          CONFERENCE_EXPORT_TOKEN: ${{ secrets.CONFERENCE_EXPORT_TOKEN }}
           BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
         run: python scripts/conference_tracker/conference_tracker.py --collect-only
       - name: Save collection checkpoint
