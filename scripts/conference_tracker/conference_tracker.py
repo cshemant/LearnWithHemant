@@ -17,6 +17,7 @@ import portal_view as portal
 import host_institutions as hosts
 import cfp_queue
 import organizer_queue
+import research_quality as quality_tools
 
 ROOT = Path(__file__).resolve().parent
 INDIA_TZ = dt.timezone(dt.timedelta(hours=5, minutes=30), "IST")
@@ -709,13 +710,17 @@ def crawl_institution(source,cfg):
                         # Only conference-linked documents; do not OCR arbitrary images.
                         if re.search(r"conference|symposium|congress|cfp",label+" "+link,re.I) or (CONF.search(text(root)[:1200]) and re.search(r"brochure|poster",label,re.I)):rank=8
                     if rank>=2:pending.append((link,rank+3))
-                if len(seen)==1 and cfg.get("sitemap_discovery",True):
+                if successes==1 and cfg.get("sitemap_discovery",True):
                     pending.extend(sitemap_candidates(final,cfg))
                 # Bound huge navigation menus and repeated links.
                 pending=list(dict((v[0],v) for v in sorted(pending,key=lambda x:x[1])).values())
                 pending=sorted(pending,key=lambda x:x[1],reverse=True)[:max(12,cap*3)]
         except Exception as ex:
-            failures.append(classify_fetch_error(ex))
+            reason=classify_fetch_error(ex)
+            failures.append(reason)
+            if u==base and source.get("kind")!="event" and quality_tools.retryable({"status":"failed","error":reason}):
+                alt=quality_tools.alternate_home(base)
+                if alt and alt not in seen and same_institution(alt,base):pending.insert(0,(alt,99))
             LOG.debug("%s: %s",u,ex)
     if not successes:
         from collections import Counter
@@ -794,7 +799,12 @@ def build_search_targets(registry,state,cfg):
     intents=(' "call for papers"',' "abstract submission"',' "paper submission deadline"',' "conference brochure"')
     queries=[{"url":"discipline:"+topic,"name":topic,"query":f'India university college {topic} conference{intents[(slot+i)%len(intents)]} ({TODAY.year} OR {TODAY.year+1})'} for i,topic in enumerate(rotated)]
     # Reserve queries for institutions that are more likely to host research.
+    reports=state.get("institution_scan_report",{})
+    # Reserve some search slots for recoverable failed campuses, prioritizing least recently queried.
     campus=sorted(registry.values(),key=lambda x:(history.get(x["url"],""),x.get("directory") not in ("UGC","ROR"),x["name"]))
+    failed=[x for x in campus if quality_tools.retryable(reports.get(x["url"],{}))]
+    retry=failed[:min(4,max(0,budget-cross))]
+    campus=retry+[x for x in campus if x not in retry]
     return queries+campus[:budget-cross]
 
 def read_json(path,default):
@@ -945,17 +955,19 @@ def doc_text(raw,url,cfg):
     if raw.startswith(b"%PDF"):
         try:
             reader=PdfReader(io.BytesIO(raw))
-            pages=[p.extract_text() or "" for p in reader.pages[:4]]
+            pages=[p.extract_text() or "" for p in reader.pages[:min(10,int(cfg.get("pdf_text_pages",8)))]]
             txt="\n".join(pages)
-            if len(tidy(txt))>=100:return txt
+            if len(tidy(txt))>=100 and re.search(r"conference|symposium|congress|submission|important dates",txt,re.I):return txt
         except Exception:txt=""
         # Scanned PDF, optional system tools; never execute document contents.
         if not cfg.get("ocr_enabled",True) or not shutil.which("pdftoppm") or not shutil.which("tesseract"):return txt
-        with tempfile.TemporaryDirectory() as td:
-            src=Path(td)/"brochure.pdf";src.write_bytes(raw)
-            prefix=Path(td)/"page"
-            subprocess.run(["pdftoppm","-f","1","-l","2","-r","160","-png",str(src),str(prefix)],check=True,timeout=40,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
-            return "\n".join(ocr_image(p) for p in sorted(Path(td).glob("page-*.png")))
+        try:
+            with tempfile.TemporaryDirectory() as td:
+                src=Path(td)/"brochure.pdf";src.write_bytes(raw)
+                prefix=Path(td)/"page"
+                subprocess.run(["pdftoppm","-f","1","-l","3","-r","160","-png",str(src),str(prefix)],check=True,timeout=40,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+                return txt+"\n"+"\n".join(ocr_image(p) for p in sorted(Path(td).glob("page-*.png")))
+        except (OSError,subprocess.SubprocessError):return txt
     if not cfg.get("ocr_enabled",True) or not shutil.which("tesseract"):return ""
     with tempfile.TemporaryDirectory() as td:
         p=Path(td)/"poster";p.write_bytes(raw);return ocr_image(p)
@@ -1188,7 +1200,7 @@ def deduplicate(rows,months=30):
     for r in found.values():
         u=r["external_url"]
         if u==r.get("source") and re.search(r"conferences/?|conference\.php",u,re.I):k=(normalized(r["name"]),r["start_date"],normalized(r["location"]))
-        else:k=(u.rstrip("/"),r["start_date"])
+        else:k=(quality_tools.canonical_event_url(u),r["start_date"])
         old=final.get(k)
         if not old or len(r["name"])>len(old["name"]):
             if old and not r.get("contact"):r["contact"]=old.get("contact","")
@@ -1368,7 +1380,10 @@ def select_institutions(registry,state,cfg):
     priority_limit=min(max(0,limit-len(deep)),int(cfg.get("research_scan_budget",220)))
     priority=[s for s in candidates if domain_key(s["url"]) not in seen and known(s) and days(s.get("last_scan",""))>=1][:priority_limit]
     seen.update(domain_key(s["url"]) for s in priority)
-    broad=[s for s in candidates if domain_key(s["url"]) not in seen and days(s.get("last_scan",""))>=1][:max(0,limit-len(deep)-len(priority))]
+    available=[s for s in candidates if domain_key(s["url"]) not in seen and days(s.get("last_scan",""))>=1]
+    room=max(0,limit-len(deep)-len(priority))
+    retry=[s for s in available if quality_tools.retryable(reports.get(s["url"],{})) and days(s.get("last_scan",""))>=3][:min(15,room)]
+    broad=retry+[s for s in available if s not in retry][:room-len(retry)]
     for s in deep:s["scan_depth"]="deep"
     for s in priority+broad:s["scan_depth"]="broad"
     return deep+priority+broad
@@ -1400,9 +1415,10 @@ def collect(cfg,state_dir,output=None):
     # Prioritized indexed discovery before costly rotating campus crawls.
     cfp_stats=cfp_queue.collect(state,cfg,sys.modules[__name__],checkpoint)
     organizer_stats=organizer_queue.collect(state,cfg,sys.modules[__name__],checkpoint)
-    success=0;results_count=cfp_stats["verified"]+organizer_stats["verified"];productive_sources=0;search_success=0
+    search_attempts=0;search_errors=0;success=0;results_count=cfp_stats["verified"]+organizer_stats["verified"];productive_sources=0;search_success=0
     for source in search_targets:
         try:
+            search_attempts+=1
             rs=search_discovery(source,cfg)
             search_history[source["url"]]=now.isoformat()
             if rs:
@@ -1412,6 +1428,7 @@ def collect(cfg,state_dir,output=None):
                 search_success+=1
                 checkpoint()
         except Exception as ex:
+            search_errors+=1
             LOG.warning("Search discovery failed for %s: %s",source["name"],classify_fetch_error(ex))
             if isinstance(ex,urllib.error.HTTPError) and ex.code in (401,403,429):
                 LOG.warning("Search API unavailable or rate-limited; direct public sources still processed.")
@@ -1461,6 +1478,7 @@ def collect(cfg,state_dir,output=None):
         "registry_size":len(registry),"sources_attempted":len(sources),"sources_successful":success,
         "institutions_scanned":len(selected),"raw_rows_today":results_count,
         "search_api_enabled":bool(os.environ.get("BRAVE_SEARCH_API_KEY")),
+        "search_attempts":search_attempts,"search_errors":search_errors,
         "productive_sources":productive_sources,"search_successful_with_events":search_success,
         "institutions_scanned_ever":sum(bool(scan_report.get(v["url"],{}).get("last_attempt")) for v in registry.values()),
         "priority_campuses_scanned":sum(s.get("scan_depth")=="deep" for s in selected),

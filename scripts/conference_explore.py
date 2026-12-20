@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 import portal_view as portal
 import conference_details as details
 import host_institutions as hosts
+import research_quality as quality_tools
 
 BASE="https://learnwithhemant.com/research/conferences/"
 CATEGORIES={
@@ -23,6 +24,12 @@ CATEGORIES={
 }
 # Region page generated only when location explicitly includes a state or known Rajasthan city.
 CATEGORIES["rajasthan"]=("Rajasthan",lambda r:bool(re.search(r"\b(?:Rajasthan|Jaipur|Jodhpur|Udaipur|Kota|Ajmer|Bikaner|Bhilwara|Sikar|Alwar|Pilani)\b",r["location"],re.I)))
+CATEGORIES.update({
+    "ieee-open":("IEEE publication claims with open submissions",lambda r:"IEEE Xplore" in r.get("publication_tags",[]) and details.current_status(r["details"],today(),dt.date.fromisoformat(r["start_date"]))[1] in ("open","today")),
+    "hybrid":("Hybrid conferences",lambda r:(r["details"].get("mode") or {}).get("value")=="Hybrid"),
+    "iit-nit-iim":("IIT, NIT and IIM conferences",lambda r:any(re.search(r"\b(?:IIT|NIT|IIM|Indian Institute of (?:Technology|Management)|National Institute of Technology)\b",h["value"],re.I) and h.get("role") in ("Host","Organizer","Co-organizer") for h in hosts.hosts(r["details"]))),
+    "fees-under-3000":("Conferences listing an INR fee up to ₹3,000",lambda r:any(n<=3000 for n in quality_tools.fee_amounts(r["details"]))),
+})
 def today():return dt.datetime.now(dt.timezone(dt.timedelta(hours=5,minutes=30))).date()
 def esc(v):return html.escape(str(v or ""),quote=True)
 def load_rows(data):
@@ -45,7 +52,7 @@ def jsonld(r):
     if hs:obj["organizer"]=[{"@type":"Organization","name":h["value"]} for h in hs]
     return '<script type="application/ld+json">'+json.dumps(obj,ensure_ascii=False).replace("<","\\u003c")+'</script>'
 def generate(dest,rows,wrap_listing,wrap_event):
-    urls=[BASE]
+    urls=[BASE,BASE+"tools/"]
     manifest_path=dest/"generated-pages.json"
     try:old=json.loads(manifest_path.read_text(encoding="utf-8"))
     except (OSError,ValueError):old={}

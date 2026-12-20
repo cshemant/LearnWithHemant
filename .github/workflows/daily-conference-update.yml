@@ -28,6 +28,7 @@ jobs:
         run: |
           python scripts/publish_conferences.py scripts/conference_tracker/output/index.html
           python scripts/validate_conference_publish.py
+          python scripts/conference_tracker/test_research_quality.py --published
       - name: Commit refreshed data
         run: |
           git config user.name 'github-actions[bot]'
@@ -49,8 +50,8 @@ jobs:
           mkdir -p "$PROD/research/conferences"
           cp -a research/conferences/. "$PROD/research/conferences/"
           mkdir -p "$PROD/functions/api"
-          cp functions/api/conference-submissions.js "$PROD/functions/api/"
-          git -C "$PROD" add research/conferences/ functions/api/conference-submissions.js
+          cp functions/api/conference-submissions.js functions/api/conference-alerts.js "$PROD/functions/api/"
+          git -C "$PROD" add research/conferences/ functions/api/conference-submissions.js functions/api/conference-alerts.js
           if git -C "$PROD" diff --cached --quiet; then exit 0; fi
           git -C "$PROD" commit -m 'Publish refreshed conference directory'
           git -C "$PROD" push origin HEAD:production

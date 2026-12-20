@@ -1,0 +1,27 @@
+name: Research Conference Alerts
+on:
+  schedule:
+    - cron: '0 0,1,2 * * *' # 05:30, 06:30, 07:30 IST (bounded retries)
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: research-conference-alert-mail
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Send opted-in conference digest
+        env:
+          TOKEN: ${{ secrets.CONFERENCE_ALERT_JOB_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::notice::Alerts disabled until CONFERENCE_ALERT_JOB_TOKEN is configured."
+            exit 0
+          fi
+          curl --silent --show-error --fail-with-body --max-time 800 \
+            -X POST https://learnwithhemant.com/api/conference-alerts \
+            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+            -d '{"action":"digest"}'

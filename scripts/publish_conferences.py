@@ -6,6 +6,8 @@ sys.path.insert(0,str(ROOT/'scripts/conference_tracker'))
 import portal_view as portal
 import conference_explore as explore
 import conference_details as details
+import research_quality as quality_tools
+import host_institutions as hosts
 HEADER=(ROOT/'scripts/conference_header.html').read_text(encoding='utf-8')
 FOOTER=(ROOT/'scripts/conference_footer.html').read_text(encoding='utf-8')
 CSS=(ROOT/'scripts/conference_styles.css').read_text(encoding='utf-8')
@@ -45,8 +47,9 @@ def wrap_listing(s,canonical=explore.BASE,heading=None,browse="",category=False)
     s=re.sub(r'(<h1>.*?</h1>\s*<div class="meta">.*?</div>)\s*(<div class="conference-toolbar">.*?</div>)',r'<div class="conference-heading"><div>\1</div>\2</div>',s,count=1,flags=re.S)
     s=s.replace("n+' conference'+(n===1?'':'s')+' · '+open+' open or due today'","n+' total · '+open+' open/due'")
     s=re.sub(r'<div class="meta">Learn With Hemant · Data refreshed[^<]*</div>','',s,count=1)
-    quick='<div class="conference-quick"><div class="quick-options" aria-label="Submission filters"><button type="button" data-quick="" aria-pressed="true">All</button><button type="button" data-quick="open" aria-pressed="false">Open</button><button type="button" data-quick="7" aria-pressed="false">Due in 7 days</button><button type="button" data-quick="30" aria-pressed="false">Due in 30 days</button></div>'+search_markup+'<a class="conference-submit" href="/research/conferences/submit/">Submit conference</a></div>'
+    quick='<div class="conference-quick"><div class="quick-options" aria-label="Submission filters"><button type="button" data-quick="" aria-pressed="true">All</button><button type="button" data-quick="open" aria-pressed="false">Open</button><button type="button" data-quick="7" aria-pressed="false">Due in 7 days</button><button type="button" data-quick="30" aria-pressed="false">Due in 30 days</button></div>'+search_markup+'<a class="conference-submit" href="/research/conferences/tools/">Research tools</a><a class="conference-submit" href="/research/conferences/submit/">Submit conference</a></div>'
     if category and heading and 'publication claims' in heading:quick+='<p class="muted">Organizer claims are not a guarantee of publication or indexing. Check the evidence in each event.</p>'
+    if category and heading and 'INR fee' in heading:quick+='<p class="muted">At least one advertised registration fee fits this range. Eligibility, tax and publication charges may differ.</p>'
     if category:quick='<a class="conference-back" href="/research/conferences/">All conferences</a>'+quick
     s=s.replace('<section id="filter-panel" hidden>',quick+'<section id="filter-panel" hidden>',1)
     toggle="<script>document.getElementById('filter-toggle').addEventListener('click',function(){const p=document.getElementById('filter-panel');p.hidden=!p.hidden;this.setAttribute('aria-expanded',String(!p.hidden));this.textContent=p.hidden?'Filters ▾':'Filters ▴';});</script>"
@@ -59,7 +62,7 @@ def wrap_event(r,canonical,structured):
     slug=portal.event_slug(r)
     panel=portal.details_panel(r).replace(f'<h2>{title}</h2>','',1).replace(f' · <a href="/research/conferences/event/{slug}/">Conference details</a>','',1)
     base=re.search(r'<style>(.*?)</style>',portal.PATTERN,re.S).group(1)
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | Learn with Hemant</title><meta name="description" content="{desc}"><link rel="canonical" href="{canonical}"><link rel="stylesheet" href="/style.css"><link rel="icon" href="/brand-logo.png"><style>{base}{CSS}</style>{structured}</head><body class="conference-page home-v2-body">{HEADER}<main class="conference-main" data-calendar-event="{r['start_date']}" data-event-slug="{slug}" data-deadline="{e(day)}" data-status="{group}" data-checked="{e(r["details"].get("details_checked_on",""))}" data-stale="{str(r["details"].get("detail_check")=="stale").lower()}"><a href="/research/conferences/">All conferences</a><h1>{title}</h1><p>{portal.fmt(r['start_date'])} · {e(r['location'])} · {e(status)}</p>{panel}</main>{FOOTER}{CALENDAR_JS}</body></html>"""
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | Learn with Hemant</title><meta name="description" content="{desc}"><link rel="canonical" href="{canonical}"><link rel="stylesheet" href="/style.css"><link rel="icon" href="/brand-logo.png"><style>{base}{CSS}</style>{structured}</head><body class="conference-page home-v2-body">{HEADER}<main class="conference-main" data-calendar-event="{r['start_date']}" data-event-slug="{slug}" data-deadline="{e(day)}" data-status="{group}" data-checked="{e(r["details"].get("details_checked_on",""))}" data-stale="{str(r["details"].get("detail_check")=="stale").lower()}"><a href="/research/conferences/">All conferences</a> · <a href="/research/conferences/tools/#event={slug}">Save or compare</a><h1>{title}</h1><p>{portal.fmt(r['start_date'])} · {e(r['location'])} · {e(status)}</p>{panel}</main>{FOOTER}{CALENDAR_JS}</body></html>"""
 def publish(source):
     dest=ROOT/'research/conferences';dest.mkdir(parents=True,exist_ok=True)
     data=source.with_name('conferences.json')
@@ -68,6 +71,7 @@ def publish(source):
     if not rows:raise ValueError("No upcoming conferences; website left unchanged")
     rendered=wrap_listing(source.read_text(encoding='utf-8'),browse=explore.browse_links(rows))
     (dest/'index.html').write_text(rendered,encoding='utf-8')
+    quality_tools.tools_feed(rows,explore.today(),dest/'research-tools.json',portal,details,hosts)
     shutil.copy2(data,dest/data.name)
     count=explore.generate(dest,rows,wrap_listing,wrap_event)
     print(f"Generated {count} SEO sitemap URLs")

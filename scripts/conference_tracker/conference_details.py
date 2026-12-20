@@ -6,6 +6,7 @@ Details from the matching event edition are distinct from title classification.
 from __future__ import annotations
 import concurrent.futures, datetime as dt, logging, re, urllib.parse
 import publication_tracker as pub
+import research_quality as quality_tools
 import host_institutions as hosts
 LOG=logging.getLogger("conference_tracker")
 DOMAINS={
@@ -98,8 +99,10 @@ def deadline_candidates(page,event,api):
         try:event_date=dt.date.fromisoformat(event["start_date"])
         except ValueError:continue
         ds=[x for x in ds if 0<=(event_date-dt.date.fromisoformat(x)).days<=550]
-        if len(ds)==2 and re.search(r"20\d{2}\s*(?:–|—|to|-)\s*(?:[A-Za-z]+[. ]+\d|\d)",context,re.I):
-            ds=[max(ds)]  # explicit "from date – to date" window; last date is deadline
+        if len(ds)==2 and EXTENDED.search(context) and re.search(r"\bfrom\b.{0,120}\bto\b",context,re.I):
+            ds=[ds[1]]
+        elif len(ds)==2 and not EXTENDED.search(context) and re.search(r"20\d{2}\s*(?:–|—|to|-)\s*(?:[A-Za-z]+[. ]+\d|\d)",context,re.I):
+            ds=[max(ds)]
         if len(ds)==1:out.append(evidence(ds[0],page["url"],context,kind=kind,extended=bool(EXTENDED.search(context))))
         elif len(ds)>1:
             # Multiple dates without explicit mapping are conflicts, not a latest-date guess.
@@ -303,6 +306,8 @@ def analyze_pages(event,pages,api,cfg=None,check_indexes=True):
     result["index_candidates"]=index_candidates(valid)
     if check_indexes and cfg:
         result["index_verification"]=[v for c in result["index_candidates"] if (v:=check_index(c,cfg,api))]
+        result["ieee_edition"]=quality_tools.ieee_edition(event,valid,api,cfg)
+        result["serial_source_matches"]=quality_tools.serial_matches(valid,api)
     return result
 
 def read_page(url,cfg,api):
@@ -344,7 +349,7 @@ def enrich(rows,state,cfg,api,force=False):
         try:age=(api.TODAY-dt.date.fromisoformat(v["checked_at"])).days
         except (KeyError,ValueError,TypeError):age=999
         # Shorter refresh for near deadlines; old cache never restamps freshness.
-        if not force and 0<=age<int(cfg.get("detail_cache_days",2)) and v.get("data",{}).get("detail_check")=="checked" and v.get("data",{}).get("host_schema")==1:r["details"]=v["data"]
+        if not force and 0<=age<int(cfg.get("detail_cache_days",2)) and v.get("data",{}).get("detail_check")=="checked" and v.get("data",{}).get("host_schema")==1 and "serial_source_matches" in v.get("data",{}):r["details"]=v["data"]
         else:
             r["details"]=v.get("data",empty_details(r));pending.append(r)
     def priority(r):

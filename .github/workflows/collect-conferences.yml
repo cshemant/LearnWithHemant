@@ -30,10 +30,14 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install -r scripts/conference_tracker/requirements.txt
+      - name: Install optional brochure OCR tools
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils tesseract-ocr
+        continue-on-error: true
       - name: Collect one bounded batch
         timeout-minutes: 150
         env:
           CONFERENCE_EXPORT_TOKEN: ${{ secrets.CONFERENCE_EXPORT_TOKEN }}
+          ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
           BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
         run: python scripts/conference_tracker/conference_tracker.py --collect-only
       - name: Save collection checkpoint

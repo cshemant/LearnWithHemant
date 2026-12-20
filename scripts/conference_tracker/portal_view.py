@@ -4,6 +4,7 @@ import datetime as dt, html, re, urllib.parse, hashlib
 import conference_details as det
 import publication_tracker as pub
 import host_institutions as hosts
+import research_quality as quality_tools
 
 def event_slug(r):
     key=(r["external_url"].rstrip("/")+"|"+r["start_date"]+"|"+r["name"].casefold()).encode("utf-8")
@@ -65,6 +66,12 @@ def details_panel(r):
     verification="".join(f'<div class="entry">{a(x["url"],x["index"]+" — "+x["source_name"])} <span class="muted">{e(x["scope"])}</span></div>' for x in v)
     if not verification:verification='<p class="muted">Not independently verified for this edition. Organizer claims are not indexing guarantees.</p>'
     verification+='<div class="link-line">Check official databases: '+a("https://www.scopus.com/sources","Scopus Sources")+' · '+a("https://mjl.clarivate.com/","Web of Science Master Journal List")+' · '+a("https://ieeexplore.ieee.org/","IEEE Xplore")+'</div>'
+    ieee=d.get("ieee_edition",{})
+    if ieee:verification+='<p>'+source_link(ieee,"IEEE edition match")+' · '+e(ieee.get("scope",""))+'</p>'
+    for match in d.get("serial_source_matches",[]):
+        verification+='<p>'+source_link(match,match["source_name"])+' · '+e(match["scope"])+'</p>'
+    signals=quality_tools.signals(r)
+    review='<p class="muted">'+e(" · ".join(signals) if signals else "No evidence gaps flagged by current checks; not an accreditation or guarantee.")+'</p>'
     mode=d.get("mode");mode_html=source_link(mode,mode["value"]) if mode else '<span class="muted">Not explicitly stated</span>'
     ct=r.get("contact","")
     if re.fullmatch(r"[\w.+%-]+@[\w.-]+\.[A-Za-z]{2,}",ct):contact=f'<a href="mailto:{e(ct)}">{e(ct)}</a>'
@@ -77,7 +84,7 @@ def details_panel(r):
       <div class="detail-grid">
         <section><h3>Submission dates</h3>{deadline_items(d)}<h3>Acceptance notification</h3>{notification_html(d)}<h3>Submit paper or abstract</h3>{detail_links(d.get("submission_links",[]),"Submission link")}<h3>Call for papers / guidelines</h3>{detail_links(d.get("instruction_links",[]),"Guidelines")}</section>
         <section><h3>Registration fees</h3>{fee_html}<h3>Conference mode</h3><p>{mode_html}</p><h3>Paper templates</h3>{detail_links(d.get("template_links",[]),"Template")}</section>
-        <section><h3>Hosting institution</h3>{host_details(d)}<h3>Publication evidence</h3>{claims(r,"publication")}<h3>Indexing evidence</h3>{claims(r,"indexing")}{verification}<h3>Organizer contact</h3><p>{contact}</p></section>
+        <section><h3>Hosting institution</h3>{host_details(d)}<h3>Publication evidence</h3>{claims(r,"publication")}<h3>Indexing evidence</h3>{claims(r,"indexing")}{verification}<h3>Verification profile</h3>{review}<h3>Organizer contact</h3><p>{contact}</p></section>
       </div>
     </div>'''
 
