@@ -26,3 +26,18 @@
 .conference-page tr.expanded .more-publications{display:none}
 .conference-page .more-publications{font-size:11px;color:#1458a5;display:block}
 @media(max-width:760px){.conference-page tr.conference td{padding:5px 0}.conference-page .more-publications{grid-column:2}}
+
+/* Compact listing: retain qualifiers in expanded rows and detail panels. */
+.conference-page tr.conference[data-status="open"] .due-date,
+.conference-page tr.conference[data-status="today"] .due-date{color:#166534}
+.conference-page tr.conference[data-status="passed"] .due-date,
+.conference-page tr.conference[data-status="past"] .due-date{color:#b91c1c}
+.conference-page tr.conference[data-status="conditional"] .due-date,
+.conference-page tr.conference[data-status="upcoming"] .due-date{color:#925b08}
+.conference-page tr.conference[data-status="unknown"] .due-date{color:#64748b}
+.conference-page tr.conference:not(.expanded) td[data-label="Submission"] .submission-status,
+.conference-page tr.conference:not(.expanded) td[data-label="College / University"] .host > .muted,
+.conference-page tr.conference:not(.expanded) td[data-label="Publication source"] .claim > .muted{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0;
+}
