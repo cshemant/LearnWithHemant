@@ -6185,3 +6185,49 @@ body.home-v2-body .verified-badge {
   margin-left:8px;
   vertical-align:middle;
 }
+
+
+/* Research menu: stable hover target and keyboard navigation. */
+@media (min-width:981px) {
+  .nav-links .research-dropdown, .home-v2-links .research-dropdown {
+    align-self:stretch;
+    display:inline-flex;
+  }
+  .nav-links .research-dropdown > .nav-dropdown-trigger,
+  .home-v2-links .research-dropdown > .nav-dropdown-trigger {
+    transform:none;
+    min-height:32px !important;
+    white-space:nowrap;
+  }
+  .research-dropdown > .nav-dropdown-menu {
+    top:100%;
+    width:240px;
+    min-width:240px;
+  }
+  .research-dropdown:hover > .nav-dropdown-menu,
+  .research-dropdown:focus-within > .nav-dropdown-menu {
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;
+    transform:translate(-50%,0);
+  }
+  .research-dropdown > .nav-dropdown-menu:after {
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    top:-8px;
+    height:8px;
+  }
+}
+.mobile-menu-links details:has(a[href="/research/conferences/"]):not([open]) > .mobile-menu-tools-panel {
+  display:none !important;
+}
+
+/* Remove underline from header and navigation links */
+.site-header a,
+.site-header a:hover,
+.site-header a:focus-visible,
+.mobile-menu-links a:hover {
+    text-decoration: none !important;
+}
