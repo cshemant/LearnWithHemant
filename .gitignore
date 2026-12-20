@@ -1,0 +1,5 @@
+
+__pycache__/
+*.pyc
+/scripts/conference_tracker/state/run.lock
+/scripts/conference_tracker/state/run.log
