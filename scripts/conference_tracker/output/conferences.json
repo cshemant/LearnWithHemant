@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:26:23+05:30",
+  "updated_at": "2026-12-20T20:21:23+05:30",
   "publication_note": "Organizer claims do not guarantee future indexing; source coverage matches are limited to named sources. Details are source-backed where available.",
   "conferences": [
     {
@@ -741,6 +741,160 @@
       }
     },
     {
+      "name": "Engineering Advances 2026: Third International Conference",
+      "start_date": "2026-12-30",
+      "location": "Loni, India",
+      "external_url": "https://engineeringadvances.com/",
+      "contact": "https://engineeringadvances.com/contact.php",
+      "publication": "Elsevier (selected papers; planned); Journal (selected papers; planned); Proceedings (selected papers; planned)",
+      "indexing": "Scopus (proposed); Web of Science (proposed)",
+      "publication_claims": [
+        {
+          "category": "Elsevier",
+          "status": "selected papers; planned",
+          "url": "https://engineeringadvances.com/",
+          "excerpt": "journals or proceedings indexed in major academic databases such as Elsevier Scopus and Web of Science, subject to their respective editorial, quality and"
+        },
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://engineeringadvances.com/",
+          "excerpt": "Selected papers may also be recommended for publication in journals or proceedings indexed in major academic databases such as Elsevier Scopus and"
+        },
+        {
+          "category": "Proceedings",
+          "status": "selected papers; planned",
+          "url": "https://engineeringadvances.com/",
+          "excerpt": "papers may also be recommended for publication in journals or proceedings indexed in major academic databases such as Elsevier Scopus and Web of"
+        },
+        {
+          "category": "Scopus",
+          "status": "proposed",
+          "url": "https://engineeringadvances.com/",
+          "excerpt": "or proceedings indexed in major academic databases such as Elsevier Scopus and Web of Science, subject to their respective editorial, quality and indexing"
+        },
+        {
+          "category": "Web of Science",
+          "status": "proposed",
+          "url": "https://engineeringadvances.com/",
+          "excerpt": "indexed in major academic databases such as Elsevier Scopus and Web of Science, subject to their respective editorial, quality and indexing criteria."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Elsevier",
+        "Journal",
+        "Proceedings",
+        "Scopus",
+        "Web of Science"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Savitribai Phule Pune University",
+            "type": "Government university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Host",
+            "url": "https://engineeringadvances.com/",
+            "excerpt": ": Third International Conference is hosted by Pravara Rural Engineering College, Loni, Ahilyanagar, Maharashtra, India (affiliated to Savitribai Phule Pune University, Pune) on Pravara Rural Engineering College, Loni, Ahilyanagar, Maharashtra, India "
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-12-20",
+            "url": "https://engineeringadvances.com/important_dates.php",
+            "excerpt": "Abstract Submission | Third Round Extended: 20 December 2026",
+            "kind": "Abstract",
+            "extended": true
+          }
+        },
+        "opening_dates": {},
+        "mode": {
+          "value": "Online",
+          "url": "https://engineeringadvances.com/",
+          "excerpt": "Online Conference | 30 - 31 December 2026"
+        },
+        "fees": [
+          {
+            "value": "Postgraduate / Research Scholar | INR 2250",
+            "url": "https://engineeringadvances.com/registration.php",
+            "excerpt": "Postgraduate / Research Scholar | INR 2250"
+          },
+          {
+            "value": "Postgraduate / Research Scholar | INR 2750",
+            "url": "https://engineeringadvances.com/registration.php",
+            "excerpt": "Postgraduate / Research Scholar | INR 2750"
+          },
+          {
+            "value": "Postgraduate / Research Scholar | INR 3250",
+            "url": "https://engineeringadvances.com/registration.php",
+            "excerpt": "Postgraduate / Research Scholar | INR 3250"
+          },
+          {
+            "value": "Postgraduate / Research Scholar | INR 3750",
+            "url": "https://engineeringadvances.com/registration.php",
+            "excerpt": "Postgraduate / Research Scholar | INR 3750"
+          },
+          {
+            "value": "Academicians / Industry Professional | INR 2750",
+            "url": "https://engineeringadvances.com/registration.php",
+            "excerpt": "Academicians / Industry Professional | INR 2750"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Abstract Submission",
+            "url": "https://engineeringadvances.com/",
+            "excerpt": "Abstract Submission",
+            "target": "https://engineeringadvances.com/submissions/author/login.php"
+          },
+          {
+            "value": "Abstract Submission",
+            "url": "https://engineeringadvances.com/",
+            "excerpt": "Abstract Submission",
+            "target": "https://engineeringadvances.com/02/Paper_submission_form.php"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://engineeringadvances.com/",
+            "excerpt": "Call for Papers",
+            "target": "https://engineeringadvances.com/call_for_papers.php"
+          },
+          {
+            "value": "Submission Guidelines",
+            "url": "https://engineeringadvances.com/",
+            "excerpt": "Submission Guidelines",
+            "target": "https://engineeringadvances.com/submission.php"
+          }
+        ],
+        "template_links": [
+          {
+            "value": "Abstract Template",
+            "url": "https://engineeringadvances.com/",
+            "excerpt": "Abstract Template",
+            "target": "https://engineeringadvances.com/images/Engineering Advances 2026_Abstract Template.docx"
+          },
+          {
+            "value": "Draft Paper Template",
+            "url": "https://engineeringadvances.com/",
+            "excerpt": "Draft Paper Template",
+            "target": "https://engineeringadvances.com/images/Engineering Advances 2026_Draft Paper Template.docx"
+          }
+        ],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "2nd GLOBAL ASSAMESE CONVENTION 2027 | AdtU",
       "start_date": "2026-12-31",
       "location": "Assam, India",
@@ -813,6 +967,200 @@
         "fees": [],
         "submission_links": [],
         "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "10th International Conference on Computational Intelligence and Data Science",
+      "start_date": "2027-01-06",
+      "location": "Chennai, India",
+      "external_url": "https://iccids.in/",
+      "contact": "iccids@ssn.edu.in",
+      "publication": "IEEE Xplore (planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "IEEE Xplore",
+          "status": "planned",
+          "url": "https://iccids.in/",
+          "excerpt": "requirements will be considered for submission for possible inclusion in IEEE Xplore®, subject to the necessary IEEE approvals and publication arrangements."
+        },
+        {
+          "category": "Proceedings",
+          "status": "planned",
+          "url": "https://iccids.in/",
+          "excerpt": "requirements, or presentation policies may be excluded from the final proceedings."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "IEEE Xplore",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Sri Sivasubramaniya Nadar College of Engineering",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://iccids.in/",
+            "excerpt": "The 10th edition of the Annual IEEE International Conference on Computational Intelligence and Data Science is a flagship conference organized by Sri Sivasubramaniya Nadar College of Engineering, Kalavakkam, Chennai. The 2027 edition is technically s"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "",
+            "kind": "Paper",
+            "conflict": true,
+            "alternatives": [
+              {
+                "value": "2026-11-18",
+                "url": "https://iccids.in/",
+                "excerpt": "Extended Firm Paper Submission Deadline | November 18, 2026",
+                "kind": "Paper",
+                "extended": true
+              },
+              {
+                "value": "2026-10-15",
+                "url": "https://iccids.in/",
+                "excerpt": "Paper Submission Deadline | 15th October 2026 Extended to November 18th",
+                "kind": "Paper",
+                "extended": true
+              }
+            ]
+          }
+        },
+        "opening_dates": {
+          "Paper": {
+            "value": "2026-07-22",
+            "url": "https://iccids.in/",
+            "excerpt": "Paper Submission Opening | 22nd July 2026",
+            "kind": "Paper"
+          }
+        },
+        "mode": null,
+        "fees": [
+          {
+            "value": "Student | IEEE Member | $150 | ₹9500",
+            "url": "https://iccids.in/",
+            "excerpt": "Student | IEEE Member | $150 | ₹9500"
+          },
+          {
+            "value": "Registration Fee | $80",
+            "url": "https://iccids.in/",
+            "excerpt": "Registration Fee | $80"
+          },
+          {
+            "value": "Faculty / Researchers / Academicians | IEEE Member | $200 | ₹11000",
+            "url": "https://iccids.in/",
+            "excerpt": "Faculty / Researchers / Academicians | IEEE Member | $200 | ₹11000"
+          },
+          {
+            "value": "Attendee | — | ₹4000",
+            "url": "https://iccids.in/",
+            "excerpt": "Attendee | — | ₹4000"
+          },
+          {
+            "value": "Attendee | — | ₹3500",
+            "url": "https://iccids.in/",
+            "excerpt": "Attendee | — | ₹3500"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Submit Paper – ICCIDS 2027",
+            "url": "https://iccids.in/",
+            "excerpt": "Submit Paper – ICCIDS 2027",
+            "target": "https://cmt3.research.microsoft.com/ICCIDS2027"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://iccids.in/",
+            "excerpt": "Call for Papers",
+            "target": "https://iccids.in/#papers"
+          }
+        ],
+        "template_links": [
+          {
+            "value": "Microsoft Word Download IEEE Conference Word Template Access Template →",
+            "url": "https://iccids.in/",
+            "excerpt": "Microsoft Word Download IEEE Conference Word Template Access Template →",
+            "target": "https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/authoring-tools-and-templates/"
+          },
+          {
+            "value": "Overleaf Open IEEE Conference Template in Overleaf Open Overleaf →",
+            "url": "https://iccids.in/",
+            "excerpt": "Overleaf Open IEEE Conference Template in Overleaf Open Overleaf →",
+            "target": "https://www.overleaf.com/latex/templates/ieee-conference-template/grfzhhncsfqn"
+          }
+        ],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "11th International Conference on Research into Design",
+      "start_date": "2027-01-06",
+      "location": "Bengaluru, India",
+      "external_url": "https://www.descin.in/icord27",
+      "contact": "icord.conf@iisc.ac.in",
+      "publication": "Journal (planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "planned",
+          "url": "https://www.descin.in/icord27",
+          "excerpt": "recommended for fast-track review for possible publication in AI EDAM Journal (Artificial Intelligence for Engineering Design, Analysis and Manufacturing, Cambridge Univ."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Indian Institute of Science",
+            "type": "Deemed university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://www.descin.in/icord27",
+            "excerpt": "is the eleventh in a series of conferences intended to be held every two years in India to bring together the international community from diverse areas of design practice, education and research. Explore the dynamic world of design research at ICoRD"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Arts, Design & Architecture"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://www.descin.in/icord27",
+            "excerpt": "Call for Papers",
+            "target": "https://www.descin.in/icord27#call"
+          }
+        ],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
@@ -1386,7 +1734,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "unavailable",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -1418,7 +1766,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -1593,7 +1941,7 @@
       }
     },
     {
-      "name": "IIM Nagpur â Cardiff Business School International Conference on Logistics & Supply Chain Management (ICLSCM 2027)",
+      "name": "IIM Nagpur â€“ Cardiff Business School International Conference on Logistics & Supply Chain Management (ICLSCM 2027)",
       "start_date": "2027-01-16",
       "location": "Nagpur, India",
       "external_url": "https://www.iimnagpur.ac.in/events/iim-nagpur-cardiff-business-school-international-conference-on-logistics-supply-chain-management-iclscm-2027/",
@@ -1636,7 +1984,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -2283,6 +2631,97 @@
       }
     },
     {
+      "name": "International Conference on Convergence Science",
+      "start_date": "2027-01-21",
+      "location": "Anand, India",
+      "external_url": "https://iccs-circle2027.charusat.ac.in/",
+      "contact": "iccscircle@gmail.com",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Charotar University of Science & Technology",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Organized by  P D Patel Institute of Applied Sciences Charotar University of Science and Technology (CHARUSAT)"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Submission (type not stated)": {
+            "value": "2027-01-10",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Submission Deadline | 10 January 2027",
+            "kind": "Submission (type not stated)",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://iccs-circle2027.charusat.ac.in/",
+          "excerpt": "Yes. ICCS-CIRCLE 2027 is a hybrid conference — you can participate in person at PDPIAS, CHARUSAT, Changa, or online."
+        },
+        "fees": [
+          {
+            "value": "Students | ₹1,500",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Students | ₹1,500"
+          },
+          {
+            "value": "Research Scholars | ₹2,500",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Research Scholars | ₹2,500"
+          },
+          {
+            "value": "Students | ₹1,500 | ₹2,500",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Students | ₹1,500 | ₹2,500"
+          },
+          {
+            "value": "Research Scholars | ₹2,500 | ₹3,500",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Research Scholars | ₹2,500 | ₹3,500"
+          },
+          {
+            "value": "Faculty | ₹3,000",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Faculty | ₹3,000"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Call for Papers",
+            "target": "https://iccs-circle2027.charusat.ac.in/#papers"
+          },
+          {
+            "value": "Submission Guidelines",
+            "url": "https://iccs-circle2027.charusat.ac.in/",
+            "excerpt": "Submission Guidelines",
+            "target": "https://iccs-circle2027.charusat.ac.in/#submission-guidelines"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "International Conference on Media, Communication and Global Society (ICMCGS 2027)",
       "start_date": "2027-01-21",
       "location": "Jaipur, India",
@@ -2797,7 +3236,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -3027,7 +3466,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -3293,7 +3732,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -3369,6 +3808,120 @@
       }
     },
     {
+      "name": "2nd International Conference on Emerging Challenges and Research Frontiers in Digital Transformation",
+      "start_date": "2027-01-29",
+      "location": "Gwalior, India",
+      "external_url": "https://icecrf2027.vikrantuniversity.ac.in/",
+      "contact": "https://icecrf2027.vikrantuniversity.ac.in/contact/",
+      "publication": "Springer (selected papers; planned); Taylor & Francis (selected papers; announced); Journal (selected papers; announced); Proceedings (selected papers; planned)",
+      "indexing": "Scopus (selected papers; organizer claim)",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "selected papers; planned",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+          "excerpt": "Springer Nature Conference Proceedings Selected high-quality research papers will be considered for publication"
+        },
+        {
+          "category": "Taylor & Francis",
+          "status": "selected papers; announced",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+          "excerpt": "Taylor & Francis Edited Book Opportunity for selected research papers to be published"
+        },
+        {
+          "category": "Journal",
+          "status": "selected papers; announced",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/authors/",
+          "excerpt": "Selected papers will be forwarded for further evaluation in Scopus-indexed journals."
+        },
+        {
+          "category": "Proceedings",
+          "status": "selected papers; planned",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+          "excerpt": "Springer Nature Conference Proceedings Selected high-quality research papers will be considered for publication in Springer"
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; organizer claim",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/authors/",
+          "excerpt": "Selected papers will be forwarded for further evaluation in Scopus-indexed journals."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Proceedings",
+        "Taylor & Francis",
+        "Journal",
+        "Scopus"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-30",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/paper-submission/",
+            "excerpt": "Paper Submission Deadline | 30th December, 2026",
+            "kind": "Paper",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Paper": {
+            "value": "2026-09-05",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Full Paper Submission Opens | 5th September, 2026",
+            "kind": "Paper"
+          }
+        },
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+          "excerpt": "Hybrid Mode"
+        },
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Paper Submission",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Paper Submission",
+            "target": "https://icecrf2027.vikrantuniversity.ac.in/paper-submission/"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Call for Papers",
+            "target": "https://icecrf2027.vikrantuniversity.ac.in/authors/"
+          },
+          {
+            "value": "Submission guidelines",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/authors/",
+            "excerpt": "Submission guidelines",
+            "target": "https://icecrf2027.vikrantuniversity.ac.in/paper-submission/"
+          }
+        ],
+        "template_links": [
+          {
+            "value": "Springer Nature Word Template ZIP",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Springer Nature Word Template ZIP",
+            "target": "https://icecrf2027.vikrantuniversity.ac.in/doc/ICECRF-2027_Springer_Nature_Word_Template.zip"
+          }
+        ],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "4th International Conference on Emerging Trends in Design and Arts (ICETDA 2027)",
       "start_date": "2027-01-29",
       "location": "Jaipur, India",
@@ -3416,100 +3969,6 @@
         "details_checked_on": "2026-12-20",
         "hosting_institutions": [],
         "host_schema": 1
-      }
-    },
-    {
-      "name": "Conference Begins In",
-      "start_date": "2027-01-29",
-      "location": "Gwalior, India",
-      "external_url": "https://icecrf2027.vikrantuniversity.ac.in/",
-      "contact": "https://icecrf2027.vikrantuniversity.ac.in/contact/",
-      "publication": "Springer (selected papers; planned); Taylor & Francis (selected papers; announced)",
-      "indexing": "Not stated",
-      "publication_claims": [
-        {
-          "category": "Springer",
-          "status": "selected papers; planned",
-          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-          "excerpt": "Springer Nature Conference Proceedings Selected high-quality research papers will be considered for publication"
-        },
-        {
-          "category": "Taylor & Francis",
-          "status": "selected papers; announced",
-          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-          "excerpt": "Taylor & Francis Edited Book Opportunity for selected research papers to be published"
-        },
-        {
-          "category": "Proceedings",
-          "status": "selected papers; planned",
-          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-          "excerpt": "Springer Nature Conference Proceedings Selected high-quality research papers will be considered for publication in Springer"
-        }
-      ],
-      "publication_check": "checked",
-      "publication_tags": [
-        "Springer",
-        "Proceedings",
-        "Taylor & Francis"
-      ],
-      "details": {
-        "hosting_institutions": [],
-        "host_schema": 1,
-        "domains": [
-          "Multidisciplinary / Other"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {
-          "Paper": {
-            "value": "2026-12-30",
-            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-            "excerpt": "Paper Submission Deadline | 30th December, 2026",
-            "kind": "Paper",
-            "extended": false
-          }
-        },
-        "opening_dates": {
-          "Paper": {
-            "value": "2026-09-05",
-            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-            "excerpt": "Full Paper Submission Opens | 5th September, 2026",
-            "kind": "Paper"
-          }
-        },
-        "mode": {
-          "value": "Hybrid",
-          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-          "excerpt": "Hybrid Mode"
-        },
-        "fees": [],
-        "submission_links": [
-          {
-            "value": "Paper Submission",
-            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-            "excerpt": "Paper Submission",
-            "target": "https://icecrf2027.vikrantuniversity.ac.in/paper-submission/"
-          }
-        ],
-        "instruction_links": [
-          {
-            "value": "Call for Papers",
-            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-            "excerpt": "Call for Papers",
-            "target": "https://icecrf2027.vikrantuniversity.ac.in/authors/"
-          }
-        ],
-        "template_links": [
-          {
-            "value": "Springer Nature Word Template ZIP",
-            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
-            "excerpt": "Springer Nature Word Template ZIP",
-            "target": "https://icecrf2027.vikrantuniversity.ac.in/doc/ICECRF-2027_Springer_Nature_Word_Template.zip"
-          }
-        ],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -3886,6 +4345,112 @@
       }
     },
     {
+      "name": "3rd International Conference on Law and Technology (ICLT-2027)",
+      "start_date": "2027-02-04",
+      "location": "Hyderabad, India",
+      "external_url": "https://manuu.edu.in/University/event/14989",
+      "contact": "iclt.law@manuu.edu.in",
+      "publication": "Springer (announced); Journal (announced); Proceedings (announced)",
+      "indexing": "Scopus (organizer claim)",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "announced",
+          "url": "https://manuu.edu.in/University/event/14989",
+          "excerpt": "selected quality papers in Springer Nature / Scopus Indexed Journal (separate publication charges apply)"
+        },
+        {
+          "category": "Journal",
+          "status": "announced",
+          "url": "https://manuu.edu.in/University/event/14989",
+          "excerpt": "selected quality papers in Springer Nature / Scopus Indexed Journal (separate publication charges apply)"
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://manuu.edu.in/sites/default/files/Event/Files/2026-12/Brochure-ICLT%202027%20%281%29.pdf",
+          "excerpt": "Note: Abstracts will be Published as Conference Proceedings with ISBN Number - Selected good Quality papers will be published"
+        },
+        {
+          "category": "Scopus",
+          "status": "organizer claim",
+          "url": "https://manuu.edu.in/University/event/14989",
+          "excerpt": "selected quality papers in Springer Nature / Scopus Indexed Journal (separate publication charges apply)"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Journal",
+        "Scopus",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Maulana Azad National Urdu University",
+            "type": "Government university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://manuu.edu.in/University/event/14989",
+            "excerpt": "Organised By  MANUU Law School, Maulana Azad National Urdu University (MANUU), Hyderabad"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology",
+          "Law & Forensics"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2027-01-20",
+            "url": "https://manuu.edu.in/University/event/14989",
+            "excerpt": "Last Date for Full-Length Paper Submission | 20th January, 2027",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2026-12-21",
+            "url": "https://manuu.edu.in/University/event/14989",
+            "excerpt": "Last Date for Abstract Submission | 21st December, 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://manuu.edu.in/University/event/14989",
+          "excerpt": "3rd International Conference on Law and Technology (ICLT-2027) – 4th February 2027 (Hybrid Mode)"
+        },
+        "fees": [
+          {
+            "value": "Research Scholars / Students: | ₹500.00",
+            "url": "https://manuu.edu.in/University/event/14989",
+            "excerpt": "Research Scholars / Students: | ₹500.00"
+          },
+          {
+            "value": "Registration Fees | Research Scholars / Students: ₹500.00 Professionals & Academicians: ₹1,000.00 Foreign Nationals: $50.00 USD *Both Author and Co-Author (if applicable) must register and pay separately.",
+            "url": "https://manuu.edu.in/University/event/14989",
+            "excerpt": "Registration Fees | Research Scholars / Students: ₹500.00 Professionals & Academicians: ₹1,000.00 Foreign Nationals: $50.00 USD *Both Author and Co-Author (if applicable) must register and pay separately."
+          },
+          {
+            "value": "Professionals & Academicians: | ₹1,000.00",
+            "url": "https://manuu.edu.in/University/event/14989",
+            "excerpt": "Professionals & Academicians: | ₹1,000.00"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "CONFLUENCE 2027:National Conference on Emerging Trends in Interdisciplinary Research",
       "start_date": "2027-02-04",
       "location": "Pune, India",
@@ -4224,7 +4789,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -5455,7 +6020,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -5919,7 +6484,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -5950,7 +6515,7 @@
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "unavailable",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -6580,6 +7145,49 @@
       }
     },
     {
+      "name": "International Conference on “Emerging Technological Innovations for Sustainable Agriculture, Livestock, Allied Sciences, and Climate Resilience (IC-ETISALAC 2027)”,",
+      "start_date": "2027-03-11",
+      "location": "Meghalaya, India",
+      "external_url": "https://nehu.ac.in/public/assets/files/events/2nd-International-Conference-on-Emerging-Technological-Innovations-for-Sustainable-Agriculture-Livestock-Allied-Sciences-and-Climate-Resilience-NEHU-2.pdf",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "North Eastern Hill University",
+            "type": "Government university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Event institution",
+            "url": "https://nehu.ac.in/public/assets/files/events/2nd-International-Conference-on-Emerging-Technological-Innovations-for-Sustainable-Agriculture-Livestock-Allied-Sciences-and-Climate-Resilience-NEHU-2.pdf",
+            "excerpt": "North-Eastern Hill University, Meghalaya"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology",
+          "Environment & Earth Sciences",
+          "Social Sciences & Humanities",
+          "Agriculture & Food"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "7th International Conference on Heritage Management Education and Practice",
       "start_date": "2027-03-12",
       "location": "Ahmedabad, India",
@@ -6738,6 +7346,200 @@
       }
     },
     {
+      "name": "International Conference 2027 - Welcome to IMDR",
+      "start_date": "2027-03-12",
+      "location": "Pune, India",
+      "external_url": "https://www.imdr.edu/international-conference-2027/",
+      "contact": "conference@imdr.edu",
+      "publication": "Journal (selected papers; planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://www.imdr.edu/international-conference-2027/",
+          "excerpt": "Selected papers may also be considered for publication in IMDR’s Journal of Management Development and Research (ISSN 2349-0802), IMDR’s peer-reviewed, DOI-enabled academic journal,"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Institute of Management Development and Research",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.imdr.edu/international-conference-2027/",
+            "excerpt": "Organised by  Deccan Education Society, Institute of Management Development and Research (IMDR®), Pune."
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "Research Scholar | ₹ 1500",
+            "url": "https://www.imdr.edu/international-conference-2027/",
+            "excerpt": "Research Scholar | ₹ 1500"
+          },
+          {
+            "value": "Student | ₹ 500",
+            "url": "https://www.imdr.edu/international-conference-2027/",
+            "excerpt": "Student | ₹ 500"
+          },
+          {
+            "value": "Industry Professional/ Teaching Faculty | ₹ 3000",
+            "url": "https://www.imdr.edu/international-conference-2027/",
+            "excerpt": "Industry Professional/ Teaching Faculty | ₹ 3000"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Submit Your Paper",
+            "url": "https://www.imdr.edu/international-conference-2027/",
+            "excerpt": "Submit Your Paper",
+            "target": "https://www.imdr.edu/international-conference-2027/#submit-your-paper"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://www.imdr.edu/international-conference-2027/",
+            "excerpt": "Call for Papers",
+            "target": "https://www.imdr.edu/international-conference-2027/#call-paper"
+          },
+          {
+            "value": "Author Guidelines",
+            "url": "https://www.imdr.edu/international-conference-2027/",
+            "excerpt": "Author Guidelines",
+            "target": "https://www.imdr.edu/international-conference-2027/#author-guidelines"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "International Conference on Engineering, Agritech and Sustainable Rural Ecosystems",
+      "start_date": "2027-03-12",
+      "location": "Raipur, India",
+      "external_url": "https://kalingauniversity.ac.in/iceasre-2027",
+      "contact": "https://kalingauniversity.ac.in/contact-us",
+      "publication": "Journal (selected papers; announced); Proceedings (announced)",
+      "indexing": "Scopus (selected papers; organizer claim)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; announced",
+          "url": "https://kalingauniversity.ac.in/brochure/iceasre-2027.pdf?v=2026-12-02",
+          "excerpt": "be published in the UGC / ABDC / Scopus indexed journals with applicable charges"
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://kalingauniversity.ac.in/brochure/iceasre-2027.pdf?v=2026-12-02",
+          "excerpt": "PUBLICATION: All the papers will be included in the conference proceedings with ISBN as E-Book."
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; organizer claim",
+          "url": "https://kalingauniversity.ac.in/brochure/iceasre-2027.pdf?v=2026-12-02",
+          "excerpt": "papers will be published in the UGC / ABDC / Scopus indexed journals with applicable charges"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings",
+        "Journal",
+        "Scopus"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Kalinga University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Event institution",
+            "url": "https://kalingauniversity.ac.in/iceasre-2027",
+            "excerpt": "Kalinga University - Transforming Futures with Knowledge & Innovation"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2027-02-20",
+            "url": "https://kalingauniversity.ac.in/iceasre-2027",
+            "excerpt": "Last Date of Paper Submission | 20th February 2027",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2026-12-10",
+            "url": "https://kalingauniversity.ac.in/iceasre-2027",
+            "excerpt": "Last Date of Abstract Submission | 10th December 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://kalingauniversity.ac.in/iceasre-2027",
+          "excerpt": "Mode: Hybrid"
+        },
+        "fees": [
+          {
+            "value": "Research Scholars | INR 2,000/-",
+            "url": "https://kalingauniversity.ac.in/iceasre-2027",
+            "excerpt": "Research Scholars | INR 2,000/-"
+          },
+          {
+            "value": "UG+PG Students | INR 1,200/-",
+            "url": "https://kalingauniversity.ac.in/iceasre-2027",
+            "excerpt": "UG+PG Students | INR 1,200/-"
+          },
+          {
+            "value": "Research Scholars INR 2000/-",
+            "url": "https://kalingauniversity.ac.in/brochure/iceasre-2027.pdf?v=2026-12-02",
+            "excerpt": "Research Scholars INR 2000/-"
+          },
+          {
+            "value": "UG+PG Students INR 1200/-",
+            "url": "https://kalingauniversity.ac.in/brochure/iceasre-2027.pdf?v=2026-12-02",
+            "excerpt": "UG+PG Students INR 1200/-"
+          },
+          {
+            "value": "Faculty & Other Educators | INR 2,000/-",
+            "url": "https://kalingauniversity.ac.in/iceasre-2027",
+            "excerpt": "Faculty & Other Educators | INR 2,000/-"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "JKLU SANKALP 2027 International Conference",
       "start_date": "2027-03-12",
       "location": "Jaipur, India",
@@ -6887,6 +7689,129 @@
           }
         ],
         "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "5th International Conference on Computational Intelligence, Data Science and Cloud Computing",
+      "start_date": "2027-03-17",
+      "location": "Kolkata, India",
+      "external_url": "https://www.iemicdc.org/",
+      "contact": "icdc@iem.edu.in",
+      "publication": "Springer (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "announced",
+          "url": "https://www.iemicdc.org/papers",
+          "excerpt": "The IEM-ICDC 2027 conference proceedings will be published in this Springer book series."
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://www.iemicdc.org/papers",
+          "excerpt": "The IEM-ICDC 2027 conference proceedings will be published in this Springer book series."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Institute of Engineering & Management",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.iemicdc.org/",
+            "excerpt": "Organized by  Department of Information Technology & Department of Computer Science & Engineering Institute of Engineering & Management, Kolkata, India"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "",
+            "kind": "Paper",
+            "conflict": true,
+            "alternatives": [
+              {
+                "value": "2026-12-31",
+                "url": "https://www.iemicdc.org/registrations",
+                "excerpt": "Full paper submission: | December 31, 2026",
+                "kind": "Paper",
+                "extended": false
+              },
+              {
+                "value": "2027-02-04",
+                "url": "https://www.iemicdc.org/papers",
+                "excerpt": "Paper Submission | Feb 04, 2027",
+                "kind": "Paper",
+                "extended": false
+              }
+            ]
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Submit via EasyChair",
+            "url": "https://www.iemicdc.org/papers",
+            "excerpt": "Submit via EasyChair",
+            "target": "https://easychair.org/conferences/?conf=iemicdc2027"
+          },
+          {
+            "value": "Submit Paper",
+            "url": "https://www.iemicdc.org/",
+            "excerpt": "Submit Paper",
+            "target": "https://www.iemicdc.org/papers"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call For Papers",
+            "url": "https://www.iemicdc.org/",
+            "excerpt": "Call For Papers",
+            "target": "https://www.iemicdc.org/papers"
+          },
+          {
+            "value": "Submission Guidelines",
+            "url": "https://www.iemicdc.org/",
+            "excerpt": "Submission Guidelines",
+            "target": "https://www.iemicdc.org/papers#guidelines"
+          },
+          {
+            "value": "Springer Author Guidelines",
+            "url": "https://www.iemicdc.org/papers",
+            "excerpt": "Springer Author Guidelines",
+            "target": "https://www.springernature.com/gb/authors/publish-a-book/step-by-step-conference-proceedings#information-for-authors"
+          }
+        ],
+        "template_links": [
+          {
+            "value": "Download Springer LaTeX Template",
+            "url": "https://www.iemicdc.org/papers",
+            "excerpt": "Download Springer LaTeX Template",
+            "target": "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/26361882/data/v8"
+          },
+          {
+            "value": "Download Springer Word Template",
+            "url": "https://www.iemicdc.org/papers",
+            "excerpt": "Download Springer Word Template",
+            "target": "https://cms-resources.apps.public.k8s.springernature.io/springer-cms/rest/v1/content/27841328/data/v1"
+          }
+        ],
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
@@ -7264,7 +8189,7 @@
       }
     },
     {
-      "name": "IIM Nagpur â Cardiff Business School International Conference on Logistics & Supply Chain Management (ICLSCM 2027)",
+      "name": "IIM Nagpur â€“ Cardiff Business School International Conference on Logistics & Supply Chain Management (ICLSCM 2027)",
       "start_date": "2027-03-24",
       "location": "Nagpur, India",
       "external_url": "https://www.iimnagpur.ac.in/events/iim-nagpur-cardiff-business-school-international-conference-on-logistics-supply-chain-management-iclscm-2027/",
@@ -7480,6 +8405,87 @@
       }
     },
     {
+      "name": "International Conference on AI and Translational Innovations in Pharmaceutical Sciences and Healthcare for Viksit Bharat 2047",
+      "start_date": "2027-03-30",
+      "location": "Raipur, India",
+      "external_url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+      "contact": "https://kalingauniversity.ac.in/contact-us",
+      "publication": "Proceedings (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+          "excerpt": "All abstracts will be published as conference proceedings with an ISBN."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Kalinga University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Event institution",
+            "url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+            "excerpt": "Kalinga University - Transforming Futures with Knowledge & Innovation"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Medicine & Health",
+          "Chemistry & Materials"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+          "excerpt": "Mode: Hybrid"
+        },
+        "fees": [
+          {
+            "value": "Research Scholars | INR 1,500/-",
+            "url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+            "excerpt": "Research Scholars | INR 1,500/-"
+          },
+          {
+            "value": "UG+PG Students | INR 1,200/-",
+            "url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+            "excerpt": "UG+PG Students | INR 1,200/-"
+          },
+          {
+            "value": "Faculty & Other Educators | INR 1,500/-",
+            "url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+            "excerpt": "Faculty & Other Educators | INR 1,500/-"
+          },
+          {
+            "value": "Industry Experts | INR 2,500/-",
+            "url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+            "excerpt": "Industry Experts | INR 2,500/-"
+          },
+          {
+            "value": "Faculty & Other Educators | INR 250/- additional",
+            "url": "https://kalingauniversity.ac.in/viksit-bharat-2047",
+            "excerpt": "Faculty & Other Educators | INR 250/- additional"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "Third International Conference on Advancements in Materials, Manufacturing and Automation",
       "start_date": "2027-03-30",
       "location": "Chennai, India",
@@ -7555,6 +8561,114 @@
         ],
         "submission_links": [],
         "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "6th International Conference on Advanced Materials and Systems 2027",
+      "start_date": "2027-04-01",
+      "location": "Ahilyanagar, India",
+      "external_url": "https://icams.in/index.php",
+      "contact": "https://icams.in/contact.php",
+      "publication": "Journal (selected papers; planned); Proceedings (selected papers; planned)",
+      "indexing": "Scopus (selected papers; proposed); Web of Science (selected papers; proposed)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://icams.in/index.php",
+          "excerpt": "Selected papers will be published in the reputed journals and will be submitted for indexing in major indexing services such as"
+        },
+        {
+          "category": "Proceedings",
+          "status": "selected papers; planned",
+          "url": "https://icams.in/publication.php",
+          "excerpt": "Selected papers will be published in journals / conference proceedings and submitted for indexing in major services such as Scopus, WoS,"
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; proposed",
+          "url": "https://icams.in/index.php",
+          "excerpt": "be submitted for indexing in major indexing services such as Scopus, WoS, Google Scholar, etc."
+        },
+        {
+          "category": "Web of Science",
+          "status": "selected papers; proposed",
+          "url": "https://icams.in/publication.php",
+          "excerpt": "and submitted for indexing in major services such as Scopus, WoS, etc."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal",
+        "Scopus",
+        "Web of Science",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Savitribai Phule Pune University",
+            "type": "Government university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Host",
+            "url": "https://icams.in/index.php",
+            "excerpt": "is hosted by Department of Mechanical Engineering, Dr. Vithalrao Vikhe Patil College of Engineering, Ahilyanagar, Maharashtra, India (affiliated to Savitribai Phule Pune University, Pune) on 01 - 02 April 2027 in Hybrid mode in association with the T"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Chemistry & Materials"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-12-31",
+            "url": "https://icams.in/impdates.php",
+            "excerpt": "Abstract submission | 31 Dec 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://icams.in/index.php",
+          "excerpt": "Hybrid Mode"
+        },
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Abstract Submission Link",
+            "url": "https://icams.in/index.php",
+            "excerpt": "Abstract Submission Link",
+            "target": "https://easychair.org/conferences/?conf=icams2027"
+          },
+          {
+            "value": "Abstract Submission Link",
+            "url": "https://icams.in/index.php",
+            "excerpt": "Abstract Submission Link",
+            "target": "https://easychair.org/conferences/?conf=icams2027p"
+          },
+          {
+            "value": "Abstract Submission",
+            "url": "https://icams.in/index.php",
+            "excerpt": "Abstract Submission",
+            "target": "https://icams.in/index.php"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "CFP",
+            "url": "https://icams.in/index.php",
+            "excerpt": "CFP",
+            "target": "https://icams.in/cfp.php"
+          }
+        ],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
@@ -7715,6 +8829,100 @@
       "name": "National Conference of Psychology 2027: Bridging Theory and Practice",
       "start_date": "2027-04-03",
       "location": "Allahabad, India",
+      "external_url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+      "contact": "https://www.flame.edu.in/contact-us",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Flame University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://www.flame.edu.in/research/conferences/call-for-papers-2nd-international-conference",
+            "excerpt": "Organized by  FLAME University, Pune"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Social Sciences & Humanities"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-12-31",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "Abstract Submission deadline | 31st December, 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "Students | Rs. 2000/-",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "Students | Rs. 2000/-"
+          },
+          {
+            "value": "Students | Rs. 1000/-",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "Students | Rs. 1000/-"
+          },
+          {
+            "value": "Students | Rs. 2500/-",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "Students | Rs. 2500/-"
+          },
+          {
+            "value": "Students | Rs. 1500/-",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "Students | Rs. 1500/-"
+          },
+          {
+            "value": "Students | 100 USD",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "Students | 100 USD"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Submit Abstract",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "Submit Abstract",
+            "target": "https://easychair.org/my/conference?conf=psycon2027"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "CALL FOR PAPERS - 2nd INTERNATIONAL CONFERENCE",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "CALL FOR PAPERS - 2nd INTERNATIONAL CONFERENCE",
+            "target": "https://www.flame.edu.in/research/conferences/call-for-papers-2nd-international-conference"
+          },
+          {
+            "value": "CALL FOR PAPERS - International Accounting, Finance, Economics and Banking Conference",
+            "url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
+            "excerpt": "CALL FOR PAPERS - International Accounting, Finance, Economics and Banking Conference",
+            "target": "https://www.flame.edu.in/research/conferences/international-accounting-finance-economics-and-banking-conference"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "National Conference of Psychology 2027: Bridging Theory and Practice - Exploring Human Cognition",
+      "start_date": "2027-04-03",
+      "location": "Pune, India",
       "external_url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
       "contact": "https://www.flame.edu.in/contact-us",
       "publication": "Not stated",
