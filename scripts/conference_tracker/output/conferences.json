@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:18:15+05:30",
+  "updated_at": "2026-12-20T19:26:23+05:30",
   "publication_note": "Organizer claims do not guarantee future indexing; source coverage matches are limited to named sources. Details are source-backed where available.",
   "conferences": [
     {
@@ -111,122 +111,6 @@
         "details_checked_on": "2026-12-20",
         "hosting_institutions": [],
         "host_schema": 1
-      }
-    },
-    {
-      "name": "Conference Awards",
-      "start_date": "2026-12-21",
-      "location": "Indore, India",
-      "external_url": "https://sageuniversity.in/sage_events/irifas-2026/",
-      "contact": "",
-      "publication": "Not stated",
-      "indexing": "Not stated",
-      "publication_claims": [],
-      "publication_check": "checked",
-      "publication_tags": [],
-      "details": {
-        "hosting_institutions": [
-          {
-            "value": "Sage University",
-            "type": "Private university",
-            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
-            "role": "Organizer",
-            "url": "https://sageuniversity.in/sage_events/irifas-2026/",
-            "excerpt": "Organiser  Institute of Sciences, SAGE University, Indore"
-          }
-        ],
-        "host_schema": 1,
-        "domains": [
-          "Multidisciplinary / Other"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {
-          "Abstract": {
-            "value": "2026-12-18",
-            "url": "https://sageuniversity.in/sage_events/irifas-2026/",
-            "excerpt": "Abstract Submission Deadline: 18 december 2026",
-            "kind": "Abstract",
-            "extended": false
-          }
-        },
-        "opening_dates": {},
-        "mode": null,
-        "fees": [],
-        "submission_links": [],
-        "instruction_links": [],
-        "template_links": [],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-20"
-      }
-    },
-    {
-      "name": "Conference Secretariat",
-      "start_date": "2026-12-21",
-      "location": "Mumbai, India",
-      "external_url": "http://www.igidr.ac.in/devconf-2026/",
-      "contact": "devconf@igidr.ac.in",
-      "publication": "Not stated",
-      "indexing": "Not stated",
-      "publication_claims": [],
-      "publication_check": "checked",
-      "publication_tags": [],
-      "details": {
-        "hosting_institutions": [
-          {
-            "value": "Indira Gandhi Institute of Development Research",
-            "type": "Deemed university",
-            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
-            "role": "Organizer",
-            "url": "http://www.igidr.ac.in/devconf-2026/",
-            "excerpt": "With this aim, the Indira Gandhi Institute of Development Research (IGIDR), in its 39th year since inception,  is organising a two-day Fourth Biennial Conference on Development from December 21 to 22, 2026. The theme of this year's conference is Navi"
-          }
-        ],
-        "host_schema": 1,
-        "domains": [
-          "Multidisciplinary / Other"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {
-          "Abstract": {
-            "value": "2026-09-15",
-            "url": "http://www.igidr.ac.in/devconf-2026/",
-            "excerpt": "Extended last date for submission of abstract/full paper, September 15,2026 (midnight IST)",
-            "kind": "Abstract",
-            "extended": true
-          },
-          "Submission (type not stated)": {
-            "value": "2026-08-31",
-            "url": "http://www.igidr.ac.in/devconf-2026/",
-            "excerpt": "Last date for submission of extended abstract/full paper – August 31, 2026",
-            "kind": "Submission (type not stated)",
-            "extended": true
-          }
-        },
-        "opening_dates": {},
-        "mode": null,
-        "fees": [
-          {
-            "value": "*Please note that the conference registration fee is INR 1000/-",
-            "url": "http://www.igidr.ac.in/devconf-2026/",
-            "excerpt": "*Please note that the conference registration fee is INR 1000/-"
-          }
-        ],
-        "submission_links": [],
-        "instruction_links": [
-          {
-            "value": "Call for Papers",
-            "url": "http://www.igidr.ac.in/devconf-2026/",
-            "excerpt": "Call for Papers",
-            "target": "http://www.igidr.ac.in/devconf-2026/"
-          }
-        ],
-        "template_links": [],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -488,47 +372,6 @@
       }
     },
     {
-      "name": "1 st National Conference on Computational Fluid Dynamics:",
-      "start_date": "2026-12-23",
-      "location": "Goa, India",
-      "external_url": "https://nitgoa.ac.in/gpu-cfd2026/",
-      "contact": "",
-      "publication": "Not stated",
-      "indexing": "Not stated",
-      "publication_claims": [],
-      "publication_check": "checked",
-      "publication_tags": [],
-      "details": {
-        "hosting_institutions": [
-          {
-            "value": "National Institute of Technology Goa",
-            "type": "NIT",
-            "type_source": "",
-            "role": "Event institution",
-            "url": "https://nitgoa.ac.in/gpu-cfd2026/",
-            "excerpt": "NATIONAL INSTITUTE OF TECHNOLOGY GOA"
-          }
-        ],
-        "host_schema": 1,
-        "domains": [
-          "Computer Science & AI",
-          "Physics & Mathematics"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {},
-        "opening_dates": {},
-        "mode": null,
-        "fees": [],
-        "submission_links": [],
-        "instruction_links": [],
-        "template_links": [],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-20"
-      }
-    },
-    {
       "name": "1st International Conference on Intelligent Systems and Emerging Technologies",
       "start_date": "2026-12-23",
       "location": "Jaipur, India",
@@ -707,6 +550,148 @@
       }
     },
     {
+      "name": "International Conference on Global Financial and Business Environment (ICGFBE 2026),",
+      "start_date": "2026-12-28",
+      "location": "Delhi, India",
+      "external_url": "https://www.ndimdelhi.org/international-conference/",
+      "contact": "https://www.ndimdelhi.org/contact-us/",
+      "publication": "Journal (selected papers; planned); Proceedings (planned)",
+      "indexing": "Scopus (selected papers; proposed); Web of Science (selected papers; proposed)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://www.ndimdelhi.org/international-conference/",
+          "excerpt": "papers will be considered for publication opportunities in reputed peer-reviewed journals and edited publications, subject to the respective journals’ independent review and editorial"
+        },
+        {
+          "category": "Proceedings",
+          "status": "planned",
+          "url": "https://www.ndimdelhi.org/international-conference/",
+          "excerpt": "be considered for inclusion in an ISBN-bearing edited conference volume/ proceedings, subject to editorial and quality requirements."
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; proposed",
+          "url": "https://www.ndimdelhi.org/international-conference/",
+          "excerpt": "Selected papers may be recommended for consideration in: Scopus-indexed journals Web of Science-indexed journals"
+        },
+        {
+          "category": "Web of Science",
+          "status": "selected papers; proposed",
+          "url": "https://www.ndimdelhi.org/international-conference/",
+          "excerpt": "Selected papers may be recommended for consideration in: Scopus-indexed journals Web of Science-indexed journals"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal",
+        "Proceedings",
+        "Scopus",
+        "Web of Science"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-15",
+            "url": "https://www.ndimdelhi.org/international-conference/",
+            "excerpt": "Full Paper Submission Deadline | 15 December 2026",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2026-12-10",
+            "url": "https://www.ndimdelhi.org/international-conference/",
+            "excerpt": "Abstract Submission Deadline | 10 December 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://www.ndimdelhi.org/international-conference/",
+          "excerpt": "We are delighted to announce the Seventh Edition of the International Conference on Global Financial and Business Environment (ICGFBE 2026), scheduled to be held on 18–19 December 2026 at the New Delhi Institute of Management (NDIM), New Delhi, India"
+        },
+        "fees": [
+          {
+            "value": "Research Scholars / Students | INR 1,500",
+            "url": "https://www.ndimdelhi.org/international-conference/",
+            "excerpt": "Research Scholars / Students | INR 1,500"
+          },
+          {
+            "value": "Research Scholars / Students | INR 1,500 | USD 100",
+            "url": "https://www.ndimdelhi.org/international-conference/",
+            "excerpt": "Research Scholars / Students | INR 1,500 | USD 100"
+          },
+          {
+            "value": "Academicians / Faculty | INR 3,000",
+            "url": "https://www.ndimdelhi.org/international-conference/",
+            "excerpt": "Academicians / Faculty | INR 3,000"
+          },
+          {
+            "value": "Industry Professionals | INR 5,000",
+            "url": "https://www.ndimdelhi.org/international-conference/",
+            "excerpt": "Industry Professionals | INR 5,000"
+          },
+          {
+            "value": "Academicians / Faculty | INR 3,000 | USD 150",
+            "url": "https://www.ndimdelhi.org/international-conference/",
+            "excerpt": "Academicians / Faculty | INR 3,000 | USD 150"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "Multidisciplinary International Conference “Confluence 2027: Connecting Knowledge, Innovation and Human Development”",
+      "start_date": "2026-12-28",
+      "location": "Mumbai, India",
+      "external_url": "https://gnkhalsa.edu.in/event/multidisciplinary-international-conference-confluence-2027-connecting-knowledge-innovation-and-human-development/",
+      "contact": "https://gnkhalsa.edu.in/contact-us/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Online",
+          "url": "https://gnkhalsa.edu.in/event/multidisciplinary-international-conference-confluence-2027-connecting-knowledge-innovation-and-human-development/",
+          "excerpt": "Online Mode"
+        },
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "International Conference on Traditional Knowledge Management in Digital India: Towards Gyan Bharatam Mission",
       "start_date": "2026-12-29",
       "location": "Kolkata, India",
@@ -825,6 +810,50 @@
         "deadlines": {},
         "opening_dates": {},
         "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "12th INTERNATIONAL CONFERENCE ON LIFE SKILLS EDUCATION",
+      "start_date": "2027-01-06",
+      "location": "Gujarat, India",
+      "external_url": "https://www.spuvvn.edu/orbit-cdn/uploads/Socailwork/12th-INTERNATIONAL-CONFERENCE-LIFE-SKILLS-EDUCATION.pdf",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Sardar Patel University",
+            "type": "Government university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://www.spuvvn.edu/orbit-cdn/uploads/Socailwork/12th-INTERNATIONAL-CONFERENCE-LIFE-SKILLS-EDUCATION.pdf",
+            "excerpt": "Jointly organised by  Department of Social Work, Sardar Patel University"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Education & Research"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://www.spuvvn.edu/orbit-cdn/uploads/Socailwork/12th-INTERNATIONAL-CONFERENCE-LIFE-SKILLS-EDUCATION.pdf",
+          "excerpt": "The conference, which will be held in hybrid mode (in-person and online), is expected to cater to over"
+        },
         "fees": [],
         "submission_links": [],
         "instruction_links": [],
@@ -976,6 +1005,46 @@
             "excerpt": "Faculty Rs.500/- Name of"
           }
         ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "International Conference on Youth for Impact 2.0: Advancing Social Equity, Inclusion and Transformative Leadership",
+      "start_date": "2027-01-07",
+      "location": "Indore, India",
+      "external_url": "https://iimidr.ac.in/wp-content/uploads/2026/11/International-Conference-Youth-for-Impact-2.0-CFP.pdf",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "IIM Indore",
+            "type": "IIM",
+            "type_source": "",
+            "role": "Event institution",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/International-Conference-Youth-for-Impact-2.0-CFP.pdf",
+            "excerpt": "Indian Institute of Management Indore,"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
         "submission_links": [],
         "instruction_links": [],
         "template_links": [],
@@ -1174,6 +1243,101 @@
       }
     },
     {
+      "name": "NTTIMSDA 2026 – National Conference, Inderprastha Engineering College, Ghaziabad",
+      "start_date": "2027-01-10",
+      "location": "Ghaziabad, India",
+      "external_url": "https://www.ipec.org.in/nttimsda2026/",
+      "contact": "",
+      "publication": "Proceedings (selected papers; announced)",
+      "indexing": "Scopus (selected papers; organizer claim)",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "selected papers; announced",
+          "url": "https://www.ipec.org.in/nttimsda2026/",
+          "excerpt": "shortlisted for submission to the publisher of the SCOPUS indexed proceedings."
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; organizer claim",
+          "url": "https://www.ipec.org.in/nttimsda2026/",
+          "excerpt": "the articles shortlisted for submission to the publisher of the SCOPUS indexed proceedings."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings",
+        "Scopus"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-18",
+            "url": "https://www.ipec.org.in/nttimsda2026/",
+            "excerpt": "Full paper submission | 17 & 18 December 2026",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2026-11-15",
+            "url": "https://www.ipec.org.in/nttimsda2026/",
+            "excerpt": "Abstract submission | 15 November 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "Research Scholars | ₹ 100/-",
+            "url": "https://www.ipec.org.in/nttimsda2026/",
+            "excerpt": "Research Scholars | ₹ 100/-"
+          },
+          {
+            "value": "Research Scholars | ₹ 100/- | ₹ 200/-",
+            "url": "https://www.ipec.org.in/nttimsda2026/",
+            "excerpt": "Research Scholars | ₹ 100/- | ₹ 200/-"
+          },
+          {
+            "value": "No registration fee | ₹ 100/-",
+            "url": "https://www.ipec.org.in/nttimsda2026/",
+            "excerpt": "No registration fee | ₹ 100/-"
+          },
+          {
+            "value": "Faculty / Scientists | ₹ 400/-",
+            "url": "https://www.ipec.org.in/nttimsda2026/",
+            "excerpt": "Faculty / Scientists | ₹ 400/-"
+          },
+          {
+            "value": "Industry | ₹ 500/-",
+            "url": "https://www.ipec.org.in/nttimsda2026/",
+            "excerpt": "Industry | ₹ 500/-"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Abstract Submission",
+            "url": "https://www.ipec.org.in/nttimsda2026/",
+            "excerpt": "Abstract Submission",
+            "target": "https://docs.google.com/forms/d/e/1FAIpQLScZn3XSbK0VmBMJPPqM9TzEo_j60X5___4OUIWtasg18MvGMA/viewform"
+          }
+        ],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "International Conference on Fair and Explainable AI and Data Science",
       "start_date": "2027-01-11",
       "location": "Roorkee, India",
@@ -1276,6 +1440,191 @@
         "index_candidates": [],
         "detail_check": "not_event_specific",
         "details_checked_on": ""
+      }
+    },
+    {
+      "name": "Conference Objectives",
+      "start_date": "2027-01-15",
+      "location": "Agartala, India",
+      "external_url": "https://titagartala.ac.in/conference/index.html",
+      "contact": "",
+      "publication": "Proceedings (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://titagartala.ac.in/conference/index.html",
+          "excerpt": "the paper to be included in the conference program and proceedings."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Tripura Institute of Technology",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Event institution",
+            "url": "https://titagartala.ac.in/conference/index.html",
+            "excerpt": "Tripura Institute of Technology Narsingarh, Agartala"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Submission (type not stated)": {
+            "value": "2026-09-15",
+            "url": "https://titagartala.ac.in/conference/index.html",
+            "excerpt": "Submission Deadline | 15 Sept, 2026",
+            "kind": "Submission (type not stated)",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Paper": {
+            "value": "2026-07-15",
+            "url": "https://titagartala.ac.in/conference/index.html",
+            "excerpt": "🚨 Paper Submission Start Date - 15th July, 2026",
+            "kind": "Paper"
+          },
+          "Submission (type not stated)": {
+            "value": "2026-07-15",
+            "url": "https://titagartala.ac.in/conference/index.html",
+            "excerpt": "Submission Start Date | 15 July, 2026",
+            "kind": "Submission (type not stated)"
+          }
+        },
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://titagartala.ac.in/conference/index.html",
+          "excerpt": "Conference Date: January 15-16, 2027 (Hybrid Mode)"
+        },
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "CALL FOR PAPERS",
+            "url": "https://titagartala.ac.in/conference/index.html",
+            "excerpt": "CALL FOR PAPERS",
+            "target": "https://titagartala.ac.in/conference/index.html#cfp"
+          }
+        ],
+        "template_links": [
+          {
+            "value": "Download Template",
+            "url": "https://titagartala.ac.in/conference/index.html",
+            "excerpt": "Download Template",
+            "target": "https://titagartala.ac.in/conference/index.html"
+          }
+        ],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "37th Annual Conference of the International Trade and Finance Association (ITFA)",
+      "start_date": "2027-01-16",
+      "location": "Nagpur, India",
+      "external_url": "https://www.iimnagpur.ac.in/events/37th-annual-conference-of-the-international-trade-and-finance-association-itfa/",
+      "contact": "conference@itfassociation.org",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "3rd IIM Nagpur Case & Research Conference 2027",
+      "start_date": "2027-01-16",
+      "location": "Nagpur, India",
+      "external_url": "https://www.iimnagpur.ac.in/student-activities/events/upcoming-events/",
+      "contact": "https://www.iimnagpur.ac.in/programmes/qip-centre/contact/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "IIM Nagpur â Cardiff Business School International Conference on Logistics & Supply Chain Management (ICLSCM 2027)",
+      "start_date": "2027-01-16",
+      "location": "Nagpur, India",
+      "external_url": "https://www.iimnagpur.ac.in/events/iim-nagpur-cardiff-business-school-international-conference-on-logistics-supply-chain-management-iclscm-2027/",
+      "contact": "https://www.iimnagpur.ac.in/programmes/qip-centre/contact/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://www.iimnagpur.ac.in/events/iim-nagpur-cardiff-business-school-international-conference-on-logistics-supply-chain-management-iclscm-2027/",
+          "excerpt": "Hybrid (In-person and Online)"
+        },
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -2170,6 +2519,100 @@
       }
     },
     {
+      "name": "International Conference on Indian Business",
+      "start_date": "2027-01-22",
+      "location": "Ranchi, India",
+      "external_url": "https://iimranchi.ac.in/icib-2027/",
+      "contact": "",
+      "publication": "Proceedings (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://iimranchi.ac.in/icib-2027/",
+          "excerpt": "– Only presented papers will be included in the conference proceedings."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Indian Institute of Management Ranchi",
+            "type": "IIM",
+            "type_source": "",
+            "role": "Event institution",
+            "url": "https://iimranchi.ac.in/media/2026/09/ICIB_2027_Brochure_Sept_22_2026.pdf",
+            "excerpt": "Indian Institute of Management Ranchi"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-15",
+            "url": "https://iimranchi.ac.in/icib-2027/",
+            "excerpt": "Final Paper Submission Deadline | 15 December 2026",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2026-10-12",
+            "url": "https://iimranchi.ac.in/icib-2027/",
+            "excerpt": "Abstract Submission Deadline | 12 October 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Abstract": {
+            "value": "2026-07-27",
+            "url": "https://iimranchi.ac.in/icib-2027/",
+            "excerpt": "Abstract Submission Opens | 27 July 2026",
+            "kind": "Abstract"
+          }
+        },
+        "mode": null,
+        "fees": [
+          {
+            "value": "Research Scholars | ₹3,000 + GST",
+            "url": "https://iimranchi.ac.in/icib-2027/",
+            "excerpt": "Research Scholars | ₹3,000 + GST"
+          },
+          {
+            "value": "Faculty | ₹4,000 + GST",
+            "url": "https://iimranchi.ac.in/icib-2027/",
+            "excerpt": "Faculty | ₹4,000 + GST"
+          },
+          {
+            "value": "Industry Delegates | ₹6,000 + GST",
+            "url": "https://iimranchi.ac.in/icib-2027/",
+            "excerpt": "Industry Delegates | ₹6,000 + GST"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Submission Link",
+            "url": "https://iimranchi.ac.in/icib-2027/",
+            "excerpt": "Submission Link",
+            "target": "https://forms.gle/wyqauZxNNkm7z67v8"
+          }
+        ],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "International Conference on Marching Beyond the Libraries (ICMBL 2027)",
       "start_date": "2027-01-22",
       "location": "Bhubaneswar, India",
@@ -2533,6 +2976,46 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "Science Undergraduate Pedagogy Conference (SUP) 2027 (23 Jan 2027) - Azim Premji University",
+      "start_date": "2027-01-23",
+      "location": "Bengaluru, India",
+      "external_url": "https://azimpremjiuniversity.edu.in/events/2027/science-undergraduate-pedagogy-conference-sup-2027",
+      "contact": "https://azimpremjiuniversity.edu.in/contact",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Azim Premji University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Host",
+            "url": "https://azimpremjiuniversity.edu.in/events/2027/science-undergraduate-pedagogy-conference-sup-2027",
+            "excerpt": "and will be hosted by Azim Premji University at the Indian Heritage Academy, Koramangala, Bengaluru, on 23 Jan 2027. Azim Premji University at the Indian Heritage Academy, Koramangala, Bengaluru, on 23 Jan 2027."
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Education & Research"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -2936,6 +3419,100 @@
       }
     },
     {
+      "name": "Conference Begins In",
+      "start_date": "2027-01-29",
+      "location": "Gwalior, India",
+      "external_url": "https://icecrf2027.vikrantuniversity.ac.in/",
+      "contact": "https://icecrf2027.vikrantuniversity.ac.in/contact/",
+      "publication": "Springer (selected papers; planned); Taylor & Francis (selected papers; announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "selected papers; planned",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+          "excerpt": "Springer Nature Conference Proceedings Selected high-quality research papers will be considered for publication"
+        },
+        {
+          "category": "Taylor & Francis",
+          "status": "selected papers; announced",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+          "excerpt": "Taylor & Francis Edited Book Opportunity for selected research papers to be published"
+        },
+        {
+          "category": "Proceedings",
+          "status": "selected papers; planned",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+          "excerpt": "Springer Nature Conference Proceedings Selected high-quality research papers will be considered for publication in Springer"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Proceedings",
+        "Taylor & Francis"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-30",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Paper Submission Deadline | 30th December, 2026",
+            "kind": "Paper",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Paper": {
+            "value": "2026-09-05",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Full Paper Submission Opens | 5th September, 2026",
+            "kind": "Paper"
+          }
+        },
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+          "excerpt": "Hybrid Mode"
+        },
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Paper Submission",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Paper Submission",
+            "target": "https://icecrf2027.vikrantuniversity.ac.in/paper-submission/"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Call for Papers",
+            "target": "https://icecrf2027.vikrantuniversity.ac.in/authors/"
+          }
+        ],
+        "template_links": [
+          {
+            "value": "Springer Nature Word Template ZIP",
+            "url": "https://icecrf2027.vikrantuniversity.ac.in/",
+            "excerpt": "Springer Nature Word Template ZIP",
+            "target": "https://icecrf2027.vikrantuniversity.ac.in/doc/ICECRF-2027_Springer_Nature_Word_Template.zip"
+          }
+        ],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "IEEE International Conference on Emerging Materials, Measurement Technologies and Machine Intelligence (EM³I 2027)",
       "start_date": "2027-01-29",
       "location": "Guwahati, India",
@@ -2970,6 +3547,90 @@
         "domains": [
           "Engineering & Technology",
           "Chemistry & Materials"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "International Conference by Dept. of English, SLA : 29-30 Jan’27",
+      "start_date": "2027-01-29",
+      "location": "Bhubaneswar, India",
+      "external_url": "https://xim.edu.in/event/international-conference-by-dept-of-english-sla-29-30-jan27/",
+      "contact": "https://xim.edu.in/contact-us/",
+      "publication": "Proceedings (selected papers; planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "selected papers; planned",
+          "url": "https://xim.edu.in/event/international-conference-by-dept-of-english-sla-29-30-jan27/",
+          "excerpt": "conference papers will be considered for publication in a peer-reviewed conference proceedings volume."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "XIM University",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://xim.edu.in/event/international-conference-by-dept-of-english-sla-29-30-jan27/",
+            "excerpt": "Department of English, School of Liberal Arts, XIM University, Bhubaneswar ,  is organising an International Conference titled"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://xim.edu.in/event/international-conference-by-dept-of-english-sla-29-30-jan27/",
+          "excerpt": "in hybrid mode."
+        },
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "5th International Student Conference on Multidisciplinary and Current Technical Research (ISCMCTR - 2027)",
+      "start_date": "2027-01-30",
+      "location": "Madhya Pradesh, India",
+      "external_url": "https://web.mitsgwalior.in/all-events/5th-international-student-conference-on-multidisciplinary-and-current-technical-research-iscmctr-2027",
+      "contact": "https://web.mitsgwalior.in/index.php/contact-us",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
         ],
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
@@ -3036,6 +3697,70 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "Wetland conference ’27",
+      "start_date": "2027-02-02",
+      "location": "Mumbai, India",
+      "external_url": "https://gnkhalsa.edu.in/event/wetland-conference-27/",
+      "contact": "https://gnkhalsa.edu.in/contact-us/",
+      "publication": "Proceedings (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://gnkhalsa.edu.in/wp-content/uploads/Brochure-2027_Final.pdf",
+          "excerpt": "The research papers/ reviews will be published in e- proceedings having ISBN number."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Guru Nanak Khalsa College of Arts",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://gnkhalsa.edu.in/wp-content/uploads/Brochure-2027_Final.pdf",
+            "excerpt": "Organised by  Guru Nanak Khalsa College of Arts, Science & Commerce (Autonomous), Matunga East, Mumbai"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://gnkhalsa.edu.in/wp-content/uploads/Brochure-2027_Final.pdf",
+          "excerpt": "(Hybrid mode)"
+        },
+        "fees": [
+          {
+            "value": "UG/PG Student Rs. 600",
+            "url": "https://gnkhalsa.edu.in/wp-content/uploads/Brochure-2027_Final.pdf",
+            "excerpt": "UG/PG Student Rs. 600"
+          },
+          {
+            "value": "Teacher / Research Scholar | (non- members) Rs. 1000",
+            "url": "https://gnkhalsa.edu.in/wp-content/uploads/Brochure-2027_Final.pdf",
+            "excerpt": "Teacher / Research Scholar | (non- members) Rs. 1000"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -3300,7 +4025,7 @@
     {
       "name": "ICNRM 2027 – International Conference on Natural Resource Management",
       "start_date": "2027-02-05",
-      "location": "School of Agriculture, ITM University, Gwalior (M.P.) – 474001, India",
+      "location": "Gwalior, India",
       "external_url": "https://www.itmuniversity.ac.in/conference_lp/icnrm-2027",
       "contact": "https://www.itmuniversity.ac.in/admission/whom-to-contact",
       "publication": "Journal (announced); Proceedings (announced)",
@@ -3374,34 +4099,81 @@
       }
     },
     {
-      "name": "2 nd International Conference",
-      "start_date": "2027-02-06",
-      "location": "Jaipur, India",
-      "external_url": "https://www.nituk.ac.in/icaps2027/",
-      "contact": "https://www.nituk.ac.in/icaps2027/contact.php",
-      "publication": "Not checked",
-      "indexing": "Not checked",
-      "publication_claims": [],
-      "publication_check": "not_event_specific",
-      "publication_tags": [],
+      "name": "International Conference on Artificial Intelligence, Knowledge Centres and Libraries (ICAIKCL 2027)",
+      "start_date": "2027-02-05",
+      "location": "New Delhi, India",
+      "external_url": "https://www.asiapacific.edu/events/international-conference-on-artificial-intelligence-knowledge-centres-and-libraries-icaikcl-2027/",
+      "contact": "https://www.asiapacific.edu/contact-us",
+      "publication": "Journal (selected papers; planned); Proceedings (announced)",
+      "indexing": "Scopus (selected papers; proposed)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://www.asiapacific.edu/wp-content/uploads/2026/12/Library-Brochure-1-Copy.pdf",
+          "excerpt": "papers will be considered for publication in peer-reviewed and scopus-indexed journals."
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://www.asiapacific.edu/wp-content/uploads/2026/12/Library-Brochure-1-Copy.pdf",
+          "excerpt": "Accepted and presented papers will be included in the Proceedings with ISBN."
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; proposed",
+          "url": "https://www.asiapacific.edu/wp-content/uploads/2026/12/Library-Brochure-1-Copy.pdf",
+          "excerpt": "high-quality papers will be considered for publication in peer-reviewed and scopus-indexed"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal",
+        "Scopus",
+        "Proceedings"
+      ],
       "details": {
-        "hosting_institutions": [],
+        "hosting_institutions": [
+          {
+            "value": "Asia Pacific Institute of Management",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.asiapacific.edu/events/international-conference-on-artificial-intelligence-knowledge-centres-and-libraries-icaikcl-2027/",
+            "excerpt": "Asia-Pacific Institute of Management, New Delhi ,  is organising the"
+          }
+        ],
         "host_schema": 1,
         "domains": [
-          "Multidisciplinary / Other"
+          "Computer Science & AI",
+          "Education & Research"
         ],
         "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {},
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-12-26",
+            "url": "https://www.asiapacific.edu/wp-content/uploads/2026/12/Library-Brochure-1-Copy.pdf",
+            "excerpt": "Call for Papers (CFP) Release: October, 2026 Abstract Submission Deadline: December 26, 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
         "opening_dates": {},
         "mode": null,
-        "fees": [],
+        "fees": [
+          {
+            "value": "Faculty/Library | Professionals Rs.1500/-",
+            "url": "https://www.asiapacific.edu/wp-content/uploads/2026/12/Library-Brochure-1-Copy.pdf",
+            "excerpt": "Faculty/Library | Professionals Rs.1500/-"
+          }
+        ],
         "submission_links": [],
         "instruction_links": [],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "not_event_specific",
-        "details_checked_on": ""
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -3441,6 +4213,37 @@
         "index_candidates": [],
         "detail_check": "checked",
         "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "National Symposium On",
+      "start_date": "2027-02-06",
+      "location": "Jaipur, India",
+      "external_url": "https://www.nituk.ac.in/icaps2027/",
+      "contact": "https://www.nituk.ac.in/icaps2027/contact.php",
+      "publication": "Not checked",
+      "indexing": "Not checked",
+      "publication_claims": [],
+      "publication_check": "not_event_specific",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "not_event_specific",
+        "details_checked_on": ""
       }
     },
     {
@@ -3636,121 +4439,6 @@
         "fees": [],
         "submission_links": [],
         "instruction_links": [],
-        "template_links": [],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-20"
-      }
-    },
-    {
-      "name": "Conference Chair, Convener & Organizing Secretary(s)",
-      "start_date": "2027-02-12",
-      "location": "Ghaziabad, India",
-      "external_url": "https://www.kiet.edu/TABPH2027/",
-      "contact": "TABPH2027@kiet.edu",
-      "publication": "Journal (planned); Proceedings (planned)",
-      "indexing": "Scopus (proposed); Web of Science (proposed)",
-      "publication_claims": [
-        {
-          "category": "Journal",
-          "status": "planned",
-          "url": "https://www.kiet.edu/TABPH2027/",
-          "excerpt": "Peer-reviewed papers considered for Scopus, WoS (ESCI) as per Journal APC & Remaining Papers may published as book chapters in conference proceedings"
-        },
-        {
-          "category": "Proceedings",
-          "status": "planned",
-          "url": "https://www.kiet.edu/TABPH2027/",
-          "excerpt": "as per Journal APC & Remaining Papers may published as book chapters in conference proceedings with ISBN number."
-        },
-        {
-          "category": "Scopus",
-          "status": "proposed",
-          "url": "https://www.kiet.edu/TABPH2027/",
-          "excerpt": "Selected peer-reviewed papers will be considered for publication in Scopus, Web of Science (ESCI), and UGC-CARE listed Journals/Proceedings ."
-        },
-        {
-          "category": "Web of Science",
-          "status": "proposed",
-          "url": "https://www.kiet.edu/TABPH2027/",
-          "excerpt": "Selected peer-reviewed papers will be considered for publication in Scopus, Web of Science (ESCI), and UGC-CARE listed Journals/Proceedings ."
-        }
-      ],
-      "publication_check": "checked",
-      "publication_tags": [
-        "Journal",
-        "Proceedings",
-        "Scopus",
-        "Web of Science"
-      ],
-      "details": {
-        "hosting_institutions": [],
-        "host_schema": 1,
-        "domains": [
-          "Multidisciplinary / Other"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {
-          "Paper": {
-            "value": "2027-01-01",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "Paper Submission | 01 January 2027",
-            "kind": "Paper",
-            "extended": false
-          }
-        },
-        "opening_dates": {},
-        "mode": null,
-        "fees": [
-          {
-            "value": "Research Scholar (PG/Ph.D.) | ₹1,000",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "Research Scholar (PG/Ph.D.) | ₹1,000"
-          },
-          {
-            "value": "UG/Diploma Students (Offline) | ₹800",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "UG/Diploma Students (Offline) | ₹800"
-          },
-          {
-            "value": "UG/Diploma Students (Online) | ₹500",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "UG/Diploma Students (Online) | ₹500"
-          },
-          {
-            "value": "Research Scholar (PG/Ph.D.) | ₹1,000 | $100",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "Research Scholar (PG/Ph.D.) | ₹1,000 | $100"
-          },
-          {
-            "value": "UG/Diploma Students (Offline) | ₹800 | $80",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "UG/Diploma Students (Offline) | ₹800 | $80"
-          }
-        ],
-        "submission_links": [
-          {
-            "value": "Register & Submit Abstract",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "Register & Submit Abstract",
-            "target": "https://forms.gle/Z3yrFCkN3vZ8yk5N6"
-          }
-        ],
-        "instruction_links": [
-          {
-            "value": "Call for Papers",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "Call for Papers",
-            "target": "https://www.kiet.edu/TABPH2027/#call-for-papers"
-          },
-          {
-            "value": "Submission Guidelines",
-            "url": "https://www.kiet.edu/TABPH2027/",
-            "excerpt": "Submission Guidelines",
-            "target": "https://www.kiet.edu/TABPH2027/#paper-submission"
-          }
-        ],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
@@ -4389,6 +5077,97 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "4th International Conference on Contemporary Issues in Economics",
+      "start_date": "2027-02-18",
+      "location": "Bhubaneswar, India",
+      "external_url": "https://xim.edu.in/event/4th-international-conference-on-contemporary-issues-in-economics/",
+      "contact": "https://soe.xim.edu.in/contact/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "XIM University",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://xim.edu.in/event/4th-international-conference-on-contemporary-issues-in-economics/",
+            "excerpt": "The School of Economics, XIM University, Bhubaneswar,  is organising the"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "National Conference on “Biotechnology 2030: From Emerging Technologies to",
+      "start_date": "2027-02-18",
+      "location": "Rajkot, India",
+      "external_url": "https://vvpedulink.ac.in/wp-content/uploads/2026/11/Biotech2030Conference_VVP.pdf",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology",
+          "Life Sciences & Biotechnology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2027-02-01",
+            "url": "https://vvpedulink.ac.in/wp-content/uploads/2026/11/Biotech2030Conference_VVP.pdf",
+            "excerpt": "ABSTRACT SUBMISSION DEADLINE | 1 February 2027",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "Delegate / UG / PG / PhD (per delegate) | ₹500",
+            "url": "https://vvpedulink.ac.in/wp-content/uploads/2026/11/Biotech2030Conference_VVP.pdf",
+            "excerpt": "Delegate / UG / PG / PhD (per delegate) | ₹500"
+          },
+          {
+            "value": "Faculty / Academician | ₹750",
+            "url": "https://vvpedulink.ac.in/wp-content/uploads/2026/11/Biotech2030Conference_VVP.pdf",
+            "excerpt": "Faculty / Academician | ₹750"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -5064,7 +5843,7 @@
       "start_date": "2027-02-26",
       "location": "Nandyala, India",
       "external_url": "http://icndemac.com/srec/",
-      "contact": "",
+      "contact": "http://icndemac.com/srec/contact",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -5441,37 +6220,6 @@
       }
     },
     {
-      "name": "International Conference 2027",
-      "start_date": "2027-02-27",
-      "location": "Noida, India",
-      "external_url": "https://www.jaipuria.ac.in/events-all/",
-      "contact": "https://www.jaipuria.ac.in/contact/",
-      "publication": "Not checked",
-      "indexing": "Not checked",
-      "publication_claims": [],
-      "publication_check": "not_event_specific",
-      "publication_tags": [],
-      "details": {
-        "hosting_institutions": [],
-        "host_schema": 1,
-        "domains": [
-          "Multidisciplinary / Other"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {},
-        "opening_dates": {},
-        "mode": null,
-        "fees": [],
-        "submission_links": [],
-        "instruction_links": [],
-        "template_links": [],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "not_event_specific",
-        "details_checked_on": ""
-      }
-    },
-    {
       "name": "International Conference on Sustainable Innovations in Natural Sciences, Engineering and Technology (SINSET 2027)",
       "start_date": "2027-02-27",
       "location": "Jaipur, India",
@@ -5750,6 +6498,88 @@
       }
     },
     {
+      "name": "International Conference on Affective Computing and Human–AI Collaboration in the Workplace",
+      "start_date": "2027-03-09",
+      "location": "Belagavi, India",
+      "external_url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+      "contact": "",
+      "publication": "Proceedings (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+          "excerpt": "opportunity for selected and accepted research papers through the EAI Conference Proceedings series."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "KLS Institute of Management Education and Research",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+            "excerpt": "About the Organising Institution  KLS Institute of Management Education and Research (KLS IMER), Belagavi"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "",
+            "kind": "Paper",
+            "conflict": true,
+            "alternatives": [
+              {
+                "value": "2026-11-30",
+                "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+                "excerpt": "Full paper submission deadline | 30 November 2026",
+                "kind": "Paper",
+                "extended": false
+              },
+              {
+                "value": "2027-02-18",
+                "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+                "excerpt": "Final paper submission deadline | 18 February 2027",
+                "kind": "Paper",
+                "extended": false
+              }
+            ]
+          }
+        },
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+          "excerpt": "Hybrid participation for wider geographical accessibility."
+        },
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+            "excerpt": "Call for Papers",
+            "target": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php#tracks"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "7th International Conference on Heritage Management Education and Practice",
       "start_date": "2027-03-12",
       "location": "Ahmedabad, India",
@@ -6008,7 +6838,7 @@
       "start_date": "2027-03-12",
       "location": "Uttarakhand, India",
       "external_url": "https://www.nituk.ac.in/kedar2027/",
-      "contact": "",
+      "contact": "https://www.nituk.ac.in/kedar2027/contact.php",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -6188,6 +7018,97 @@
       }
     },
     {
+      "name": "International Conference on Digital Intelligence and Emerging Engineering Technologies",
+      "start_date": "2027-03-18",
+      "location": "Jabalpur, India",
+      "external_url": "https://ggits.org/icdieet2027",
+      "contact": "https://ggits.org/contact-us",
+      "publication": "Springer (planned); Journal (selected papers; planned); Proceedings (planned)",
+      "indexing": "Scopus (selected papers; proposed)",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "planned",
+          "url": "https://ggits.org/icdieet2027",
+          "excerpt": "Publication Plan with Springer Proceedings Selected peer-reviewed papers presented at ICDIEET 2026 will be proposed for"
+        },
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://ggits.org/icdieet2027",
+          "excerpt": "also be recommended for extended publication in reputed SCI/Scopus indexed journals subject to journal policies."
+        },
+        {
+          "category": "Proceedings",
+          "status": "planned",
+          "url": "https://ggits.org/icdieet2027",
+          "excerpt": "Publication Plan with Springer Proceedings Selected peer-reviewed papers presented at ICDIEET 2026 will be proposed for publication"
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; proposed",
+          "url": "https://ggits.org/icdieet2027",
+          "excerpt": "may also be recommended for extended publication in reputed SCI/ Scopus indexed journals subject to journal policies."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Proceedings",
+        "Scopus",
+        "Journal"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://ggits.org/icdieet2027",
+          "excerpt": "The conference may also include hybrid participation for international delegates and speakers."
+        },
+        "fees": [
+          {
+            "value": "UG/PG Students | ₹4,000",
+            "url": "https://ggits.org/icdieet2027",
+            "excerpt": "UG/PG Students | ₹4,000"
+          },
+          {
+            "value": "Research Scholars | ₹5,000",
+            "url": "https://ggits.org/icdieet2027",
+            "excerpt": "Research Scholars | ₹5,000"
+          },
+          {
+            "value": "UG/PG Students | ₹4,000 | USD 100",
+            "url": "https://ggits.org/icdieet2027",
+            "excerpt": "UG/PG Students | ₹4,000 | USD 100"
+          },
+          {
+            "value": "Research Scholars | ₹5,000 | USD 120",
+            "url": "https://ggits.org/icdieet2027",
+            "excerpt": "Research Scholars | ₹5,000 | USD 120"
+          },
+          {
+            "value": "Academicians/Faculty | ₹6,000",
+            "url": "https://ggits.org/icdieet2027",
+            "excerpt": "Academicians/Faculty | ₹6,000"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "International Conference on Management, Innovation, Intellectual Property and Technology Transfer for Viksit Bharat (MIPT Meet 2027)",
       "start_date": "2027-03-18",
       "location": "Mumbai, India",
@@ -6262,7 +7183,7 @@
       "start_date": "2027-03-19",
       "location": "Pilani, India",
       "external_url": "https://www.bits-pilani.ac.in/event/3rd-international-conference-on-applied-economics-and-finance-icaef-2027/",
-      "contact": "",
+      "contact": "https://www.bits-pilani.ac.in/contact-us/",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -6296,6 +7217,80 @@
             "target": "https://www.bits-pilani.ac.in/icaef2027/#call-for-papers"
           }
         ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "37th Annual Conference of the International Trade and Finance Association (ITFA)",
+      "start_date": "2027-03-24",
+      "location": "Nagpur, India",
+      "external_url": "https://www.iimnagpur.ac.in/events/37th-annual-conference-of-the-international-trade-and-finance-association-itfa/",
+      "contact": "conference@itfassociation.org",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Submission (type not stated)": {
+            "value": "2027-02-15",
+            "url": "https://www.iimnagpur.ac.in/events/37th-annual-conference-of-the-international-trade-and-finance-association-itfa/",
+            "excerpt": "Last Date for Submission: | February 15, 2027.",
+            "kind": "Submission (type not stated)",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "IIM Nagpur â Cardiff Business School International Conference on Logistics & Supply Chain Management (ICLSCM 2027)",
+      "start_date": "2027-03-24",
+      "location": "Nagpur, India",
+      "external_url": "https://www.iimnagpur.ac.in/events/iim-nagpur-cardiff-business-school-international-conference-on-logistics-supply-chain-management-iclscm-2027/",
+      "contact": "https://www.iimnagpur.ac.in/programmes/qip-centre/contact/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://www.iimnagpur.ac.in/events/iim-nagpur-cardiff-business-school-international-conference-on-logistics-supply-chain-management-iclscm-2027/",
+          "excerpt": "Hybrid (In-person and Online)"
+        },
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
@@ -6407,6 +7402,81 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "ICPAIAS 2027 International Conference on Physical Agentic Intelligence and Autonomous Systems",
+      "start_date": "2027-03-29",
+      "location": "Pune, India",
+      "external_url": "https://pcu.edu.in/international-conference-agentic-ai-autonomous-systems",
+      "contact": "https://pcu.edu.in/contact.html",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Pimpri Chinchwad University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://pcu.edu.in/international-conference-agentic-ai-autonomous-systems",
+            "excerpt": "Organised by  Pimpri Chinchwad University"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-31",
+            "url": "https://pcu.edu.in/international-conference-agentic-ai-autonomous-systems",
+            "excerpt": "Full paper submission deadline | 31 Dec 2026",
+            "kind": "Paper",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Submit Paper",
+            "url": "https://pcu.edu.in/international-conference-agentic-ai-autonomous-systems",
+            "excerpt": "Submit Paper",
+            "target": "https://pcu.edu.in/submission.html"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://pcu.edu.in/international-conference-agentic-ai-autonomous-systems",
+            "excerpt": "Call for Papers",
+            "target": "https://pcu.edu.in/call-for-papers.html"
+          },
+          {
+            "value": "Submission Guidelines",
+            "url": "https://pcu.edu.in/international-conference-agentic-ai-autonomous-systems",
+            "excerpt": "Submission Guidelines",
+            "target": "https://pcu.edu.in/submission.html"
+          }
+        ],
+        "template_links": [
+          {
+            "value": "Paper template (Word, A4)",
+            "url": "https://pcu.edu.in/international-conference-agentic-ai-autonomous-systems",
+            "excerpt": "Paper template (Word, A4)",
+            "target": "https://pcu.edu.in/assets/downloads/ICPAIAS2027_Paper_Template_Word.zip"
+          }
+        ],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -6646,7 +7716,7 @@
       "start_date": "2027-04-03",
       "location": "Allahabad, India",
       "external_url": "https://www.flame.edu.in/research/conferences/national-conference-of-psychology-2027-bridging-theory-and-practice",
-      "contact": "",
+      "contact": "https://www.flame.edu.in/contact-us",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -6736,34 +7806,124 @@
       }
     },
     {
-      "name": "International Conference 2027",
-      "start_date": "2027-04-27",
-      "location": "Lucknow, India",
-      "external_url": "https://www.jaipuria.ac.in/event/international-conference-2027/",
-      "contact": "https://www.jaipuria.ac.in/contact/",
-      "publication": "Not checked",
-      "indexing": "Not checked",
+      "name": "International Conference on Vision Towards Emerging Trends in Communication and Networking Technologies (ViTECoN-2027)",
+      "start_date": "2027-04-09",
+      "location": "Vellore, India",
+      "external_url": "https://vit.ac.in/conference/ViTECoN-2027/assets/img/ViTECoN-Brochure.pdf",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
       "publication_claims": [],
-      "publication_check": "not_event_specific",
+      "publication_check": "checked",
       "publication_tags": [],
       "details": {
-        "hosting_institutions": [],
+        "hosting_institutions": [
+          {
+            "value": "Vellore Institute of Technology",
+            "type": "Deemed university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Event institution",
+            "url": "https://vit.ac.in/conference/ViTECoN-2027/assets/img/ViTECoN-Brochure.pdf",
+            "excerpt": "\"�� � � Vellore Institute of Technology"
+          }
+        ],
         "host_schema": 1,
         "domains": [
-          "Multidisciplinary / Other"
+          "Engineering & Technology",
+          "Social Sciences & Humanities"
         ],
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
         "mode": null,
-        "fees": [],
+        "fees": [
+          {
+            "value": "Registration Fee Details | INR 11,000 + GST",
+            "url": "https://vit.ac.in/conference/ViTECoN-2027/assets/img/ViTECoN-Brochure.pdf",
+            "excerpt": "Registration Fee Details | INR 11,000 + GST"
+          }
+        ],
         "submission_links": [],
         "instruction_links": [],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "not_event_specific",
-        "details_checked_on": ""
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "International Conference 2027 - Jaipuria Institute of Management",
+      "start_date": "2027-04-27",
+      "location": "Lucknow, India",
+      "external_url": "https://www.jaipuria.ac.in/event/international-conference-2027/",
+      "contact": "https://www.jaipuria.ac.in/contact/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Jaipuria Institute of Management",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.jaipuria.ac.in/wp-content/uploads/2026/12/International-Conference-2027.pdf",
+            "excerpt": "Organised by  Jaipuria Institute of Management,"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Submission (type not stated)": {
+            "value": "2027-01-15",
+            "url": "https://www.jaipuria.ac.in/event/international-conference-2027/",
+            "excerpt": "Submission Deadline: 15th January 2027",
+            "kind": "Submission (type not stated)",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "PG Students / Doctoral Scholars | ₹ 500",
+            "url": "https://www.jaipuria.ac.in/event/international-conference-2027/",
+            "excerpt": "PG Students / Doctoral Scholars | ₹ 500"
+          },
+          {
+            "value": "Faculty / Academicians | ₹ 2,500",
+            "url": "https://www.jaipuria.ac.in/event/international-conference-2027/",
+            "excerpt": "Faculty / Academicians | ₹ 2,500"
+          },
+          {
+            "value": "Industry / Corporates | ₹ 3,000",
+            "url": "https://www.jaipuria.ac.in/event/international-conference-2027/",
+            "excerpt": "Industry / Corporates | ₹ 3,000"
+          },
+          {
+            "value": "Foreign Delegates | USD 100",
+            "url": "https://www.jaipuria.ac.in/event/international-conference-2027/",
+            "excerpt": "Foreign Delegates | USD 100"
+          },
+          {
+            "value": "Registration Fees | ₹500",
+            "url": "https://www.jaipuria.ac.in/wp-content/uploads/2026/12/International-Conference-2027.pdf",
+            "excerpt": "Registration Fees | ₹500"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -6835,34 +7995,36 @@
       }
     },
     {
-      "name": "Conference Secretariat",
-      "start_date": "2027-05-14",
-      "location": "Ghaziabad, India",
-      "external_url": "https://www.kiet.edu/iceet27/",
-      "contact": "",
-      "publication": "Proceedings (planned)",
-      "indexing": "Scopus (organizer claim)",
+      "name": "ACCESS '27:- 5th IEEE International Conference",
+      "start_date": "2027-05-26",
+      "location": "Kerala, India",
+      "external_url": "https://www.adishankara.ac.in/event-details/access-27-5th-ieee-international-conference",
+      "contact": "https://www.adishankara.ac.in/contact-us",
+      "publication": "IEEE Xplore (planned)",
+      "indexing": "Not stated",
       "publication_claims": [
         {
-          "category": "Proceedings",
+          "category": "IEEE Xplore",
           "status": "planned",
-          "url": "https://www.kiet.edu/iceet27/",
-          "excerpt": "present the paper at the conference for consideration in the proceedings."
-        },
-        {
-          "category": "Scopus",
-          "status": "organizer claim",
-          "url": "https://www.kiet.edu/iceet27/",
-          "excerpt": "Selected, peer-reviewed and accepted papers will be published in Scopus-indexed proceedings , subject to applicable editorial, review, and quality requirements."
+          "url": "https://www.adishankara.ac.in/event-details/access-27-5th-ieee-international-conference",
+          "excerpt": "presented papers shall be submitted to IEEE for publication in IEEE Xplore."
         }
       ],
       "publication_check": "checked",
       "publication_tags": [
-        "Proceedings",
-        "Scopus"
+        "IEEE Xplore"
       ],
       "details": {
-        "hosting_institutions": [],
+        "hosting_institutions": [
+          {
+            "value": "Adi Shankara Institute of Engineering and Technology",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.adishankara.ac.in/event-details/access-27-5th-ieee-international-conference",
+            "excerpt": "The 5th International Conference on Advances in Computing, Communication, Embedded and Secure Systems (ACCESS ’27) is organized by the Department of Electronics & Communication Engineering and the Department of Electrical & Electronics Engineering, A"
+          }
+        ],
         "host_schema": 1,
         "domains": [
           "Multidisciplinary / Other"
@@ -6870,79 +8032,26 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {
           "Paper": {
-            "value": "2027-01-31",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Paper Submission Deadline | 31 January 2027",
+            "value": "2026-12-30",
+            "url": "https://www.adishankara.ac.in/event-details/access-27-5th-ieee-international-conference",
+            "excerpt": "Full Paper Submission Deadline: December 30, 2026",
             "kind": "Paper",
-            "extended": false
-          },
-          "Submission (type not stated)": {
-            "value": "2027-01-31",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Submission Deadline: | 31 January 2027.",
-            "kind": "Submission (type not stated)",
             "extended": false
           }
         },
         "opening_dates": {},
         "mode": null,
-        "fees": [
-          {
-            "value": "Student / Research Scholar Author (India) | INR 10,000",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Student / Research Scholar Author (India) | INR 10,000"
-          },
-          {
-            "value": "Student Author (International) | USD 250",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Student Author (International) | USD 250"
-          },
-          {
-            "value": "Regular Author (India) | INR 13,000",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Regular Author (India) | INR 13,000"
-          },
-          {
-            "value": "Regular Author Industry | INR 15,000",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Regular Author Industry | INR 15,000"
-          },
-          {
-            "value": "Co-Author Registration (India) | INR 5,000",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Co-Author Registration (India) | INR 5,000"
-          }
-        ],
+        "fees": [],
         "submission_links": [
           {
-            "value": "Paper Submission",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Paper Submission",
-            "target": "https://www.kiet.edu/iceet27/#paper-submission"
-          },
-          {
-            "value": "Submit Paper",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Submit Paper",
-            "target": "https://www.kiet.edu/iceet27/#call-for-papers"
+            "value": "Paper Submission:",
+            "url": "https://www.adishankara.ac.in/event-details/access-27-5th-ieee-international-conference",
+            "excerpt": "Paper Submission:",
+            "target": "https://cmt3.research.microsoft.com/ACCESS2027"
           }
         ],
-        "instruction_links": [
-          {
-            "value": "Call for Papers",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Call for Papers",
-            "target": "https://www.kiet.edu/iceet27/#call-for-papers"
-          }
-        ],
-        "template_links": [
-          {
-            "value": "Word Template",
-            "url": "https://www.kiet.edu/iceet27/",
-            "excerpt": "Word Template",
-            "target": "https://docs.google.com/document/d/1gAo2A6WsaWQVq_T-2NWo9TrDKLJwij3G/edit?usp=drive_link"
-          }
-        ],
+        "instruction_links": [],
+        "template_links": [],
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
@@ -7121,7 +8230,7 @@
       "start_date": "2027-07-08",
       "location": "Pune, India",
       "external_url": "https://icmdrse.vupune.ac.in/",
-      "contact": "",
+      "contact": "https://icmdrse.vupune.ac.in/contact.php",
       "publication": "IEEE Xplore (planned)",
       "indexing": "Scopus (proposed)",
       "publication_claims": [
@@ -7271,6 +8380,60 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "International Conference on Artificial Intelligence and em erging digital technologies are fundam entally reshaping the w ay organisations create value, serve custom ers, m anage people, allocate capital, operate system s and contribute to society.",
+      "start_date": "2027-08-19",
+      "location": "Bengaluru, India",
+      "external_url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2027-06-30",
+            "url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+            "excerpt": "Full Paper Submission- June 30, 2027",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2027-06-25",
+            "url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+            "excerpt": "Abstract Submission Closes- June 25, 2027",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Abstract": {
+            "value": "2027-05-17",
+            "url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+            "excerpt": "Abstract Submission Opens - May 17, 2027",
+            "kind": "Abstract"
+          }
+        },
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {

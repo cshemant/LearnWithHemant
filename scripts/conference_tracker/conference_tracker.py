@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse, concurrent.futures, datetime as dt, html as esc, ipaddress, json, logging
 import os, re, socket, subprocess, sys, tempfile, threading, time, urllib.error, urllib.parse, urllib.request, io, shutil, difflib, csv, hashlib
 from pathlib import Path
+from collections import OrderedDict
 from urllib.robotparser import RobotFileParser
 from lxml import html, etree
 from pypdf import PdfReader
@@ -14,6 +15,7 @@ import publication_tracker as pub
 import conference_details as detail
 import portal_view as portal
 import host_institutions as hosts
+import cfp_queue
 
 ROOT = Path(__file__).resolve().parent
 INDIA_TZ = dt.timezone(dt.timedelta(hours=5, minutes=30), "IST")
@@ -49,7 +51,9 @@ LOG = logging.getLogger("conference_tracker")
 CACHE_LOCK = threading.Lock()
 LAST_HOST = {}
 ROBOTS = {}
-FETCH_CACHE = {}
+FETCH_CACHE = OrderedDict()
+FETCH_CACHE_BYTES = 0
+FETCH_CACHE_LIMIT = 96 * 1024 * 1024
 
 def tidy(s):
     return re.sub(r"\s+", " ", str(s or "")).strip()
@@ -121,10 +125,12 @@ def raw_fetch(url, timeout, max_bytes=5_000_000):
         return data,res.geturl()
 
 def fetch(url,cfg, obey_robots=True):
+    global FETCH_CACHE_BYTES
     url=valid_url(url)
     if not url: raise ValueError("Invalid URL")
     with CACHE_LOCK:
         if url in FETCH_CACHE:
+            FETCH_CACHE.move_to_end(url)
             return FETCH_CACHE[url]
     timeout=int(cfg.get("request_timeout_seconds",14))
     if obey_robots:
@@ -148,7 +154,15 @@ def fetch(url,cfg, obey_robots=True):
             raise ValueError("robots.txt disallows fetching this URL")
     data,final=raw_fetch(url,timeout, int(cfg.get("max_download_bytes",12_000_000)))
     result=(data,final)
-    with CACHE_LOCK: FETCH_CACHE[url]=result
+    with CACHE_LOCK:
+        if url in FETCH_CACHE:
+            FETCH_CACHE_BYTES -= len(FETCH_CACHE.pop(url)[0])
+        if len(data) <= FETCH_CACHE_LIMIT:
+            FETCH_CACHE[url]=result
+            FETCH_CACHE_BYTES += len(data)
+            while FETCH_CACHE_BYTES > FETCH_CACHE_LIMIT or len(FETCH_CACHE)>1024:
+                _, old = FETCH_CACHE.popitem(last=False)
+                FETCH_CACHE_BYTES -= len(old[0])
     return result
 
 def parse_html(data):
@@ -292,12 +306,23 @@ def contact(block, base, event_page=False):
                 return email
     return ""
 
+def non_event_title(s):
+    # Specific navigation/committee headings; never reject a genuine subject
+    # because its title includes a word such as "awards" or "chair".
+    n=normalized(s)
+    if re.fullmatch(r"(?:the )?(?:(?:\d+\s*(?:st|nd|rd|th)\s+)?(?:international |national |annual |global )?)?(?:conference|symposium)(?:\s+20\d{2})?",n):return True
+    if re.fullmatch(r"(?:conference|symposium) (?:secretariat|contact(?: information)?|organizers?|organisers?|start date.*|end date.*|venue|program(?:me)?|agenda)",n):return True
+    if re.fullmatch(r"(?:theme areas|themes|topics|scope|about|objectives) (?:of |for )?(?:the )?(?:conference|symposium)",n):return True
+    return bool(re.fullmatch(r"(?:conference |symposium )?(?:awards?|committee|committee members|chair(?:s|person)?|chair convene?r and organi[sz]ing secretar(?:y|ies) s?|chair convene?r organi[sz]ing secretar(?:y|ies) s?|organizing committee|organising committee|organizing secretary|organising secretary|keynote speakers?|advisory committee|technical program committee|technical programme committee|registration fee[s]?|important dates|call for papers|conference themes?|conference tracks?|conference schedule|conference brochure|conference details|conference website)",n)
+                or re.match(r"^(?:conference|symposium) (?:chair|convene?r|organi[sz]ing secretar|advisory committee|technical (?:program|programme) committee)\b",n))
+
 def event_name(s):
     s=tidy(s)
+    if non_event_title(s):return ""
     return s if not re.search(r"\b(?:cancelled|canceled|postponed indefinitely)\b",s,re.I) and len(s)>=12 and len(s)<=350 and CONF.search(s) and not NOT_CONF.fullmatch(s) and not re.search(r"^(?:about|call for|list of|previous|past|upcoming conferences?\s*$|conference (?:brochure|registration|dates?|theme|tracks?|venue|overview|starts|committee|schedule|details)|symposium (?:themes?|dates?|venue|overview|details))",s,re.I) else ""
 
 def row(name,date,loc,url,ct="",source=""):
-    if not name or not date or not loc or not valid_url(url):return None
+    if not name or non_event_title(name) or not date or not loc or not valid_url(url):return None
     if not plausible_date(date):return None
     return dict(name=tidy(name),start_date=date.isoformat(),location=loc,external_url=valid_url(url),contact=tidy(ct),source=source)
 def plausible_date(d):
@@ -308,6 +333,15 @@ def links(root,base):
         u=valid_url(a.get("href"),base)
         if u and u!=valid_url(base):yield u,text(a),a
 def best_link(block,base):
+    heading=next((event_name(text(x)) for x in block.xpath(".//h1|.//h2|.//h3|.//h4") if event_name(text(x))),"")
+    ancestors=block.xpath("ancestor-or-self::a[@href][1]")
+    if ancestors:
+        u=valid_url(ancestors[0].get("href"),base)
+        if u and not NON_EVENT_LINK.search(text(ancestors[0])[:100]):return u
+    if heading:
+        for a in block.xpath(".//a[@href]"):
+            label=text(a);u=valid_url(a.get("href"),base)
+            if u and (title_match(heading,label) or any(title_match(heading,text(h)) for h in a.xpath(".//h1|.//h2|.//h3|.//h4"))):return u
     for a in block.xpath(".//a[@href]"):
         label=text(a); u=valid_url(a.get("href"),base)
         if u and not re.search(r"\.pdf(?:$|\?)",u,re.I) and re.search(r"conference website|more details|read more|visit.*website|official website|view details",label,re.I):return u
@@ -464,6 +498,9 @@ def parse_tables(root,source,url):
                 loc=place(text(cells[li]),source.get("city","")) if li is not None and li<len(cells) else ""
                 if not loc and source.get("at_campus"):loc=source.get("city","")+", India" if source.get("city") else ""
                 target=url
+                title_anchors=cells[ni].xpath(".//a[@href]")
+                if title_anchors:
+                    target=valid_url(title_anchors[0].get("href"),url) or url
                 if ui is not None and ui<len(cells):
                     anchors=cells[ui].xpath(".//a[@href]")
                     target=(valid_url(anchors[0].get("href"),url) if anchors else valid_url(text(cells[ui]),url)) or url
@@ -548,7 +585,9 @@ def score_link(u,t):
     score=0
     if CONF.search(t):score+=5
     if re.search(r"conference|symposium|congress|cfp|call-for-paper",p,re.I):score+=5
-    if re.search(r"upcoming|events|calendar|announcements|news|notice",t+" "+p,re.I):score+=2
+    if re.search(r"upcoming|events|calendar|announcements|news|notice|seminars|workshops",t+" "+p,re.I):score+=2
+    if re.search(r"\b(?:research|departments?|schools?|academics?|centres?|centers?)\b",t+" "+p,re.I):score+=2
+    if re.search(r"conference|symposium|congress|cfp",t+" "+p,re.I) and re.search(r"department|school|research|centre|center",t+" "+p,re.I):score+=2
     if any(str(TODAY.year+i) in t+" "+p for i in range(3)):score+=3
     if re.search(r"(?:19|20)\d{2}",p) and not any(str(TODAY.year+i) in p for i in range(3)):score-=4
     if re.search(r"/events?/[^/]+",p,re.I):score+=4
@@ -563,7 +602,7 @@ def sitemap_candidates(base,cfg):
     maps=(rp.site_maps() or []) if rp else []
     pending=[valid_url(x,base) for x in maps] or [origin+"/sitemap.xml",origin+"/sitemap_index.xml"]
     seen=set();out=[]
-    while pending and len(seen)<int(cfg.get("sitemap_limit",6)):
+    while pending and len(seen)<int(cfg.get("sitemap_limit",6)) and time.monotonic()<cfg.get("_source_deadline",float("inf")):
         u=pending.pop(0)
         if not u or u in seen or not same_institution(u,base):continue
         seen.add(u)
@@ -578,20 +617,42 @@ def sitemap_candidates(base,cfg):
                     pending.append(v)
                     pending.sort(key=lambda x: (not bool(re.search(r"event|conference|news|post",x,re.I)),x))
                     continue
-                if re.search(r"conference|symposium|congress|call-for-paper|/events?/[^/]+",v,re.I):
+                if re.search(r"conference|symposium|congress|call-for-paper|/events?/[^/]+|/research/|/departments?/|/news/[^/]+",v,re.I):
                     if score_link(v,"")>=2:out.append((v,score_link(v,"")+3))
         except Exception:continue
     return sorted(set(out),key=lambda x:x[1],reverse=True)[:int(cfg.get("sitemap_candidate_limit",180))]
 
+def classify_fetch_error(ex):
+    reason=str(ex).casefold()
+    if "robots.txt" in reason or "robots" in reason:return "robots restriction or unavailable"
+    if isinstance(ex,urllib.error.HTTPError):return f"HTTP {ex.code}"
+    if "certificate" in reason or "ssl" in reason or "tls" in reason:return "TLS/certificate error"
+    if "timed out" in reason or "timeout" in reason:return "timeout"
+    if "getaddrinfo" in reason or "name resolution" in reason or "name or service not known" in reason or "nodename" in reason:return "DNS failure"
+    if "non-public" in reason:return "non-public address rejected"
+    if "connection refused" in reason or "connection reset" in reason:return "connection failure"
+    if "too large" in reason:return "response too large"
+    return type(ex).__name__
+
 def crawl_institution(source,cfg):
+    if source.get("scan_depth")=="broad":
+        cfg={**cfg,"max_pages_per_institution":cfg.get("broad_pages_per_institution",12),
+             "min_pages_per_institution":cfg.get("broad_min_pages",6),
+             "sitemap_limit":cfg.get("broad_sitemap_limit",3),
+             "sitemap_candidate_limit":60,
+             "microsites_per_institution":1}
+    cfg={**cfg,"_source_deadline":time.monotonic()+int(cfg.get("broad_source_seconds",100) if source.get("scan_depth")=="broad" else cfg.get("deep_source_seconds",240))}
     base=source["url"]; cap=8 if source["kind"]=="event" else int(cfg.get("max_pages_per_institution",30))
-    pending=[(base,100)];seen=set();out=[]; successes=0
+    failures=[]
+    pending=[(base,100)];seen=set();out=[]; successes=0; external_seen=set()
     if source["kind"]!="event":
         origin=urllib.parse.urlunsplit((*urllib.parse.urlsplit(base)[:2],"/","",""))
-        pending.extend((urllib.parse.urljoin(origin,path), 9) for path in cfg.get("event_entry_paths",[]))
+        entry_paths=cfg.get("event_entry_paths",[])
+        if source.get("scan_depth")=="broad":entry_paths=entry_paths[:6]
+        pending.extend((urllib.parse.urljoin(origin,path), 4) for path in entry_paths)
     if source["kind"]=="event":
         pending.extend((valid_url(u,base),95) for u in source.get("related_pages",[]) if valid_url(u,base) and same_institution(u,base))
-    while pending and len(seen)<cap:
+    while pending and len(seen)<cap and time.monotonic()<cfg["_source_deadline"]:
         if len(seen)>=int(cfg.get("min_pages_per_institution",15)) and not any(rank>=5 for _,rank in pending):break
         pending.sort(key=lambda x:x[1],reverse=True)
         u,score=pending.pop(0)
@@ -600,11 +661,17 @@ def crawl_institution(source,cfg):
         try:
             raw,final=fetch(u,cfg)
             # Never follow unrelated websites during institution discovery.
-            if not same_institution(final,base):continue
+            if not same_institution(final,base):
+                failures.append("redirect outside institution")
+                continue
             successes+=1
             if is_document(final,raw):
                 out.extend(parse_document(raw,source,final,cfg));continue
             root=parse_html(raw)
+            if source.get("directory")=="AISHE 2022-23" and not academic_domain(final):
+                # A legacy URL can be parked or re-registered. Require academic
+                # context before using it as an institution event source.
+                if not ACADEMIC.search(text(root)[:10000]):continue
             clean=html.fromstring(etree.tostring(root,method="html"))
             for node in clean.xpath("//header|//footer|//nav"):
                 node.drop_tree()
@@ -612,6 +679,21 @@ def crawl_institution(source,cfg):
             out.extend(json_events(root,source,final))
             if source.get("kind")!="event":
                 out.extend(discover_campus_event(root,source,final))
+                # Institution-published outbound event links may point to an
+                # independent microsite. Require original title/date/venue confirmation.
+                if len(external_seen)<int(cfg.get("microsites_per_institution",3)):
+                    for target,label,a in links(root,final):
+                        if len(external_seen)>=int(cfg.get("microsites_per_institution",3)) or time.monotonic()>=cfg["_source_deadline"]:break
+                        if target in external_seen or same_institution(target,base):continue
+                        n=event_name(label)
+                        if not n or len(n)<24:continue
+                        block=a.getparent()
+                        if block is None or len(text(block))>2000:continue
+                        d=event_date(block)
+                        loc=explicit_venue(block,source.get("city",""))
+                        if not d or not loc:continue
+                        external_seen.add(target)
+                        out.extend(verify_candidate(n,d,loc,source["name"],target,cfg,final))
             if source.get("kind") == "event" and not out:
                 out.extend(discover_campus_event(root,source,final))
             if len(seen)<cap and source.get("kind")=="event":
@@ -625,14 +707,19 @@ def crawl_institution(source,cfg):
                     if is_document(link) and re.search(r"conference|symposium|congress|cfp|brochure|poster",label+" "+link,re.I):
                         # Only conference-linked documents; do not OCR arbitrary images.
                         if re.search(r"conference|symposium|congress|cfp",label+" "+link,re.I) or (CONF.search(text(root)[:1200]) and re.search(r"brochure|poster",label,re.I)):rank=8
-                    if rank>=2:pending.append((link,rank))
+                    if rank>=2:pending.append((link,rank+3))
                 if len(seen)==1 and cfg.get("sitemap_discovery",True):
                     pending.extend(sitemap_candidates(final,cfg))
                 # Bound huge navigation menus and repeated links.
                 pending=list(dict((v[0],v) for v in sorted(pending,key=lambda x:x[1])).values())
                 pending=sorted(pending,key=lambda x:x[1],reverse=True)[:max(12,cap*3)]
-        except Exception as ex:LOG.debug("%s: %s",u,ex)
-    if not successes:raise ValueError("No public pages retrieved")
+        except Exception as ex:
+            failures.append(classify_fetch_error(ex))
+            LOG.debug("%s: %s",u,ex)
+    if not successes:
+        from collections import Counter
+        summary=", ".join(f"{kind} ({n})" for kind,n in Counter(failures).most_common(4))
+        raise ValueError("No public pages retrieved: "+(summary or "no eligible pages within scan budget"))
     if source["kind"]=="event":
         for r in out:
             if source.get("title") and title_match(r["name"],source["title"]):
@@ -664,7 +751,7 @@ def discover_campus_event(root,source,url):
 def search_discovery(source,cfg):
     key=os.environ.get("BRAVE_SEARCH_API_KEY")
     if not key:return []
-    query=f'site:{domain_key(source["url"])} (conference OR symposium OR "call for papers") ({TODAY.year} OR {TODAY.year+1} OR {TODAY.year+2})'
+    query=source.get("query") or f'site:{domain_key(source["url"])} (conference OR symposium OR "call for papers") ({TODAY.year} OR {TODAY.year+1} OR {TODAY.year+2})'
     endpoint="https://api.search.brave.com/res/v1/web/search?"+urllib.parse.urlencode({"q":query,"count":10})
     req=urllib.request.Request(endpoint,headers={"Accept":"application/json","X-Subscription-Token":key})
     with OPENER.open(req,timeout=cfg.get("request_timeout_seconds",12)) as response:
@@ -672,15 +759,38 @@ def search_discovery(source,cfg):
     rows=[]
     for hit in data.get("web",{}).get("results",[]):
         u=valid_url(hit.get("url",""))
-        if not u or not same_institution(u,source["url"]):continue
+        if not u:continue
+        # Cross-campus searches are restricted to Indian academic domains.
+        # An indexed snippet is never passed directly into the published data.
+        broad=bool(source.get("query"))
+        if broad and not academic_domain(u):continue
+        if not broad and not same_institution(u,source["url"]):continue
         try:
             raw,final=fetch(u,cfg)
-            if not same_institution(final,source["url"]) or is_document(final,raw):continue
+            if broad and not academic_domain(final):continue
+            if not broad and not same_institution(final,source["url"]):continue
+            context=source if not broad else {"kind":"institution","url":final,"name":domain_key(final),"city":""}
+            if is_document(final,raw):
+                rows.extend(parse_document(raw,context,final,cfg))
+                continue
             root=parse_html(raw)
-            rows.extend(parse_institution_page(root,source,final))
-            rows.extend(discover_campus_event(root,source,final))
+            rows.extend(parse_institution_page(root,context,final))
+            rows.extend(discover_campus_event(root,context,final))
         except Exception as ex:LOG.debug("Search candidate %s: %s",u,ex)
     return rows
+
+def build_search_targets(registry,state,cfg):
+    if not os.environ.get("BRAVE_SEARCH_API_KEY"):return []
+    budget=max(0,int(cfg.get("search_queries_per_run",60)))
+    history=state.get("search_history",{})
+    topics=cfg.get("search_discipline_queries",[])
+    cross=min(budget,int(cfg.get("cross_campus_search_queries",12)),len(topics))
+    offset=(TODAY.toordinal()*4+dt.datetime.now(INDIA_TZ).hour//6)*max(1,cross)%max(1,len(topics))
+    rotated=(topics[offset:]+topics[:offset])[:cross]
+    queries=[{"url":"discipline:"+topic,"name":topic,"query":f'India university college {topic} conference "call for papers" ({TODAY.year} OR {TODAY.year+1})'} for topic in rotated]
+    # Reserve queries for institutions that are more likely to host research.
+    campus=sorted(registry.values(),key=lambda x:(history.get(x["url"],""),x.get("directory") not in ("UGC","ROR"),x["name"]))
+    return queries+campus[:budget-cross]
 
 def read_json(path,default):
     try:return json.loads(path.read_text(encoding="utf-8"))
@@ -697,9 +807,20 @@ def import_directory(cfg,state):
     with path.open(encoding="utf-8-sig",newline="") as f:
         for x in csv.DictReader(f):
             name=tidy(x.get("Name"));city=tidy(x.get("City"));u=valid_url(x.get("Website",""))
-            if not name or not city or not u or not plausible_host(name):continue
+            aishe=bool(re.fullmatch(r"C-\d+",tidy(x.get("AISHE_ID"))) and x.get("Directory")=="AISHE 2022-23")
+            if not name or not city or not u or (not aishe and not plausible_host(name)):continue
             key=domain_key(u);old=registry.get(key,{})
-            registry[key]={**old,"kind":"institution","url":u,"name":name,"city":city,"last_scan":old.get("last_scan","")}
+            if aishe:
+                # Older AISHE directory URLs are seeds, not proof of an event;
+                # keep stronger existing UGC/ROR website/name and scan history.
+                registry[key]={**old,"kind":"institution","url":old.get("url") or u,
+                    "name":old.get("name") or name,"city":old.get("city") or city,
+                    "state":tidy(x.get("State")),"aishe_id":tidy(x.get("AISHE_ID")),
+                    "directory":old.get("directory") or "AISHE 2022-23",
+                    "institution_type":old.get("institution_type") or "Other institution",
+                    "last_scan":old.get("last_scan","")}
+            else:
+                registry[key]={**old,"kind":"institution","url":u,"name":name,"city":city,"last_scan":old.get("last_scan","")}
     LOG.info("Institution directory: %s total known sites",len(registry))
 
 UGC_PUBLIC_DIRECTORY="https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
@@ -942,6 +1063,9 @@ def verify_candidate(name,date,loc,org,url,cfg,origin):
             root=parse_html(data)
             # Cannot blindly trust affiliate listings claiming an institution.
             txt=" ".join(lines(root))
+            if re.search(r"\b(?:conference|event|symposium) (?:has been |is )?(?:cancelled|canceled|postponed indefinitely)\b",txt[:3000],re.I):return []
+            mode=label_value(root,["Event Mode","Mode"])
+            if re.search(r"\bonline\b",mode,re.I) and not re.search(r"hybrid|offline|in.person",mode,re.I):return []
             if not academic_domain(final) and not explicit_host(txt,city):return []
             # Require the original page to contain matching title or acronym.
             heads=[text(h) for h in root.xpath("//h1|//h2|//h3|//title")]
@@ -1044,7 +1168,7 @@ def deduplicate(rows,months=30):
     for r in rows:
         d=start_date(r.get("start_date"))
         if not d or not TODAY<=d<=TODAY+dt.timedelta(days=int(months)*31):continue
-        if not r.get("name") or not r.get("location") or not valid_url(r.get("external_url","")):continue
+        if not r.get("name") or non_event_title(r["name"]) or not r.get("location") or not valid_url(r.get("external_url","")):continue
         n=normalized(r["name"]); loc=normalized(r["location"])
         key=(n,d,loc)
         # Prefer direct event website to directory link; retain contact if present.
@@ -1206,35 +1330,94 @@ def publish(rows,output,updated_at=None):
 
 def configure_logging(state_dir):
     state_dir.mkdir(parents=True,exist_ok=True)
-    logging.basicConfig(level=logging.INFO,format="%(asctime)s %(levelname)s %(message)s",handlers=[logging.StreamHandler(sys.stdout),logging.FileHandler(state_dir/"run.log",encoding="utf-8")])
+    logging.basicConfig(level=logging.INFO,format="%(asctime)s %(levelname)s %(message)s",handlers=[logging.StreamHandler(sys.stdout),logging.FileHandler(state_dir/"run.log",encoding="utf-8")],force=True)
 
-def run(cfg,output,state_dir):
+def select_institutions(registry,state,cfg):
+    """Reserve deeper coverage for promising campuses even on the initial run."""
+    limit=max(0,int(cfg.get("institutions_per_day",500)))
+    reports=state.get("institution_scan_report",{})
+    cached=state.get("source_cache",{})
+    def days(value):
+        try:return (TODAY-dt.date.fromisoformat(value)).days
+        except (ValueError,TypeError):return 99999
+    def known(s):
+        return s.get("directory") in ("UGC","ROR")
+    def productive(s):
+        return bool(reports.get(s["url"],{}).get("count",0) or cached.get(s["url"],{}).get("rows"))
+    def research(s):
+        return bool(re.search(r"engineering|technology|medical|science|management|university|institute|research",s.get("name",""),re.I))
+    def key(s):
+        return (s.get("last_scan",""),not research(s),hashlib.sha256(domain_key(s["url"]).encode()).hexdigest())
+    candidates=sorted(registry.values(),key=key)
+    deep_limit=min(limit,int(cfg.get("productive_scan_budget",180)))
+    # Deep scans have their own timestamp so a previously shallow-scanned
+    # university is still eligible. Rotate universities instead of waiting
+    # for all 33,000 records to receive their first scan.
+    deep_candidates=[s for s in candidates if (productive(s) or known(s)) and
+                     days(s.get("last_deep_scan",""))>=int(cfg.get("productive_revisit_days",3))]
+    deep_candidates.sort(key=lambda s:(not productive(s),s.get("last_deep_scan",""),key(s)))
+    deep=deep_candidates[:deep_limit]
+    seen={domain_key(s["url"]) for s in deep}
+    # Reserve an independent university/research-institution queue, then use
+    # the rest of the daily budget on the broad oldest-first queue.
+    priority_limit=min(max(0,limit-len(deep)),int(cfg.get("research_scan_budget",220)))
+    priority=[s for s in candidates if domain_key(s["url"]) not in seen and known(s) and days(s.get("last_scan",""))>=1][:priority_limit]
+    seen.update(domain_key(s["url"]) for s in priority)
+    broad=[s for s in candidates if domain_key(s["url"]) not in seen and days(s.get("last_scan",""))>=1][:max(0,limit-len(deep)-len(priority))]
+    for s in deep:s["scan_depth"]="deep"
+    for s in priority+broad:s["scan_depth"]="broad"
+    return deep+priority+broad
+
+def collect(cfg,state_dir,output=None):
     configure_logging(state_dir)
-    file=state_dir/"state.json"; state=read_json(file,{"registry":{},"source_cache":{},"ror_cursor":{}})
-    # All fixed feeds are refreshed every day. Additional Indian campuses
-    # discovered via ROR are scanned on a rotating oldest-first schedule.
+    file=state_dir/"state.json"
+    state=read_json(file,{"registry":{},"source_cache":{},"ror_cursor":{}})
+    now=dt.datetime.now(INDIA_TZ)
+    def checkpoint():
+        atomic_json(file,state)
     import_directory(cfg,state)
     ugc_institutions(cfg,state)
     registry=ror_institutions(cfg,state)
-    cfg["alerts_page"]=1+((TODAY.toordinal()) % int(cfg.get("alerts_rotation_pages",24)))
-    fixed=list(cfg.get("official_sources",[]))
-    fixed_domains=set() # curated event pages do not replace institution-wide scans
-    candidates=sorted((v for k,v in registry.items() if k not in fixed_domains),key=lambda s:(s.get("last_scan",""),hashlib.sha256(domain_key(s["url"]).encode()).hexdigest()))
-    selected=candidates[:int(cfg.get("institutions_per_day",30))]
+    cfg["alerts_page"]=1+((TODAY.toordinal()*4+now.hour//6) % int(cfg.get("alerts_rotation_pages",24)))
+    fixed_attempts=state.setdefault("fixed_attempts",{})
+    def due(source):
+        try:return (now-dt.datetime.fromisoformat(fixed_attempts[source["url"]])).total_seconds()>=int(cfg.get("alerts_refresh_hours",5) if source.get("kind")=="alerts" else cfg.get("curated_refresh_hours",20))*3600
+        except (KeyError,ValueError,TypeError):return True
+    fixed=[s for s in cfg.get("official_sources",[]) if due(s)]
+    fixed_keys={s["url"] for s in fixed}
+    selected=select_institutions(registry,state,cfg)
     sources=fixed+selected
+    LOG.info("Scan queues: %s curated, %s deep, %s broad",len(fixed),sum(s.get("scan_depth")=="deep" for s in selected),sum(s.get("scan_depth")=="broad" for s in selected))
     scan_report=state.setdefault("institution_scan_report",{})
     search_history=state.setdefault("search_history",{})
-    search_targets=sorted(registry.values(),key=lambda x:search_history.get(x["url"],""))[:int(cfg.get("search_queries_per_run",20))] if os.environ.get("BRAVE_SEARCH_API_KEY") else []
+    search_targets=build_search_targets(registry,state,cfg)
     cached=state.setdefault("source_cache",{})
-    success=0;results_count=0
+    # Prioritized indexed discovery before costly rotating campus crawls.
+    cfp_stats=cfp_queue.collect(state,cfg,sys.modules[__name__],checkpoint)
+    success=0;results_count=cfp_stats["verified"];productive_sources=0;search_success=0
+    for source in search_targets:
+        try:
+            rs=search_discovery(source,cfg)
+            search_history[source["url"]]=now.isoformat()
+            if rs:
+                key="search:"+source["url"]
+                cached[key]={"rows":deduplicate(rs+cached.get(key,{}).get("rows",[]),int(cfg.get("max_months_ahead",30))),"last_success":TODAY.isoformat()}
+                results_count+=len(rs)
+                search_success+=1
+                checkpoint()
+        except Exception as ex:
+            LOG.warning("Search discovery failed for %s: %s",source["name"],classify_fetch_error(ex))
+            if isinstance(ex,urllib.error.HTTPError) and ex.code in (401,403,429):
+                LOG.warning("Search API unavailable or rate-limited; direct public sources still processed.")
+                break
     with concurrent.futures.ThreadPoolExecutor(max_workers=min(16,max(1,int(cfg.get("workers",5))))) as pool:
         futures={pool.submit(process_source,s,cfg):s for s in sources}
-        for future in concurrent.futures.as_completed(futures):
+        for completed, future in enumerate(concurrent.futures.as_completed(futures),1):
             s=futures[future];key=s["url"]
             try:
                 rs=future.result()
                 if rs:
-                    cached[key]={"rows":rs,"last_success":TODAY.isoformat()}
+                    cached[key]={"rows":deduplicate(rs+cached.get(key,{}).get("rows",[]),int(cfg.get("max_months_ahead",30))),"last_success":TODAY.isoformat()}
                 else:
                     # A parser miss is not evidence of cancellation; preserve prior records.
                     # Empty parser results are ambiguous. Retain recent results
@@ -1242,42 +1425,75 @@ def run(cfg,output,state_dir):
                     LOG.info("%s: no confidently parsed future events",s["name"])
                 scan_report[key]={"status":"scanned" if rs else "no events parsed","count":len(rs),"last_attempt":TODAY.isoformat(),"last_success":TODAY.isoformat()}
                 success+=1;results_count+=len(rs)
+                productive_sources+=bool(rs)
                 LOG.info("%s: %s upcoming conferences",s["name"],len(rs))
             except Exception as ex:
                 LOG.warning("%s: %s",s["name"],ex)
                 scan_report[key]={**scan_report.get(key,{}),"status":"failed; retry pending","last_attempt":TODAY.isoformat(),"error":str(ex)}
             finally:
-                if s in selected: s["last_scan"]=TODAY.isoformat()
-    for source in search_targets:
-        try:
-            rs=search_discovery(source,cfg)
-            search_history[source["url"]]=TODAY.isoformat()
-            if rs:
-                cached["search:"+source["url"]]={"rows":rs,"last_success":TODAY.isoformat()}
-                results_count+=len(rs)
-                success+=1
-        except Exception as ex:LOG.warning("Search discovery failed for %s: %s",source["name"],ex)
+                if s in selected:
+                    s["last_scan"]=TODAY.isoformat()
+                    if s.get("scan_depth")=="deep":s["last_deep_scan"]=TODAY.isoformat()
+                if key in fixed_keys: fixed_attempts[key]=now.isoformat()
+                if completed%40==0: checkpoint()
     with (state_dir/"institution_coverage.csv").open("w",encoding="utf-8-sig",newline="") as f:
-        writer=csv.writer(f);writer.writerow(["Institution","Registry city","Website","Status","Raw events found","Last attempt","Last successful scan","Error"])
+        writer=csv.writer(f);writer.writerow(["Institution","Registry city","Website","Status","Raw events found","Last attempt","Last successful scan","Error","Directory","Last deep scan"])
         for source in sorted(registry.values(),key=lambda x:x["name"].casefold()):
             r=scan_report.get(source["url"],{})
-            writer.writerow([source["name"],source.get("city",""),source["url"],r.get("status","pending"),r.get("count",""),r.get("last_attempt",""),r.get("last_success",""),r.get("error","")])
-    atomic_json(file,state)
-    if not results_count:
-        raise RuntimeError("No source returned new usable conferences. The last published list was NOT replaced.")
+            writer.writerow([source["name"],source.get("city",""),source["url"],r.get("status","pending"),r.get("count",""),r.get("last_attempt",""),r.get("last_success",""),r.get("error",""),source.get("directory",""),source.get("last_deep_scan","")])
+    # Refresh a bounded slice of submission/publication evidence while collecting,
+    # not during the morning publish. Include prior published records as well.
+    rows=merged_rows(cfg,state,output) if output is not None else merged_rows(cfg,state,None)
+    if rows:
+        enrich_contacts(rows,state,cfg)
+        checkpoint()
+        pub.enrich(rows,state,cfg,sys.modules[__name__])
+        checkpoint()
+        detail.enrich(rows,state,cfg,sys.modules[__name__])
+        checkpoint()
+    report={"collected_at":now.isoformat(),"completed_at":dt.datetime.now(INDIA_TZ).isoformat(),
+        "registry_size":len(registry),"sources_attempted":len(sources),"sources_successful":success,
+        "institutions_scanned":len(selected),"raw_rows_today":results_count,
+        "search_api_enabled":bool(os.environ.get("BRAVE_SEARCH_API_KEY")),
+        "productive_sources":productive_sources,"search_successful_with_events":search_success,
+        "institutions_scanned_ever":sum(bool(scan_report.get(v["url"],{}).get("last_attempt")) for v in registry.values()),
+        "priority_campuses_scanned":sum(s.get("scan_depth")=="deep" for s in selected),
+        "aishe_seed_domains":sum(bool(s.get("aishe_id")) for s in registry.values()),
+        "sources_returning_no_rows":success-productive_sources,"cfp":cfp_stats,
+        "sources_failed":len(sources)-success}
+    state["last_collection"]=report
+    if results_count:state["last_productive_collection"]=report["completed_at"]
+    history=state.setdefault("collection_history",[])
+    history.append(report)
+    state["collection_history"]=history[-28:]
+    checkpoint()
+    atomic_json(state_dir/"collection.json",report)
+    if not results_count:LOG.warning("No newly verified conferences in this batch; previous records retained.")
+    return report
+
+def merged_rows(cfg,state,output):
     combined=[]
-    fixed_urls={s["url"] for s in fixed}
-    for source_url,entry in cached.items():
+    for entry in state.get("source_cache",{}).values():
         try:age=(TODAY-dt.date.fromisoformat(entry["last_success"])).days
         except (KeyError,ValueError):continue
         if age<=int(cfg.get("source_cache_days",180)):combined.extend(entry.get("rows",[]))
+    previous=read_json(output/"conferences.json",{}).get("conferences",[]) if output is not None else []
+    return deduplicate(combined+previous,int(cfg.get("max_months_ahead",30)))
+
+def publish_collected(cfg,output,state_dir):
+    configure_logging(state_dir)
+    file=state_dir/"state.json"
+    state=read_json(file,{})
     previous=read_json(output/"conferences.json",{}).get("conferences",[])
-    rows=deduplicate(combined+previous,int(cfg.get("max_months_ahead",30)))
+    report=state.get("last_collection",{})
+    rows=merged_rows(cfg,state,output)
     if not rows:
         raise RuntimeError("No confidently verified future conferences. Existing public list left untouched.")
-    enrich_contacts(rows,state,cfg)
-    pub.enrich(rows,state,cfg,sys.modules[__name__])
-    detail.enrich(rows,state,cfg,sys.modules[__name__])
+    # Publication is offline: apply only saved evidence, never crawl here.
+    offline={**cfg,"max_contact_pages_per_run":0,"max_publication_events_per_run":0,"max_detail_events_per_run":0}
+    enrich_contacts(rows,state,offline)
+    pub.enrich(rows,state,offline,sys.modules[__name__])
+    detail.enrich(rows,state,offline,sys.modules[__name__])
     old_by_url={(r.get("external_url"),r.get("start_date")):r for r in previous}
     for r in rows:
         old=old_by_url.get((r.get("external_url"),r.get("start_date")),{})
@@ -1288,9 +1504,17 @@ def run(cfg,output,state_dir):
         if r.get("details",{}).get("detail_check")!="checked" and old.get("details",{}).get("detail_check")=="checked":r["details"]=dict(old["details"],detail_check="stale")
     atomic_json(file,state)
     count=publish(rows,output)
-    atomic_json(state_dir/"coverage.json", {"updated_at":dt.datetime.now(INDIA_TZ).isoformat(),"published":count,"registry_size":len(registry),"sources_attempted":len(sources),"sources_successful":success,"institutions_scanned":len(selected),"raw_rows_today":results_count,"previous_published":len(previous),"net_change":count-len(previous),"search_api_enabled":bool(os.environ.get("BRAVE_SEARCH_API_KEY")),"target":500,"target_reached":count>=500})
-    LOG.info("Published %s upcoming conferences (%s successful sources, %s newly parsed rows) to %s",count,success,results_count,output)
+    open_count=sum(detail.current_status(r.get("details",{}),TODAY,start_date(r["start_date"]))[1] in ("open","today") for r in rows)
+    atomic_json(state_dir/"coverage.json", {**report,"updated_at":dt.datetime.now(INDIA_TZ).isoformat(),
+        "last_productive_collection":state.get("last_productive_collection"),"published":count,"open_due":open_count,
+        "previous_published":len(previous),"net_change":count-len(previous),
+        "target":int(cfg.get("conference_target",500)),"target_reached":count>=int(cfg.get("conference_target",500))})
+    LOG.info("Published %s upcoming conferences (%s confirmed open/due) to %s",count,open_count,output)
     return count
+
+def run(cfg,output,state_dir):
+    collect(cfg,state_dir,output)
+    return publish_collected(cfg,output,state_dir)
 
 def run_publications_only(cfg,output,state_dir):
     configure_logging(state_dir)
@@ -1386,12 +1610,15 @@ def main():
     p.add_argument("--publication-only",action="store_true",help="Classify the existing list without rediscovering events")
     p.add_argument("--details-only",action="store_true",help="Refresh submission details for saved conferences")
     p.add_argument("--format-only",action="store_true",help="Rebuild HTML/Excel using the saved JSON without crawling")
+    phases=p.add_mutually_exclusive_group()
+    phases.add_argument("--collect-only",action="store_true",help="Collect and checkpoint one batch without changing public files")
+    phases.add_argument("--publish-only",action="store_true",help="Publish from saved state and prior snapshot without broad discovery")
     args=p.parse_args()
     if args.self_test:self_test();return
     if args.install_daily:schedule_windows();return
     cfg=json.loads(args.config.read_text(encoding="utf-8"))
     if args.quick:cfg["ror_enabled"]=False;cfg["ugc_enabled"]=False;cfg["institutions_per_day"]=0;cfg["alerts_detail_limit"]=15
-    if args.deep:cfg["institutions_per_day"]=750;cfg["ror_pages_per_query"]=8;cfg["max_pages_per_institution"]=40;cfg["alerts_detail_limit"]=100;cfg["max_publication_events_per_run"]=300;cfg["max_detail_events_per_run"]=300
+    if args.deep:cfg["institutions_per_day"]=max(1250,int(cfg.get("institutions_per_day",0)));cfg["ror_pages_per_query"]=8;cfg["max_pages_per_institution"]=40;cfg["alerts_detail_limit"]=100;cfg["max_publication_events_per_run"]=300;cfg["max_detail_events_per_run"]=300
     state_dir=args.state_dir.resolve()
     state_dir.mkdir(parents=True,exist_ok=True)
     lock=state_dir/"run.lock"
@@ -1405,6 +1632,8 @@ def main():
         if args.format_only:rebuild_outputs(args.output_dir.resolve())
         elif args.details_only:run_details_only(cfg,args.output_dir.resolve(),state_dir)
         elif args.publication_only:run_publications_only(cfg,args.output_dir.resolve(),state_dir)
+        elif args.collect_only:collect(cfg,state_dir,args.output_dir.resolve())
+        elif args.publish_only:publish_collected(cfg,args.output_dir.resolve(),state_dir)
         else:run(cfg,args.output_dir.resolve(),state_dir)
     finally:
         lock.unlink(missing_ok=True)

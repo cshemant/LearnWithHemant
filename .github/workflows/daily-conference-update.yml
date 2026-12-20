@@ -3,26 +3,16 @@ on:
   schedule:
     - cron: '30 22 * * *' # 04:00 IST next day
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/daily-conference-update.yml'
-      - 'scripts/conference_tracker/*.py'
-      - 'scripts/conference_tracker/sources.json'
-      - 'scripts/conference_tracker/institutions.csv'
-      - 'scripts/conference_tracker/requirements.txt'
-      - 'scripts/publish_conferences.py'
-      - 'scripts/conference_*.css'
-      - 'scripts/conference_*.html'
 permissions:
   contents: write
 concurrency:
   group: job-data-writes-main
   cancel-in-progress: false
+  queue: max
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,10 +22,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install -r scripts/conference_tracker/requirements.txt
-      - name: Discover conferences
-        env:
-          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
-        run: python scripts/conference_tracker/conference_tracker.py
+      - name: Build list from persisted conference evidence
+        run: python scripts/conference_tracker/conference_tracker.py --publish-only
       - name: Publish compact website page
         run: |
           python scripts/publish_conferences.py scripts/conference_tracker/output/index.html
@@ -44,18 +32,30 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add research/conferences/ scripts/conference_tracker/state/ scripts/conference_tracker/output/
+          git add research/conferences/ scripts/conference_tracker/output/ scripts/conference_tracker/state/coverage.json scripts/conference_tracker/state/state.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Auto update research conferences'
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push origin HEAD:main
-      - name: Upload discovery diagnostics
+      - name: Update conference files on protected production branch
+        run: |
+          # Cloudflare Pages uses production, not main. Bot commits to main
+          # do not trigger the separate push-triggered history-repair workflow.
+          # Start from the existing protected snapshot; never force-push it.
+          git fetch origin production:refs/remotes/origin/production
+          PROD="$RUNNER_TEMP/conference-production"
+          git worktree add --detach "$PROD" refs/remotes/origin/production
+          trap 'git worktree remove --force "$PROD"' EXIT
+          mkdir -p "$PROD/research/conferences"
+          cp research/conferences/index.html research/conferences/conferences.json "$PROD/research/conferences/"
+          git -C "$PROD" add research/conferences/index.html research/conferences/conferences.json
+          if git -C "$PROD" diff --cached --quiet; then exit 0; fi
+          git -C "$PROD" commit -m 'Publish refreshed conference directory'
+          git -C "$PROD" push origin HEAD:production
+      - name: Upload publishing diagnostics
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: conference-discovery-diagnostics
-          path: |
-            scripts/conference_tracker/state/run.log
-            scripts/conference_tracker/state/institution_coverage.csv
-            scripts/conference_tracker/state/coverage.json
+          name: conference-publishing-diagnostics
+          path: scripts/conference_tracker/state/coverage.json
           if-no-files-found: ignore

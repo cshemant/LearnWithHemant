@@ -1,5 +1,5 @@
 {
-  "institutions_per_day": 500,
+  "institutions_per_day": 250,
   "max_pages_per_institution": 36,
   "request_timeout_seconds": 12,
   "workers": 12,
@@ -441,23 +441,29 @@
       "related_pages": [
         "https://www.amrita.edu/events/icseams-2027/authors/"
       ]
+    },
+    {
+      "kind": "institution",
+      "name": "Manipal University Jaipur",
+      "city": "Jaipur",
+      "url": "https://jaipur.manipal.edu/conference.php"
     }
   ],
   "max_contact_pages_per_run": 15,
-  "ror_pages_per_query": 3,
-  "alerts_detail_limit": 100,
+  "ror_pages_per_query": 1,
+  "alerts_detail_limit": 35,
   "ocr_enabled": true,
   "alerts_rotation_pages": 24,
   "ugc_enabled": true,
   "publication_child_pages": 2,
   "publication_cache_days": 7,
-  "max_publication_events_per_run": 120,
-  "detail_child_pages": 5,
+  "max_publication_events_per_run": 90,
+  "detail_child_pages": 8,
   "detail_cache_days": 2,
-  "max_detail_events_per_run": 120,
+  "max_detail_events_per_run": 100,
   "min_pages_per_institution": 15,
   "sitemap_limit": 24,
-  "search_queries_per_run": 40,
+  "search_queries_per_run": 15,
   "source_cache_days": 180,
   "sitemap_candidate_limit": 180,
   "event_entry_paths": [
@@ -465,6 +471,44 @@
     "conferences/",
     "research/conferences/",
     "notices/",
-    "news/"
-  ]
+    "news/",
+    "research/",
+    "academic/",
+    "academics/",
+    "departments/",
+    "seminars/",
+    "research/events/",
+    "research/seminars/"
+  ],
+  "productive_scan_budget": 40,
+  "productive_revisit_days": 3,
+  "broad_pages_per_institution": 12,
+  "broad_min_pages": 6,
+  "broad_sitemap_limit": 3,
+  "microsites_per_institution": 3,
+  "conference_target": 500,
+  "research_scan_budget": 60,
+  "cross_campus_search_queries": 4,
+  "search_discipline_queries": [
+    "computer science artificial intelligence",
+    "engineering technology",
+    "medicine health",
+    "management business",
+    "law legal studies",
+    "economics finance",
+    "chemistry materials",
+    "physics mathematics",
+    "education social sciences",
+    "agriculture environment",
+    "biotechnology life sciences",
+    "humanities languages",
+    "architecture design",
+    "civil engineering",
+    "electrical electronics",
+    "mechanical manufacturing"
+  ],
+  "curated_refresh_hours": 20,
+  "cfp_enabled": true,
+  "cfp_verify_per_batch": 30,
+  "alerts_refresh_hours": 5
 }

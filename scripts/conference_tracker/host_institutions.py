@@ -73,20 +73,33 @@ def build_matcher(registry):
  for ent in entries:
   for k in {norm(alias) for alias in ent["aliases"]}:
    if len(k)>=7:mappings.setdefault(k,[]).append(ent)
- # Longest alternatives first. Ambiguous aliases only resolve against official domain.
- pattern=re.compile(r"(?<![a-z0-9])(?:"+"|".join(re.escape(v) for v in sorted(mappings,key=len,reverse=True))+r")(?![a-z0-9])") if mappings else re.compile(r"(?!)")
- return pattern,mappings
+ # Token trie avoids a huge, slow regex when the official college directory
+ # has tens of thousands of aliases. Leftmost, longest match semantics retained.
+ trie={}
+ for name in mappings:
+  node=trie
+  for token in name.split():node=node.setdefault(token,{})
+  node[""]=name
+ return trie,mappings
 
 ROLE=re.compile(r"\b((?:jointly\s+)?organi[sz]ed\s+(?:annually\s+)?by|organi[sz]er(?:s)?(?:\s*[:–-]|$)|host(?:ed\s+(?:by|at)|\s+institution)|organi[sz]ing\s+(?:university|institution)|conducted\s+by)\b",re.I)
 STOP=re.compile(r"\b(?:in\s+(?:association|collaboration|cooperation|partnership)\s+with|supported\s+by|sponsored\s+by|technical(?:ly)?\s+(?:co[- ]?)?sponsor|publisher|publication\s+partner|partner\s+universit|venue\b|speakers?\b|keynotes?\b|advisory\s+committee|registration\b|conference\s+dates?)",re.I)
 REVERSE=re.compile(r"\b(?:is|are|will be|are jointly|is jointly)\s+organi[sz]ing\b|\b(?:proudly\s+)?(?:presents|announces)\s+(?:the|an|a)\s+(?:international|national|\w+\s+conference)",re.I)
 def matches(s,matcher,official_domain):
- pattern,mappings=matcher
- for m in pattern.finditer(norm(s)):
-  candidates=mappings[m.group()]
+ trie,mappings=matcher
+ tokens=norm(s).split(); i=0
+ while i<len(tokens):
+  node=trie; j=i; matched=None; end=i
+  while j<len(tokens) and tokens[j] in node:
+   node=node[tokens[j]];j+=1
+   if "" in node:matched=node[""];end=j
+  if not matched:i+=1;continue
+  i=end
+  candidates=mappings[matched]
   compatible=[x for x in candidates if same(x["domain"],official_domain)]
   if len(compatible)==1:yield compatible[0]
   elif len(candidates)==1:yield candidates[0]
+
 def literal_academic_host(text):
  # New colleges not listed in the directory may be extracted when the organizer
  # statement contains a short, self-contained, properly named academic entity.
