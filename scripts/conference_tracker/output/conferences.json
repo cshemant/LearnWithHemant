@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:21:23+05:30",
+  "updated_at": "2026-12-20T23:57:35+05:30",
   "publication_note": "Organizer claims do not guarantee future indexing; source coverage matches are limited to named sources. Details are source-backed where available.",
   "conferences": [
     {
@@ -1686,6 +1686,136 @@
       }
     },
     {
+      "name": "Conference Objectives",
+      "start_date": "2027-01-11",
+      "location": "Kozhikode, India",
+      "external_url": "https://iimk.ac.in/apps/ICOPEX2027/",
+      "contact": "icopex2027@iimk.ac.in",
+      "publication": "Springer (planned)",
+      "indexing": "Scopus (proposed)",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "planned",
+          "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+          "excerpt": "We are pleased to announce that Springer has accepted our proposal to publish the conference proceedings."
+        },
+        {
+          "category": "Proceedings",
+          "status": "planned",
+          "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+          "excerpt": "announce that Springer has accepted our proposal to publish the conference proceedings."
+        },
+        {
+          "category": "Scopus",
+          "status": "proposed",
+          "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+          "excerpt": "The accepted papers will be considered for publication in the Scopus-indexed Springer book series, Lecture Notes in Networks and Systems (LNNS), subject to"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Proceedings",
+        "Scopus"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-09-25",
+            "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+            "excerpt": "The deadline for full paper submission of accepted abstracts has been further extended to September 25, 2026.",
+            "kind": "Paper",
+            "extended": true
+          },
+          "Abstract": {
+            "value": "",
+            "kind": "Abstract",
+            "conflict": true,
+            "alternatives": [
+              {
+                "value": "2026-04-24",
+                "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+                "excerpt": "Deadline for submission of abstract | 24 April 2026 31 May 2026",
+                "kind": "Abstract",
+                "extended": false
+              },
+              {
+                "value": "2026-05-31",
+                "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+                "excerpt": "Deadline for submission of abstract | 24 April 2026 31 May 2026",
+                "kind": "Abstract",
+                "extended": false
+              }
+            ]
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {
+          "conflict": true,
+          "alternatives": [
+            {
+              "value": "2026-06-15",
+              "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+              "excerpt": "Notification of acceptance of abstract | 15 June 2026"
+            },
+            {
+              "value": "2026-11-26",
+              "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+              "excerpt": "Notification of acceptance of full paper | 26 November 2026"
+            }
+          ]
+        },
+        "mode": null,
+        "fees": [
+          {
+            "value": "Industry Participants | 12,500 | 300 | Standard Single Occupancy Room | ₹ 3150",
+            "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+            "excerpt": "Industry Participants | 12,500 | 300 | Standard Single Occupancy Room | ₹ 3150"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "[FULL PAPER SUBMISSION FOR SHORTLISTED PAPERS]",
+            "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+            "excerpt": "[FULL PAPER SUBMISSION FOR SHORTLISTED PAPERS]",
+            "target": "https://cmt3.research.microsoft.com/ICOPEX2027/Submission/Index"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "CALL FOR PAPERS",
+            "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+            "excerpt": "CALL FOR PAPERS",
+            "target": "https://iimk.ac.in/apps/ICOPEX2027/callpaper.html"
+          },
+          {
+            "value": "[Full paper submission - Author Guidelines]",
+            "url": "https://iimk.ac.in/apps/ICOPEX2027/",
+            "excerpt": "[Full paper submission - Author Guidelines]",
+            "target": "https://iimk.ac.in/apps/ICOPEX2027/Full Paper Submission Guidelines.pdf"
+          },
+          {
+            "value": "CALL FOR PAPERS",
+            "url": "https://iimk.ac.in/apps/ICOPEX2027/callpaper.html",
+            "excerpt": "CALL FOR PAPERS",
+            "target": "https://iimk.ac.in/apps/ICOPEX2027/callpaper.html#callpaper"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "International Conference on Fair and Explainable AI and Data Science",
       "start_date": "2027-01-11",
       "location": "Roorkee, India",
@@ -1746,6 +1876,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -1779,6 +1910,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -1872,6 +2004,97 @@
             "target": "https://titagartala.ac.in/conference/index.html"
           }
         ],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "ISTMBE 2027 – International Conference on Innovation and Sustainable Transformation in the Modern Business Environment",
+      "start_date": "2027-01-15",
+      "location": "Gurugram, India",
+      "external_url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+      "contact": "conferenceitmbe@gmail.com",
+      "publication": "Journal (selected papers; announced)",
+      "indexing": "Scopus (selected papers; organizer claim)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; announced",
+          "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+          "excerpt": "Selected high-quality papers will be published in Scopus-indexed journals and ABDC A & B Category Journals."
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; organizer claim",
+          "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+          "excerpt": "Selected high-quality papers will be published in Scopus-indexed journals and ABDC A & B Category Journals."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal",
+        "Scopus"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "DPG Institute of Technology and Management",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+            "excerpt": "Organized by:  Department of Management Studies, DPG Institute of Technology & Management, Gurugram"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-09-30",
+            "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+            "excerpt": "Abstract Submission Deadline | 30 September 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+          "excerpt": "hybrid mode"
+        },
+        "fees": [
+          {
+            "value": "Research Scholars (T & C Apply) | ₹7,500",
+            "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+            "excerpt": "Research Scholars (T & C Apply) | ₹7,500"
+          },
+          {
+            "value": "Participants (Without Paper) | ₹500",
+            "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+            "excerpt": "Participants (Without Paper) | ₹500"
+          },
+          {
+            "value": "Delegate – Academicians from Educational Institutions | ₹8,500",
+            "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+            "excerpt": "Delegate – Academicians from Educational Institutions | ₹8,500"
+          },
+          {
+            "value": "Delegates from Public Sector Enterprises & Industry | ₹10,000",
+            "url": "https://dpgitm.ac.in/gallery/istmbe-2027-international-conference/",
+            "excerpt": "Delegates from Public Sector Enterprises & Industry | ₹10,000"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
@@ -1995,6 +2218,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -3248,6 +3472,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -3478,6 +3703,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -3745,6 +3971,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -3805,6 +4032,159 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "National Conference—“Crisis Management:",
+      "start_date": "2027-01-28",
+      "location": "Chennai, India",
+      "external_url": "https://www.sathyabama.ac.in/sites/default/files/2026-11/MBA-Crisis%20Management%20Conference%202027.pdf",
+      "contact": "",
+      "publication": "Journal (selected papers; planned); Proceedings (announced)",
+      "indexing": "Scopus (selected papers; proposed); Web of Science (selected papers; proposed)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://www.sathyabama.ac.in/sites/default/files/2026-11/MBA-Crisis%20Management%20Conference%202027.pdf",
+          "excerpt": "Selected papers will be considered for Scopus and WOS indexed journals."
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://www.sathyabama.ac.in/sites/default/files/2026-11/MBA-Crisis%20Management%20Conference%202027.pdf",
+          "excerpt": "Conference proceedings will be published in a book with ISBN."
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; proposed",
+          "url": "https://www.sathyabama.ac.in/sites/default/files/2026-11/MBA-Crisis%20Management%20Conference%202027.pdf",
+          "excerpt": "PUBLICATION OPPORTUNITIES Selected papers will be considered for Scopus and WOS indexed journals."
+        },
+        {
+          "category": "Web of Science",
+          "status": "selected papers; proposed",
+          "url": "https://www.sathyabama.ac.in/sites/default/files/2026-11/MBA-Crisis%20Management%20Conference%202027.pdf",
+          "excerpt": "PUBLICATION OPPORTUNITIES Selected papers will be considered for Scopus and WOS indexed journals."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal",
+        "Scopus",
+        "Web of Science",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-24",
+            "url": "https://www.sathyabama.ac.in/sites/default/files/2026-11/MBA-Crisis%20Management%20Conference%202027.pdf",
+            "excerpt": "Full Paper Submission: 24.12.2026",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2026-12-01",
+            "url": "https://www.sathyabama.ac.in/sites/default/files/2026-11/MBA-Crisis%20Management%20Conference%202027.pdf",
+            "excerpt": "Abstract Submission Deadline: 01.12.2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "Under graduate & Post graduate Students 500 INR",
+            "url": "https://www.sathyabama.ac.in/sites/default/files/2026-11/MBA-Crisis%20Management%20Conference%202027.pdf",
+            "excerpt": "Under graduate & Post graduate Students 500 INR"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "2nd International Conference on Computational Intelligence and Cyber Physical Systems",
+      "start_date": "2027-01-29",
+      "location": "Kolkata, India",
+      "external_url": "https://cicps27.gcect.ac.in/",
+      "contact": "https://cicps27.gcect.ac.in/contact.php",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-09-30",
+            "url": "https://cicps27.gcect.ac.in/",
+            "excerpt": "Paper Submission Date: | 30th September, 2026",
+            "kind": "Paper",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://cicps27.gcect.ac.in/",
+          "excerpt": "Hybrid presentation mode is available for outstation and international participants, allowing them to present their papers either in person at the venue or virtually via an online platform."
+        },
+        "fees": [
+          {
+            "value": "INR 7,000 for Students",
+            "url": "https://cicps27.gcect.ac.in/registration.php",
+            "excerpt": "INR 7,000 for Students"
+          },
+          {
+            "value": "INR 8,000 for Academicians",
+            "url": "https://cicps27.gcect.ac.in/registration.php",
+            "excerpt": "INR 8,000 for Academicians"
+          },
+          {
+            "value": "INR 9,000 for Industry Professionals",
+            "url": "https://cicps27.gcect.ac.in/registration.php",
+            "excerpt": "INR 9,000 for Industry Professionals"
+          },
+          {
+            "value": "INR 1,400 for Participant",
+            "url": "https://cicps27.gcect.ac.in/registration.php",
+            "excerpt": "INR 1,400 for Participant"
+          },
+          {
+            "value": "USD 50 for Overseas Participant",
+            "url": "https://cicps27.gcect.ac.in/registration.php",
+            "excerpt": "USD 50 for Overseas Participant"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -4800,6 +5180,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -6012,6 +6393,83 @@
       }
     },
     {
+      "name": "7th International Conference on Innovative Research in Renewable Energy Technologies",
+      "start_date": "2027-02-21",
+      "location": "Malda, India",
+      "external_url": "https://impsconfseries.org/",
+      "contact": "https://impsconfseries.org/contact/",
+      "publication": "Journal (planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "planned",
+          "url": "https://impsconfseries.org/paper-submission/",
+          "excerpt": "to IRRET-2027 5th stage: Modified article will be sent to Journal Editor for final round peer-review 6th stage: Rejection/Final acceptance for publication"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "IMPS College of Engineering and Technology",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://impsconfseries.org/",
+            "excerpt": "Organized by  Department of Electronics and Communication Engineering & Electrical Engineering, IMPS College of Engineering and Technology, Malda, West Bengal, India."
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Paper Submission",
+            "url": "https://impsconfseries.org/",
+            "excerpt": "Paper Submission",
+            "target": "https://impsconfseries.org/paper-submission"
+          },
+          {
+            "value": "Paper Submission",
+            "url": "https://impsconfseries.org/",
+            "excerpt": "Paper Submission",
+            "target": "https://impsconfseries.org/paper-submission/"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://impsconfseries.org/",
+            "excerpt": "Call for Papers",
+            "target": "https://impsconfseries.org/call-for-papers"
+          },
+          {
+            "value": "Call For Papers",
+            "url": "https://impsconfseries.org/",
+            "excerpt": "Call For Papers",
+            "target": "https://impsconfseries.org/call-for-papers/"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "Eleventh International Conference on Coastal and Port Engineering in Developing Countries (PIANCCOPEDECXI)",
       "start_date": "2027-02-21",
       "location": "Chennai, India",
@@ -6032,6 +6490,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -6041,6 +6500,116 @@
         "index_candidates": [],
         "detail_check": "not_event_specific",
         "details_checked_on": ""
+      }
+    },
+    {
+      "name": "International Conference on Business Transformation in the Age of AI, Sustainability and Inclusive Growth 2027",
+      "start_date": "2027-02-23",
+      "location": "Raipur, India",
+      "external_url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+      "contact": "https://kalingauniversity.ac.in/contact-us",
+      "publication": "Journal (selected papers; announced); Proceedings (announced)",
+      "indexing": "Scopus (selected papers; organizer claim)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; announced",
+          "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+          "excerpt": "papers will be published in UGC / ABDC / Scopus-indexed journals and in a book, with APCs determined by the respective journals."
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+          "excerpt": "All papers will be included in the conference proceedings with an ISBN (E-Book)."
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; organizer claim",
+          "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+          "excerpt": "Selected papers will be published in UGC / ABDC / Scopus-indexed journals and in a book, with APCs determined by the respective journals."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings",
+        "Journal",
+        "Scopus"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Kalinga University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Event institution",
+            "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+            "excerpt": "Kalinga University - Transforming Futures with Knowledge & Innovation"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Business, Finance & Management",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-11-30",
+            "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+            "excerpt": "Full Paper Submission | 30th November 2026",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2026-10-31",
+            "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+            "excerpt": "Abstract Submission | 31st October 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {
+          "value": "2026-12-10",
+          "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+          "excerpt": "Notification of Acceptance | 10th December 2026"
+        },
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://kalingauniversity.ac.in/brochure/icbtaisg-2027.pdf",
+          "excerpt": "Mode: Hybrid"
+        },
+        "fees": [
+          {
+            "value": "Research Scholars | INR 2,000/-",
+            "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+            "excerpt": "Research Scholars | INR 2,000/-"
+          },
+          {
+            "value": "UG+PG Students | INR 1,200/-",
+            "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+            "excerpt": "UG+PG Students | INR 1,200/-"
+          },
+          {
+            "value": "Industry Experts | INR 2,500/-",
+            "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+            "excerpt": "Industry Experts | INR 2,500/-"
+          },
+          {
+            "value": "Faculty & Other Educators | INR 2,000/-",
+            "url": "https://kalingauniversity.ac.in/ICBTAISG-2027",
+            "excerpt": "Faculty & Other Educators | INR 2,000/-"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -6495,6 +7064,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -6526,6 +7096,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -7060,6 +7631,165 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "Sixth Asian Symposium on Cellular Automata Technology",
+      "start_date": "2027-03-03",
+      "location": "Bhubaneswar, India",
+      "external_url": "https://ascat.cellularautomata.in/2027/",
+      "contact": "",
+      "publication": "Springer (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "announced",
+          "url": "https://ascat.cellularautomata.in/2027/",
+          "excerpt": "of the conference will appear in the proceedings published by Springer Nature."
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://ascat.cellularautomata.in/2027/",
+          "excerpt": "Publications Accepted papers of the conference will appear in the proceedings published by Springer Nature."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Institute of Mathematics and Applications, Bhubaneswar",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://ascat.cellularautomata.in/2027/",
+            "excerpt": "ASCAT 2027 is the sixth edition of the Asian Symposium on Cellular Automata Technology to be held during March 03-05, 2027. This time the event is being held in person. The symposium is officially organized by Institute of Mathematics and Application"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "",
+            "kind": "Paper",
+            "conflict": true,
+            "alternatives": [
+              {
+                "value": "2026-10-09",
+                "url": "https://ascat.cellularautomata.in/2027/",
+                "excerpt": "Paper Submission Deadline | October 09, 2026 October 23, 2026",
+                "kind": "Paper",
+                "extended": false
+              },
+              {
+                "value": "2026-10-23",
+                "url": "https://ascat.cellularautomata.in/2027/",
+                "excerpt": "Paper Submission Deadline | October 09, 2026 October 23, 2026",
+                "kind": "Paper",
+                "extended": false
+              }
+            ]
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {
+          "value": "2026-11-30",
+          "url": "https://ascat.cellularautomata.in/2027/",
+          "excerpt": "Notification of Acceptance | November 30, 2026"
+        },
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "Call For Papers",
+            "url": "https://ascat.cellularautomata.in/2027/",
+            "excerpt": "Call For Papers",
+            "target": "https://ascat.cellularautomata.in/2027/callforpapers.html"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "2nd International Conference on Artificial Intelligence for Resilient Infrastructure and Sustainable Engineering Materials",
+      "start_date": "2027-03-04",
+      "location": "Jaipur, India",
+      "external_url": "https://airise.co.in/",
+      "contact": "",
+      "publication": "Springer (selected papers; announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "selected papers; announced",
+          "url": "https://airise.co.in/",
+          "excerpt": "Select papers from the conference will be published by Springer as a proceedings book volume."
+        },
+        {
+          "category": "Proceedings",
+          "status": "selected papers; announced",
+          "url": "https://airise.co.in/",
+          "excerpt": "from the conference will be published by Springer as a proceedings book volume."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Engineering & Technology",
+          "Chemistry & Materials",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": {
+          "value": "In-person",
+          "url": "https://airise.co.in/",
+          "excerpt": "📍 Manipal University Jaipur | 📅 March 04–05, 2027 | 🏛️ Mode: Physical"
+        },
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Submit Paper",
+            "url": "https://airise.co.in/",
+            "excerpt": "Submit Paper",
+            "target": "https://cmt3.research.microsoft.com/AIRISE2027"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://airise.co.in/",
+            "excerpt": "Call for Papers",
+            "target": "https://airise.co.in/call-for-papers/"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
@@ -9376,6 +10106,108 @@
       }
     },
     {
+      "name": "International Conference on Sustainable, Smart and Climate Resilient Infrastructure",
+      "start_date": "2027-06-14",
+      "location": "Sikkim, India",
+      "external_url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+      "contact": "",
+      "publication": "Journal (selected papers; planned); Proceedings (selected papers; planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+          "excerpt": "papers will be submitted for publication in conference proceedings or journal special issues."
+        },
+        {
+          "category": "Proceedings",
+          "status": "selected papers; planned",
+          "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+          "excerpt": "Registered and selected papers will be submitted for publication in conference proceedings or journal special issues."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "National Institute of Technology Sikkim",
+            "type": "NIT",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+            "excerpt": "Organized by  Department of Civil Engineering National Institute of Technology Sikkim and"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+          "excerpt": "International Conference · Hybrid mode"
+        },
+        "fees": [
+          {
+            "value": "Research scholars / Students | ₹5,000",
+            "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+            "excerpt": "Research scholars / Students | ₹5,000"
+          },
+          {
+            "value": "Research scholars / Students | ₹14,000",
+            "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+            "excerpt": "Research scholars / Students | ₹14,000"
+          },
+          {
+            "value": "Research scholars / Students | ₹18,000",
+            "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+            "excerpt": "Research scholars / Students | ₹18,000"
+          },
+          {
+            "value": "Research scholars / Students | ₹5,000 | $100 | ₹7,000 | $150",
+            "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+            "excerpt": "Research scholars / Students | ₹5,000 | $100 | ₹7,000 | $150"
+          },
+          {
+            "value": "Research scholars / Students | ₹14,000 | $425 | ₹16,000 | $500",
+            "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+            "excerpt": "Research scholars / Students | ₹14,000 | $425 | ₹16,000 | $500"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Submit a paper",
+            "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+            "excerpt": "Submit a paper",
+            "target": "https://nitsikkim.ac.in/conferences/ecocivil2027.php#submission"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for papers",
+            "url": "https://nitsikkim.ac.in/conferences/ecocivil2027.php",
+            "excerpt": "Call for papers",
+            "target": "https://nitsikkim.ac.in/conferences/ecocivil2027.php#submission"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "International Conference on Sustainable Energy, Automation, Mechatronics, and Storage (ICSEAMS 2027)",
       "start_date": "2027-06-17",
       "location": "Bengaluru, India",
@@ -9588,6 +10420,183 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "CENTCON 2027 – International Conference on Computing, Electronics and Next-Generation Technologies",
+      "start_date": "2027-08-05",
+      "location": "Bengaluru, India",
+      "external_url": "https://dsu.edu.in/announcements/centcon-news-events",
+      "contact": "https://dsu.edu.in/contact",
+      "publication": "IEEE Xplore (planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "IEEE Xplore",
+          "status": "planned",
+          "url": "https://dsu.edu.in/announcements/centcon-news-events",
+          "excerpt": "presented papers will be submitted for potential inclusion in the IEEE Xplore Digital Library, subject to IEEE requirements and approval."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "IEEE Xplore"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Dayananda Sagar University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Event institution",
+            "url": "https://dsu.edu.in/announcements/centcon-news-events",
+            "excerpt": "Dayananda Sagar University (DSU), Bengaluru, is pleased to announce CENTCON 2027 – the International Conference on Computing, Electronics and Next-Generation Technologies, organised by the Department of Electronics and Communication Engineering, Scho"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "Conference Proceeding",
+      "start_date": "2027-08-05",
+      "location": "Ranchi, India",
+      "external_url": "https://bitmesra.ac.in/ingme2027/",
+      "contact": "",
+      "publication": "Journal (selected papers; announced); Proceedings (announced)",
+      "indexing": "Scopus (selected papers; organizer claim)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; announced",
+          "url": "https://bitmesra.ac.in/ingme2027/",
+          "excerpt": "Journal Publication Selected high-quality papers will be published in a reputated"
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://bitmesra.ac.in/ingme2027/",
+          "excerpt": "All presented articles will be published in the official Peer-Reviewed Conference Proceedings with ISBN index."
+        },
+        {
+          "category": "Scopus",
+          "status": "selected papers; organizer claim",
+          "url": "https://bitmesra.ac.in/ingme2027/",
+          "excerpt": "Selected high-quality papers will be published in a reputated SCI/SCIE// Scopus Indexed Journal (Journal Name---will be declared soon---)."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal",
+        "Scopus",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Birla Institute of Technology",
+            "type": "Deemed university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Organised by  Department of Mechanical Engineering, Birla Institute of Technology, Mesra, Ranchi-835215, Jharkhand, India."
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-15",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Full-length Paper Submission close: | December 15, 2026",
+            "kind": "Paper",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Abstract": {
+            "value": "2026-10-15",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Extended Abstracts Submission starts: | October 15, 2026",
+            "kind": "Abstract"
+          },
+          "Paper": {
+            "value": "2026-11-01",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Full-length Paper Submission starts: | November 01, 2026",
+            "kind": "Paper"
+          }
+        },
+        "notification_date": {
+          "value": "2026-10-30",
+          "url": "https://bitmesra.ac.in/ingme2027/",
+          "excerpt": "Notification of Acceptance Starts: | October 30, 2026"
+        },
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://bitmesra.ac.in/ingme2027/",
+          "excerpt": "Hybrid Mode (On-site & Virtual)"
+        },
+        "fees": [
+          {
+            "value": "Student[UG/PG/PhD)/Academic Faculty (India) | ₹5000+₹900(18%GST) = ₹5900",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Student[UG/PG/PhD)/Academic Faculty (India) | ₹5000+₹900(18%GST) = ₹5900"
+          },
+          {
+            "value": "Student/Academicians/Faculties/Industry (International) | USD 50+All taxes",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Student/Academicians/Faculties/Industry (International) | USD 50+All taxes"
+          },
+          {
+            "value": "Student[UG/PG/PhD)/Academic Faculty (India) | ₹5000+₹900(18%GST) = ₹5900 | ₹5000+₹900(18%GST) = ₹5900",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Student[UG/PG/PhD)/Academic Faculty (India) | ₹5000+₹900(18%GST) = ₹5900 | ₹5000+₹900(18%GST) = ₹5900"
+          },
+          {
+            "value": "Student/Academicians/Faculties/Industry (International) | USD 50+All taxes | USD 50+All taxes",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Student/Academicians/Faculties/Industry (International) | USD 50+All taxes | USD 50+All taxes"
+          },
+          {
+            "value": "Industry Person (India) | ₹7000+₹1260(18%GST)=₹8260",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Industry Person (India) | ₹7000+₹1260(18%GST)=₹8260"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Submit Paper",
+            "url": "https://bitmesra.ac.in/ingme2027/",
+            "excerpt": "Submit Paper",
+            "target": "https://docs.google.com/forms/d/e/1FAIpQLSdXAzdfsBkTa8d46a6VRRsDrLA6--wkb3G6bSQdb93sBWYUpQ/viewform?usp=header"
+          }
+        ],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
