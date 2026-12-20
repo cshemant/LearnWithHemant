@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:36:40+05:30",
+  "updated_at": "2026-12-20T18:18:15+05:30",
   "publication_note": "Organizer claims do not guarantee future indexing; source coverage matches are limited to named sources. Details are source-backed where available.",
   "conferences": [
     {
@@ -154,6 +154,74 @@
         "fees": [],
         "submission_links": [],
         "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "Conference Secretariat",
+      "start_date": "2026-12-21",
+      "location": "Mumbai, India",
+      "external_url": "http://www.igidr.ac.in/devconf-2026/",
+      "contact": "devconf@igidr.ac.in",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Indira Gandhi Institute of Development Research",
+            "type": "Deemed university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "http://www.igidr.ac.in/devconf-2026/",
+            "excerpt": "With this aim, the Indira Gandhi Institute of Development Research (IGIDR), in its 39th year since inception,  is organising a two-day Fourth Biennial Conference on Development from December 21 to 22, 2026. The theme of this year's conference is Navi"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-09-15",
+            "url": "http://www.igidr.ac.in/devconf-2026/",
+            "excerpt": "Extended last date for submission of abstract/full paper, September 15,2026 (midnight IST)",
+            "kind": "Abstract",
+            "extended": true
+          },
+          "Submission (type not stated)": {
+            "value": "2026-08-31",
+            "url": "http://www.igidr.ac.in/devconf-2026/",
+            "excerpt": "Last date for submission of extended abstract/full paper – August 31, 2026",
+            "kind": "Submission (type not stated)",
+            "extended": true
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "*Please note that the conference registration fee is INR 1000/-",
+            "url": "http://www.igidr.ac.in/devconf-2026/",
+            "excerpt": "*Please note that the conference registration fee is INR 1000/-"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "http://www.igidr.ac.in/devconf-2026/",
+            "excerpt": "Call for Papers",
+            "target": "http://www.igidr.ac.in/devconf-2026/"
+          }
+        ],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
@@ -420,6 +488,47 @@
       }
     },
     {
+      "name": "1 st National Conference on Computational Fluid Dynamics:",
+      "start_date": "2026-12-23",
+      "location": "Goa, India",
+      "external_url": "https://nitgoa.ac.in/gpu-cfd2026/",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "National Institute of Technology Goa",
+            "type": "NIT",
+            "type_source": "",
+            "role": "Event institution",
+            "url": "https://nitgoa.ac.in/gpu-cfd2026/",
+            "excerpt": "NATIONAL INSTITUTE OF TECHNOLOGY GOA"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Physics & Mathematics"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "1st International Conference on Intelligent Systems and Emerging Technologies",
       "start_date": "2026-12-23",
       "location": "Jaipur, India",
@@ -598,6 +707,55 @@
       }
     },
     {
+      "name": "International Conference on Traditional Knowledge Management in Digital India: Towards Gyan Bharatam Mission",
+      "start_date": "2026-12-29",
+      "location": "Kolkata, India",
+      "external_url": "https://sps.wbnsou.ac.in/seminar_conference_workshop/20261215_TKDL_2026_Brochure_F1.pdf",
+      "contact": "",
+      "publication": "Proceedings (planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "planned",
+          "url": "https://sps.wbnsou.ac.in/seminar_conference_workshop/20261215_TKDL_2026_Brochure_F1.pdf",
+          "excerpt": "at the conference will be considered for inclusion in the conference proceedings."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Netaji Subhas Open University",
+            "type": "Government university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://sps.wbnsou.ac.in/seminar_conference_workshop/20261215_TKDL_2026_Brochure_F1.pdf",
+            "excerpt": "Organised by:  School of Professional Studies, Netaji Subhas Open University, DD 26, Sector-1, Salt Lake,"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "2nd GLOBAL ASSAMESE CONVENTION 2027 | AdtU",
       "start_date": "2026-12-31",
       "location": "Assam, India",
@@ -622,6 +780,46 @@
         "host_schema": 1,
         "domains": [
           "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "25th Prof. K. V. Thomas Endowment Seminar & 6th International Conference on New Trends in Applied Chemistry (NTAC-2027)",
+      "start_date": "2027-01-04",
+      "location": "Kochi, India",
+      "external_url": "https://www.shcollege.ac.in/event/25th-prof-k-v-thomas-endowment-seminar-6th-international-conference-on-new-trends-in-applied-chemistry-ntac-2027/",
+      "contact": "https://www.shcollege.ac.in/contact-us/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Sacred Heart College",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.shcollege.ac.in/event/25th-prof-k-v-thomas-endowment-seminar-6th-international-conference-on-new-trends-in-applied-chemistry-ntac-2027/",
+            "excerpt": "The Department of Chemistry, Sacred Heart College (Autonomous), Thevara, Kochi, in association with the Prof. K. V. Thomas Vidyadhanam Trust,  is organising the"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Chemistry & Materials"
         ],
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
@@ -2556,6 +2754,54 @@
       }
     },
     {
+      "name": "COMMUNICATING FUTURES 2027 – INTERNATIONAL MEDIA SYMPOSIUM",
+      "start_date": "2027-01-28",
+      "location": "Kochi, India",
+      "external_url": "https://www.shcollege.ac.in/event/communicating-futures-2027-international-media-symposium/",
+      "contact": "https://www.shcollege.ac.in/contact-us/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Sacred Heart College",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Event institution",
+            "url": "https://www.shcollege.ac.in/event/communicating-futures-2027-international-media-symposium/",
+            "excerpt": "Sacred Heart College, Thevara"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Social Sciences & Humanities"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-11-30",
+            "url": "https://www.shcollege.ac.in/event/communicating-futures-2027-international-media-symposium/",
+            "excerpt": "The last date for abstract submission is | 30 November 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "IIT Kharagpur Platinum Jubilee Conference on Advanced Materials and Manufacturing, Energy and Sustainability",
       "start_date": "2027-01-28",
       "location": "Kharagpur, India",
@@ -3125,6 +3371,37 @@
         "index_candidates": [],
         "detail_check": "checked",
         "details_checked_on": "2026-12-20"
+      }
+    },
+    {
+      "name": "2 nd International Conference",
+      "start_date": "2027-02-06",
+      "location": "Jaipur, India",
+      "external_url": "https://www.nituk.ac.in/icaps2027/",
+      "contact": "https://www.nituk.ac.in/icaps2027/contact.php",
+      "publication": "Not checked",
+      "indexing": "Not checked",
+      "publication_claims": [],
+      "publication_check": "not_event_specific",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "not_event_specific",
+        "details_checked_on": ""
       }
     },
     {
@@ -4119,7 +4396,7 @@
       "start_date": "2027-02-19",
       "location": "Gandhinagar, India",
       "external_url": "https://www.daiict.ac.in/events/7160",
-      "contact": "",
+      "contact": "https://www.daiict.ac.in/contact-0",
       "publication": "IEEE Xplore (planned)",
       "indexing": "Not stated",
       "publication_claims": [
@@ -4255,7 +4532,7 @@
       "start_date": "2027-02-19",
       "location": "Pilani, India",
       "external_url": "https://www.bits-pilani.ac.in/gsia2027/",
-      "contact": "",
+      "contact": "https://www.bits-pilani.ac.in/gsia2027/contact/",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -4395,7 +4672,7 @@
       "start_date": "2027-02-21",
       "location": "Chennai, India",
       "external_url": "https://code.iitm.ac.in/code-programs/EICCPE2025_reg/",
-      "contact": "",
+      "contact": "copedec2027@doe.iitm.ac.in",
       "publication": "Not checked",
       "indexing": "Not checked",
       "publication_claims": [],
@@ -4427,7 +4704,7 @@
       "start_date": "2027-02-23",
       "location": "Chennai, India",
       "external_url": "https://code.iitm.ac.in/code-programs/Flood_Earthquake_Web/",
-      "contact": "",
+      "contact": "conferences@code.iitm.ac.in",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -4632,7 +4909,7 @@
       "start_date": "2027-02-25",
       "location": "Kolkata, India",
       "external_url": "https://www.etcsiitkgp.com/",
-      "contact": "",
+      "contact": "etcs2027@gmail.com",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -4679,7 +4956,7 @@
       "start_date": "2027-02-25",
       "location": "Goa, India",
       "external_url": "https://www.icfr.in/",
-      "contact": "",
+      "contact": "https://www.icfr.in/contact.html",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -5556,6 +5833,81 @@
       }
     },
     {
+      "name": "Conference Focus",
+      "start_date": "2027-03-12",
+      "location": "Bhopal, India",
+      "external_url": "https://www.jnctpu.edu.in/international-innovation-impact-horizon-iiih-2027/",
+      "contact": "",
+      "publication": "Proceedings (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://www.jnctpu.edu.in/international-innovation-impact-horizon-iiih-2027/",
+          "excerpt": "for it to be included in the conference proceedings."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "IQAC Cell JNCT Professional University Bhopal",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.jnctpu.edu.in/international-innovation-impact-horizon-iiih-2027/",
+            "excerpt": "ORGANIZED BY  IQAC Cell JNCT Professional University Bhopal, Madhya Pradesh, India"
+          },
+          {
+            "value": "JNCT Professional University",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.jnctpu.edu.in/international-innovation-impact-horizon-iiih-2027/",
+            "excerpt": "– “Advances in Engineering and Science: Bridging Frontiers” is a three-day international conference proposed to be organized by the IQAC Cell, JNCT Professional University, Bhopal, from 12–14 March 2027 the IQAC Cell, JNCT Professional University, Bh"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://www.jnctpu.edu.in/international-innovation-impact-horizon-iiih-2027/",
+          "excerpt": "🌐 Hybrid Mode"
+        },
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "The official Microsoft CMT Paper submission link is :",
+            "url": "https://www.jnctpu.edu.in/international-innovation-impact-horizon-iiih-2027/",
+            "excerpt": "The official Microsoft CMT Paper submission link is :",
+            "target": "https://cmt3.research.microsoft.com/IIIH2027"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://www.jnctpu.edu.in/international-innovation-impact-horizon-iiih-2027/",
+            "excerpt": "Call for Papers",
+            "target": "https://www.jnctpu.edu.in/international-innovation-impact-horizon-iiih-2027/#submission"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
+      }
+    },
+    {
       "name": "JKLU SANKALP 2027 International Conference",
       "start_date": "2027-03-12",
       "location": "Jaipur, India",
@@ -5649,6 +6001,66 @@
           }
         ],
         "host_schema": 1
+      }
+    },
+    {
+      "name": "🗓 Countdown to Conference",
+      "start_date": "2027-03-12",
+      "location": "Uttarakhand, India",
+      "external_url": "https://www.nituk.ac.in/kedar2027/",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-15",
+            "url": "https://www.nituk.ac.in/kedar2027/",
+            "excerpt": "Paper Submission Deadline | 15 December 2026",
+            "kind": "Paper",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Paper": {
+            "value": "2026-10-15",
+            "url": "https://www.nituk.ac.in/kedar2027/",
+            "excerpt": "Paper Submission Start | 15 October 2026",
+            "kind": "Paper"
+          }
+        },
+        "mode": null,
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Submit Paper via Microsoft CMT",
+            "url": "https://www.nituk.ac.in/kedar2027/",
+            "excerpt": "Submit Paper via Microsoft CMT",
+            "target": "https://cmt3.research.microsoft.com/KEDAR2027"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call For Papers",
+            "url": "https://www.nituk.ac.in/kedar2027/",
+            "excerpt": "Call For Papers",
+            "target": "https://www.nituk.ac.in/kedar2027/call-for-papers.php"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-20"
       }
     },
     {
