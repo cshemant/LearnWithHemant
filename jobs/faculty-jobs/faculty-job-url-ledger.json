@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:31:06+05:30",
+  "generated_at": "2026-12-21T14:50:49+05:30",
   "description": "Permanent ledger of every valid generated job URL. Do not replace this file with a smaller local snapshot.",
   "jobs": [
     {
@@ -69893,8 +69893,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/teachers-faculty-teaching-role-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "PGT and TGT Teacher",
@@ -69920,8 +69919,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/pgt-and-tgt-teacher-faculty-teaching-role-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Faculty",
@@ -69949,8 +69947,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/faculty-sc-st-obc-ur-ews-total-computer-science-cse-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "College / University",
@@ -70007,8 +70004,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/teaching-associate-professor-computer-science-cse-2026-3/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Management University",
@@ -70036,8 +70032,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/management-university-associate-professor-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Director",
@@ -70066,7 +70061,6 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/director-assistant-professor-information-technology-software-2026/",
-      "missing_since": "2026-12-20",
       "data_state": "carried_forward"
     },
     {
@@ -70149,7 +70143,6 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/visiting-faculty-level-information-technology-software-2026/",
-      "missing_since": "2026-12-20",
       "data_state": "carried_forward"
     },
     {
@@ -70179,8 +70172,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/usha-martin-university-assistant-professor-computer-applications-mca-bca-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Junior Research Fellow",
@@ -70209,7 +70201,6 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/junior-research-fellow-faculty-teaching-role-cse-it-multiple-departments-2026/",
-      "missing_since": "2026-12-20",
       "data_state": "carried_forward"
     },
     {
@@ -70266,8 +70257,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/vpmm-group-of-educational-institutions-krishnankoil-vpmm-group-of-educational-faculty-teac/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Teaching Associate",
@@ -70380,8 +70370,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/medical-faculty-associate-professor-subject-specialization-no-of-posts-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "IUAC JRF",
@@ -70410,8 +70399,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/iuac-jrf-assistant-professor-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "GLS University, Ahmedabad, Gujarat",
@@ -70439,8 +70427,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/gls-university-ahmedabad-gujarat-assistant-professor-area-specialization-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "College / University",
@@ -70468,8 +70455,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/college-university-subject-specialization-gender-no-of-posts-computer-applications-mca-bca/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Uka Tarsadia University",
@@ -70526,8 +70512,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/sona-valliappa-college-of-nursing-assistant-professor-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Lecturer",
@@ -70667,8 +70652,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/anrf-pair-project-associate-faculty-teaching-role-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Academic",
@@ -70694,8 +70678,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/academic-associate-professor-computer-science-cse-2026-2/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Academic",
@@ -70975,8 +70958,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/indira-gandhi-national-tribal-university-igntu-amarkantak-madhya-pradesh-faculty-teaching/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Indian Institute of Information Technology Pune (IIIT Pune). Indian Institute of…",
@@ -71116,8 +71098,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/alva-s-institute-of-engineering-and-technology-professor-information-technology-software-2/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "United Group of Institutions, Prayagraj. United Group of Institutions Organization Profile",
@@ -71202,8 +71183,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/jahangirabad-educational-trust-group-of-institutions-barabanki-jahangirabad-faculty-teachi/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "SVCE Tirupati",
@@ -71232,8 +71212,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/svce-tirupati-associate-professor-computer-science-cse-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "SRM University-AP, Amaravati",
@@ -71262,8 +71241,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/srm-university-ap-amaravati-faculty-teaching-role-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Principal",
@@ -71345,8 +71323,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/jagdamba-education-society-yeola-assistant-professor-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "ISRO RESPOND SRF and JRF",
@@ -71403,8 +71380,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/faculty-and-librarian-associate-professor-computer-science-cse-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Assistant Professor",
@@ -71433,8 +71409,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/assistant-professor-assistant-professor-computer-science-cse-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Teaching",
@@ -71463,8 +71438,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/teaching-associate-professor-computer-applications-mca-bca-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "SONA Valliappa College of Nursing, Salem, Tamil Nadu",
@@ -71493,8 +71467,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/sona-valliappa-college-of-nursing-salem-tamil-nadu-assistant-professor-information-technol/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Sankara Polytechnic College",
@@ -71523,8 +71496,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/sankara-polytechnic-college-faculty-teaching-role-cse-it-multiple-departments-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "National Institute of Technology (NIT) Tiruchirappalli, Office of the Dean (R&C), Tamil…",
@@ -71552,8 +71524,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/national-institute-of-technology-nit-tiruchirappalli-office-of-the-dean-r-and-c-tamil-24-d/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Junior Research Assistant",
@@ -71636,8 +71607,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/excel-engineering-college-autonomous-associate-professor-computer-applications-mca-bca-202/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Assistant Professor",
@@ -71694,8 +71664,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/academic-associate-professor-cse-it-multiple-departments-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Sri Ganesh College of Arts and Science (Autonomous)",
@@ -71777,8 +71746,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/national-institute-of-technology-nit-meghalaya-sohra-assistant-professor-information-techn/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Usha Martin University",
@@ -71807,8 +71775,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/usha-martin-university-trainer-faculty-cse-it-multiple-departments-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Temporary Contractual",
@@ -71838,8 +71805,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/temporary-contractual-qualification-position-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Teaching",
@@ -71868,8 +71834,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/teaching-associate-professor-computer-science-cse-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Sree Dattha Institute of Pharmacy",
@@ -71925,8 +71890,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/special-drive-assistant-professor-7th-cpc-pay-level-entry-pay-preferred-areas-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Project Faculty",
@@ -71983,8 +71947,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/academic-assistant-professor-computer-applications-mca-bca-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Visvesvaraya College of Engineering & Technology",
@@ -72013,8 +71976,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/visvesvaraya-college-of-engineering-and-technology-assistant-professor-computer-science-cs/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Teaching",
@@ -72043,8 +72005,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/teaching-assistant-professor-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Research Assistant",
@@ -72101,8 +72062,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/project-intern-assistant-professor-computer-applications-mca-bca-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Project Assistant",
@@ -72131,8 +72091,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/project-assistant-lecturer-computer-science-cse-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "National Institute of Technology (NIT) Calicut, Office of Research and Consultancy, Kerala",
@@ -72218,8 +72177,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/faculty-associate-professor-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Faculty",
@@ -72248,8 +72206,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/faculty-assistant-professor-computer-applications-mca-bca-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "SRM University-AP, Andhra Pradesh",
@@ -72277,8 +72234,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/srm-university-ap-andhra-pradesh-associate-professor-computer-science-cse-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Sree Sakthi Engineering College",
@@ -72307,8 +72263,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/sree-sakthi-engineering-college-faculty-teaching-role-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Research Coordinator",
@@ -72337,8 +72292,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/research-coordinator-assistant-professor-cse-it-multiple-departments-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Non-Academic",
@@ -72367,8 +72321,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/non-academic-faculty-teaching-role-information-technology-software-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "KIPM-Technical Campus",
@@ -72397,8 +72350,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/kipm-technical-campus-associate-professor-computer-applications-mca-bca-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Faculty",
@@ -72427,8 +72379,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/faculty-lecturer-cse-it-multiple-departments-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "CAM) at Rashtriya Raksha University",
@@ -72457,8 +72408,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/cam-at-rashtriya-raksha-university-assistant-professor-information-technology-software-202/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Assistant Professor and Librarian",
@@ -72487,8 +72437,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/assistant-professor-and-librarian-assistant-professor-cse-it-multiple-departments-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "Academic",
@@ -72517,8 +72466,7 @@
       "last_seen_at": "2026-12-20",
       "is_archived": false,
       "detail_url": "/jobs/faculty-jobs/academic-associate-professor-computer-science-cse-2026/",
-      "data_state": "carried_forward",
-      "missing_since": "2026-12-20"
+      "data_state": "carried_forward"
     },
     {
       "college": "State Universities / Engineering Colleges",
