@@ -1,26 +1,26 @@
 {
-  "collected_at": "2026-12-21T19:07:09.263480+05:30",
-  "completed_at": "2026-12-21T19:20:51.880639+05:30",
-  "registry_size": 34116,
-  "sources_attempted": 315,
-  "sources_successful": 223,
-  "institutions_scanned": 250,
-  "raw_rows_today": 105,
+  "collected_at": "2026-12-22T01:20:53.411054+05:30",
+  "completed_at": "2026-12-22T01:36:04.823429+05:30",
+  "registry_size": 34133,
+  "sources_attempted": 401,
+  "sources_successful": 229,
+  "institutions_scanned": 400,
+  "raw_rows_today": 14,
   "search_api_enabled": false,
   "search_attempts": 0,
   "search_errors": 0,
-  "productive_sources": 51,
+  "productive_sources": 8,
   "search_successful_with_events": 0,
-  "institutions_scanned_ever": 4119,
+  "institutions_scanned_ever": 4438,
   "priority_campuses_scanned": 40,
   "aishe_seed_domains": 32712,
-  "sources_returning_no_rows": 172,
+  "sources_returning_no_rows": 221,
   "cfp": {
-    "listed": 47,
-    "attempted": 10,
+    "listed": 46,
+    "attempted": 0,
     "verified": 0,
-    "errors": 10,
-    "cached": 47
+    "errors": 0,
+    "cached": 46
   },
   "organizer_submissions": {
     "enabled": false,
@@ -29,5 +29,19 @@
     "verified": 0,
     "errors": 0
   },
-  "sources_failed": 92
+  "sources_failed": 172,
+  "parser_attempts": {
+    "card_missing_event_date": 545,
+    "accepted_row": 14,
+    "outside_date_window": 60,
+    "detail_missing_event_date": 121,
+    "card_missing_indian_venue": 7,
+    "missing_indian_venue": 104,
+    "rejected_title": 30,
+    "missing_event_date": 15
+  },
+  "registry_unattempted": 29695,
+  "registry_successfully_reached": 2691,
+  "merged_unique_upcoming": 172,
+  "collection_note": "Parser attempts may overlap; no-event sources are not necessarily parsing failures."
 }
