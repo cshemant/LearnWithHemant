@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse, concurrent.futures, datetime as dt, html as esc, ipaddress, json, logging
 import os, re, socket, subprocess, sys, tempfile, threading, time, urllib.error, urllib.parse, urllib.request, io, shutil, difflib, csv, hashlib
 from pathlib import Path
-from collections import OrderedDict
+from collections import OrderedDict, Counter
 from urllib.robotparser import RobotFileParser
 from lxml import html, etree
 from pypdf import PdfReader
@@ -56,6 +56,20 @@ ROBOTS = {}
 FETCH_CACHE = OrderedDict()
 FETCH_CACHE_BYTES = 0
 FETCH_CACHE_LIMIT = 96 * 1024 * 1024
+PARSE_STATS = threading.local()
+
+def parse_note(reason):
+    counts=getattr(PARSE_STATS,"counts",None)
+    if counts is not None:counts[reason]+=1
+
+def process_source_report(source,cfg):
+    """Thread-local parser diagnostics: counts are attempts, not unique events."""
+    PARSE_STATS.counts=Counter()
+    try:
+        return process_source(source,cfg),dict(PARSE_STATS.counts)
+    finally:
+        del PARSE_STATS.counts
+
 
 def tidy(s):
     return re.sub(r"\s+", " ", str(s or "")).strip()
@@ -190,7 +204,7 @@ def start_date(s):
         (rf"\b({MONTH})\.?\s+(\d{{1,2}})\s*(?:-|&|and|to)\s*\d{{1,2}}\s*,?\s*(20\d{{2}})\b",lambda m:make_date(m[3],MONTHS[m[1].lower()[:3]],m[2])),
         (rf"\b(\d{{1,2}})[\s-]+({MONTH})\.?\s*,?\s*[ -]?(20\d{{2}})\b",lambda m:make_date(m[3],MONTHS[m[2].lower()[:3]],m[1])),
         (rf"\b({MONTH})\.?\s+(\d{{1,2}})\s*,?\s*(20\d{{2}})\b",lambda m:make_date(m[3],MONTHS[m[1].lower()[:3]],m[2])),
-        (r"\b(20\d{2})-(\d{1,2})-(\d{1,2})\b",lambda m:make_date(m[1],m[2],m[3])),
+        (r"\b(20\d{2})-(\d{1,2})-(\d{1,2})(?!\d)(?=\b|T\d)",lambda m:make_date(m[1],m[2],m[3])),
         (r"\b(\d{1,2})[/.\-](\d{1,2})[/.\-](20\d{2})\b",lambda m:make_date(m[3],m[2],m[1])),
     ]
     matches=[]
@@ -202,6 +216,9 @@ def start_date(s):
 
 def event_date(block, direct=False):
     txt=text(block); arr=lines(block)
+    for node in block.xpath(".//*[@itemprop='startDate']"):
+        d=start_date(node.get("datetime") or node.get("content") or text(node))
+        if d:return d
     # Explicit conference date label, not a submission/registration date.
     for i,val in enumerate(arr):
         if re.fullmatch(r"(?:(?:conference|event|symposium|convention)\s*)?(?:start\s*)?dates?(?:\s*&\s*mode)?\s*:?",val,re.I) and (i==0 or not DEADLINE.search(arr[i-1])):
@@ -219,6 +236,11 @@ def event_date(block, direct=False):
         if DEADLINE.search(before[-24:]):continue
         d=start_date(m[1])
         if d:return d
+    if not direct:
+        for v in arr:
+            if DEADLINE.search(v):continue
+            m=re.search(r"\b(?:conference|symposium|congress|event)\b.{0,100}\b(?:will be held (?:on|from)|takes place (?:on|from)|scheduled (?:on|for))\s+(.{4,75})",v,re.I)
+            if m and (d:=start_date(m[1])):return d
     if direct:
         d=labelled_event_date(arr)
         if d:return d
@@ -278,6 +300,9 @@ def label_value(root, labels):
 def explicit_venue(block,city="",fallback=False):
     v=label_value(block,["Venue","Location","Address","Event Venue","Conference Venue"])
     if v:return place(v,city)
+    for node in block.xpath(".//*[@itemprop='location']"):
+        p=place(text(node),city)
+        if p:return p
     txt=text(block)
     for m in re.finditer(r"\b(?:venue|location)\s*:\s*(.{3,130})",txt,re.I):
         p=place(m[1].split("|")[0],city)
@@ -324,8 +349,17 @@ def event_name(s):
     return s if not re.search(r"\b(?:cancelled|canceled|postponed indefinitely)\b",s,re.I) and len(s)>=12 and len(s)<=350 and CONF.search(s) and not NOT_CONF.fullmatch(s) and not re.search(r"^(?:about|call for|list of|previous|past|upcoming conferences?\s*$|conference (?:brochure|registration|dates?|theme|tracks?|venue|overview|starts|committee|schedule|details)|symposium (?:themes?|dates?|venue|overview|details))",s,re.I) else ""
 
 def row(name,date,loc,url,ct="",source=""):
-    if not name or non_event_title(name) or not date or not loc or not valid_url(url):return None
-    if not plausible_date(date):return None
+    if not name or non_event_title(name):
+        parse_note("rejected_title");return None
+    if not date:
+        parse_note("missing_event_date");return None
+    if not loc:
+        parse_note("missing_indian_venue");return None
+    if not valid_url(url):
+        parse_note("invalid_event_url");return None
+    if not plausible_date(date):
+        parse_note("outside_date_window");return None
+    parse_note("accepted_row")
     return dict(name=tidy(name),start_date=date.isoformat(),location=loc,external_url=valid_url(url),contact=tidy(ct),source=source)
 def plausible_date(d):
     return TODAY <= d <= TODAY+dt.timedelta(days=930)
@@ -513,20 +547,34 @@ def parse_tables(root,source,url):
 
 def parse_cards(root,source,url):
     out=[]
-    for h in root.xpath("//h1|//h2|//h3|//h4"):
+    nodes=root.xpath("//h1|//h2|//h3|//h4")
+    nodes.extend(root.xpath("//article//a[@href]|//li//a[@href]"))
+    checked=set()
+    for h in nodes:
         n=event_name(text(h))
         if not n:continue
-        for p in [h.getparent(),h.getparent().getparent() if h.getparent() is not None else None]:
-            if p is None:continue
+        parents=[h.getparent(),h.getparent().getparent() if h.getparent() is not None else None]
+        if h.tag=="a":
+            # Include only a bounded article/list item, never a general page wrapper.
+            containers=h.xpath("ancestor::*[self::article or self::li][1]")
+            parents=containers
+        for p in parents:
+            if p is None or (p,n) in checked:continue
+            checked.add((p,n))
             t=text(p)
             if len(t)>2900 or len(t)<len(n)+12:continue
+            other={normalized(text(x)) for x in p.xpath(".//h1|.//h2|.//h3|.//h4"+("|.//a[@href]" if h.tag=="a" else "")) if event_name(text(x))}
+            if any(v!=normalized(n) for v in other):continue
             d=event_date(p)
-            if not d:continue
+            if not d:
+                parse_note("card_missing_event_date");continue
             mode=label_value(p,["Event Mode","Mode"])
-            if "online" in mode.casefold() and not re.search(r"hybrid|offline",mode,re.I):continue
+            if "online" in mode.casefold() and not re.search(r"hybrid|offline|in.person",mode,re.I):continue
             loc=explicit_venue(p,source.get("city",""),fallback=source.get("at_campus",False))
-            if not loc:continue
-            r=row(n,d,loc,best_link(p,url),contact(p,url),url)
+            if not loc:
+                parse_note("card_missing_indian_venue");continue
+            target=valid_url(h.get("href"),url) if h.tag=="a" else best_link(p,url)
+            r=row(n,d,loc,target or url,contact(p,url),url)
             if r:out.append(r);break
     return out
 
@@ -558,10 +606,11 @@ def single_event(root,source,url):
         for i,v in enumerate(arr[:90]):
             if DEADLINE.search(v) or (i and DEADLINE.search(arr[i-1])):continue
             nearby=" ".join(arr[i:i+6])
-            if source.get("city","").casefold() in nearby.casefold() and ACADEMIC.search(nearby) and not DEADLINE.search(nearby):
+            if source.get("city") and source["city"].casefold() in nearby.casefold() and ACADEMIC.search(nearby) and not DEADLINE.search(nearby):
                 date=start_date(nearby)
                 if date:break
-    if not date:return []
+    if not date:
+        parse_note("detail_missing_event_date");return []
     loc=explicit_venue(root,source.get("city",""))
     if not loc and source.get("kind")=="event":
         # A curated event's city may be used only when the official page
@@ -585,7 +634,7 @@ def score_link(u,t):
     if re.search(r"(?:/login|/register|/admission|/alumni|/jobs|/careers|/archive|/downloads|/faculty|/author)(?:/|$)",p,re.I):return -10
     if NON_EVENT_LINK.search(t) and not CONF.search(t):return -10
     score=0
-    if CONF.search(t):score+=5
+    if re.search(r"\b(?:conferences?|symposi(?:um|a)|congress(?:es)?|call for papers|colloquia)\b",t,re.I):score+=5
     if re.search(r"conference|symposium|congress|cfp|call-for-paper",p,re.I):score+=5
     if re.search(r"upcoming|events|calendar|announcements|news|notice|seminars|workshops",t+" "+p,re.I):score+=2
     if re.search(r"\b(?:research|departments?|schools?|academics?|centres?|centers?)\b",t+" "+p,re.I):score+=2
@@ -1086,7 +1135,8 @@ def verify_candidate(name,date,loc,org,url,cfg,origin):
             if not academic_domain(final) and not explicit_host(txt,city):return []
             # Require the original page to contain matching title or acronym.
             heads=[text(h) for h in root.xpath("//h1|//h2|//h3|//title")]
-            if not any(title_match(name,h) for h in heads) and normalized(name) not in normalized(txt):return []
+            if not any(title_match(name,h) for h in heads) and normalized(name) not in normalized(txt):
+                parse_note("candidate_title_mismatch");return []
             source={"kind":"event","name":org,"city":city,"title":name}
             rs=single_event(root,source,final)
             if not rs:
@@ -1095,7 +1145,12 @@ def verify_candidate(name,date,loc,org,url,cfg,origin):
                 if d==date and (explicit_host(txt,city) or (academic_domain(final) and city.casefold() in txt.casefold() and ACADEMIC.search(txt))):
                     r=row(name,d,loc,final,contact(root,final,event_page=True),origin)
                     rs=[r] if r else []
-        return [r for r in rs if r["start_date"]==date.isoformat() and r["location"]==loc]
+        result=[]
+        for r in rs:
+            if r["start_date"]!=date.isoformat():parse_note("candidate_date_mismatch");continue
+            if r["location"]!=loc:parse_note("candidate_venue_mismatch");continue
+            result.append(r)
+        return result
     except Exception as ex:LOG.debug("Candidate %s: %s",url,ex);return []
 
 def parse_academic_connect(source,cfg):
@@ -1195,19 +1250,26 @@ def deduplicate(rows,months=30):
                 newer=dict(r);newer["contact"]=r.get("contact") or prev.get("contact","");found[key]=newer
             elif not prev.get("contact") and r.get("contact"):prev["contact"]=r["contact"]
         else:found[key]=dict(r)
-    # Deduplicate exact direct URL + start date too, preserving better title.
+    # Shared calendar URLs can host multiple conferences on the same day.
+    # Include title even when an older public row lacks its original source field.
     final={}
     for r in found.values():
         u=r["external_url"]
-        if u==r.get("source") and re.search(r"conferences/?|conference\.php",u,re.I):k=(normalized(r["name"]),r["start_date"],normalized(r["location"]))
-        else:k=(quality_tools.canonical_event_url(u),r["start_date"])
+        k=(quality_tools.canonical_event_url(u),r["start_date"],normalized(r["name"]))
         old=final.get(k)
         if not old or len(r["name"])>len(old["name"]):
             if old and not r.get("contact"):r["contact"]=old.get("contact","")
             final[k]=r
+    def same_title(p,r):
+        a,b=normalized(p["name"]),normalized(r["name"])
+        if quality_tools.canonical_event_url(p["external_url"])==quality_tools.canonical_event_url(r["external_url"]):
+            # A common listing URL is not proof of identity. Only merge
+            # title variants when the full title is present or tokens agree.
+            return a==b or (min(len(a),len(b))>=24 and (a in b or b in a)) or set(a.split())==set(b.split())
+        return title_match(p["name"],r["name"])
     merged=[]
     for r in sorted(final.values(),key=lambda r:(r["start_date"],r["name"].casefold())):
-        prev=next((p for p in merged if p["start_date"]==r["start_date"] and normalized(p["location"])==normalized(r["location"]) and title_match(p["name"],r["name"])),None)
+        prev=next((p for p in merged if p["start_date"]==r["start_date"] and normalized(p["location"])==normalized(r["location"]) and same_title(p,r)),None)
         if not prev:merged.append(r);continue
         # Prefer the direct original host/venue, then a more complete title.
         def quality(q):
@@ -1415,6 +1477,7 @@ def collect(cfg,state_dir,output=None):
     # Prioritized indexed discovery before costly rotating campus crawls.
     cfp_stats=cfp_queue.collect(state,cfg,sys.modules[__name__],checkpoint)
     organizer_stats=organizer_queue.collect(state,cfg,sys.modules[__name__],checkpoint)
+    parser_stats=Counter()
     search_attempts=0;search_errors=0;success=0;results_count=cfp_stats["verified"]+organizer_stats["verified"];productive_sources=0;search_success=0
     for source in search_targets:
         try:
@@ -1434,11 +1497,12 @@ def collect(cfg,state_dir,output=None):
                 LOG.warning("Search API unavailable or rate-limited; direct public sources still processed.")
                 break
     with concurrent.futures.ThreadPoolExecutor(max_workers=min(16,max(1,int(cfg.get("workers",5))))) as pool:
-        futures={pool.submit(process_source,s,cfg):s for s in sources}
+        futures={pool.submit(process_source_report,s,cfg):s for s in sources}
         for completed, future in enumerate(concurrent.futures.as_completed(futures),1):
             s=futures[future];key=s["url"]
             try:
-                rs=future.result()
+                rs,counts=future.result()
+                parser_stats.update(counts)
                 if rs:
                     cached[key]={"rows":deduplicate(rs+cached.get(key,{}).get("rows",[]),int(cfg.get("max_months_ahead",30))),"last_success":TODAY.isoformat()}
                 else:
@@ -1446,13 +1510,13 @@ def collect(cfg,state_dir,output=None):
                     # Empty parser results are ambiguous. Retain recent results
                     # until their event date or cache freshness limit expires.
                     LOG.info("%s: no confidently parsed future events",s["name"])
-                scan_report[key]={"status":"scanned" if rs else "no events parsed","count":len(rs),"last_attempt":TODAY.isoformat(),"last_success":TODAY.isoformat()}
+                scan_report[key]={"status":"scanned" if rs else "no events parsed","count":len(rs),"last_attempt":TODAY.isoformat(),"last_success":TODAY.isoformat(),"parser_attempts":counts}
                 success+=1;results_count+=len(rs)
                 productive_sources+=bool(rs)
                 LOG.info("%s: %s upcoming conferences",s["name"],len(rs))
             except Exception as ex:
                 LOG.warning("%s: %s",s["name"],ex)
-                scan_report[key]={**scan_report.get(key,{}),"status":"failed; retry pending","last_attempt":TODAY.isoformat(),"error":str(ex)}
+                scan_report[key]={**scan_report.get(key,{}),"status":"failed; retry pending","last_attempt":TODAY.isoformat(),"error":str(ex),"parser_attempts":{}}
             finally:
                 if s in selected:
                     s["last_scan"]=TODAY.isoformat()
@@ -1460,10 +1524,10 @@ def collect(cfg,state_dir,output=None):
                 if key in fixed_keys: fixed_attempts[key]=now.isoformat()
                 if completed%40==0: checkpoint()
     with (state_dir/"institution_coverage.csv").open("w",encoding="utf-8-sig",newline="") as f:
-        writer=csv.writer(f);writer.writerow(["Institution","Registry city","Website","Status","Raw events found","Last attempt","Last successful scan","Error","Directory","Last deep scan"])
+        writer=csv.writer(f);writer.writerow(["Institution","Registry city","Website","Status","Raw events found","Last attempt","Last successful scan","Error","Directory","Last deep scan","Parser attempts (JSON)"])
         for source in sorted(registry.values(),key=lambda x:x["name"].casefold()):
             r=scan_report.get(source["url"],{})
-            writer.writerow([source["name"],source.get("city",""),source["url"],r.get("status","pending"),r.get("count",""),r.get("last_attempt",""),r.get("last_success",""),r.get("error",""),source.get("directory",""),source.get("last_deep_scan","")])
+            writer.writerow([source["name"],source.get("city",""),source["url"],r.get("status","pending"),r.get("count",""),r.get("last_attempt",""),r.get("last_success",""),r.get("error",""),source.get("directory",""),source.get("last_deep_scan",""),json.dumps(r.get("parser_attempts",{}),sort_keys=True)])
     # Refresh a bounded slice of submission/publication evidence while collecting,
     # not during the morning publish. Include prior published records as well.
     rows=merged_rows(cfg,state,output) if output is not None else merged_rows(cfg,state,None)
@@ -1484,7 +1548,12 @@ def collect(cfg,state_dir,output=None):
         "priority_campuses_scanned":sum(s.get("scan_depth")=="deep" for s in selected),
         "aishe_seed_domains":sum(bool(s.get("aishe_id")) for s in registry.values()),
         "sources_returning_no_rows":success-productive_sources,"cfp":cfp_stats,"organizer_submissions":organizer_stats,
-        "sources_failed":len(sources)-success}
+        "sources_failed":len(sources)-success,
+        "parser_attempts":dict(parser_stats),
+        "registry_unattempted":sum(not scan_report.get(v["url"],{}).get("last_attempt") for v in registry.values()),
+        "registry_successfully_reached":sum(bool(scan_report.get(v["url"],{}).get("last_success")) for v in registry.values()),
+        "merged_unique_upcoming":len(rows),
+        "collection_note":"Parser attempts may overlap; no-event sources are not necessarily parsing failures."}
     state["last_collection"]=report
     if results_count:state["last_productive_collection"]=report["completed_at"]
     history=state.setdefault("collection_history",[])

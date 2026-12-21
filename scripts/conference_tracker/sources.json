@@ -1,5 +1,5 @@
 {
-  "institutions_per_day": 250,
+  "institutions_per_day": 400,
   "max_pages_per_institution": 36,
   "request_timeout_seconds": 12,
   "workers": 12,
