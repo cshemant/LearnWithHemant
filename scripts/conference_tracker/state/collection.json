@@ -1,25 +1,25 @@
 {
-  "collected_at": "2026-12-21T08:14:43.491002+05:30",
-  "completed_at": "2026-12-21T08:26:22.787520+05:30",
-  "registry_size": 34099,
-  "sources_attempted": 251,
-  "sources_successful": 165,
+  "collected_at": "2026-12-21T19:07:09.263480+05:30",
+  "completed_at": "2026-12-21T19:20:51.880639+05:30",
+  "registry_size": 34116,
+  "sources_attempted": 315,
+  "sources_successful": 223,
   "institutions_scanned": 250,
-  "raw_rows_today": 4,
+  "raw_rows_today": 105,
   "search_api_enabled": false,
   "search_attempts": 0,
   "search_errors": 0,
-  "productive_sources": 3,
+  "productive_sources": 51,
   "search_successful_with_events": 0,
-  "institutions_scanned_ever": 3953,
+  "institutions_scanned_ever": 4119,
   "priority_campuses_scanned": 40,
   "aishe_seed_domains": 32712,
-  "sources_returning_no_rows": 162,
+  "sources_returning_no_rows": 172,
   "cfp": {
     "listed": 47,
-    "attempted": 20,
+    "attempted": 10,
     "verified": 0,
-    "errors": 20,
+    "errors": 10,
     "cached": 47
   },
   "organizer_submissions": {
@@ -29,5 +29,5 @@
     "verified": 0,
     "errors": 0
   },
-  "sources_failed": 86
+  "sources_failed": 92
 }
