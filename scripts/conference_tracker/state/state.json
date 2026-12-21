@@ -122,9 +122,9 @@
     },
     "amity.edu": {
       "kind": "institution",
-      "url": "https://www.amity.edu/bengaluru/",
+      "url": "https://www.amity.edu/raipur/",
       "name": "Amity University",
-      "city": "Bengaluru",
+      "city": "Raipur",
       "last_scan": "2026-12-20",
       "directory": "UGC",
       "institution_type": "Private university",
@@ -1133,10 +1133,11 @@
       "url": "https://quantumuniversity.edu.in/",
       "name": "Quantum University",
       "city": "Dehradun",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "rkdf.ac.in": {
       "kind": "institution",
@@ -2254,20 +2255,22 @@
       "url": "https://www.aksuniversity.ac.in/",
       "name": "A.K.S. University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "agu.edu.in": {
       "kind": "institution",
       "url": "http://agu.edu.in/",
       "name": "A.P.G. (Alakh Prakash Goyal) Shimla University",
       "city": "Shimla",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "ktu.edu.in": {
       "kind": "institution",
@@ -2371,10 +2374,12 @@
       "url": "https://www.adaniuni.ac.in/",
       "name": "Adani University",
       "city": "Ahmedabad",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "acu.edu.in": {
       "kind": "institution",
@@ -2663,22 +2668,25 @@
       "url": "https://anjaneyauniversity.ac.in/",
       "name": "Anjaneya University",
       "city": "Raipur",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "annauniv.edu": {
       "kind": "institution",
       "url": "http://www.annauniv.edu/",
       "name": "Anna University",
       "city": "Chennai",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Tamil Nadu",
-      "aishe_id": "C-25071"
+      "aishe_id": "C-25071",
+      "scan_depth": "broad"
     },
     "anurag.edu.in": {
       "kind": "institution",
@@ -2750,10 +2758,12 @@
       "url": "http://akubihar.ac.in/",
       "name": "Aryabhatta Knowledge University",
       "city": "Patna",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "auindia.ac.in": {
       "kind": "institution",
@@ -2987,12 +2997,13 @@
       "url": "https://www.audisankara.ac.in/",
       "name": "Audisankara (Deemed to be University)",
       "city": "Tirupati",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Deemed university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Andhra Pradesh",
-      "aishe_id": "C-26855"
+      "aishe_id": "C-26855",
+      "scan_depth": "broad"
     },
     "auniv.in": {
       "kind": "institution",
@@ -3108,12 +3119,13 @@
       "url": "http://www.bfuhs.ac.in/",
       "name": "Baba Farid University of Health Sciences",
       "city": "Faridkot",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Punjab",
-      "aishe_id": "C-29137"
+      "aishe_id": "C-29137",
+      "scan_depth": "broad"
     },
     "bgsbu.ac.in": {
       "kind": "institution",
@@ -3782,9 +3794,9 @@
     },
     "uoc.ac.in": {
       "kind": "institution",
-      "url": "http://www.uoc.ac.in/",
+      "url": "https://uoc.ac.in/",
       "name": "Calicut University",
-      "city": "Calicut",
+      "city": "Malappuram",
       "last_scan": "2026-12-20",
       "directory": "UGC",
       "institution_type": "Government university",
@@ -3808,10 +3820,12 @@
       "url": "http://cpur.in/",
       "name": "Career Point University",
       "city": "Kota",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "cpuh.in": {
       "kind": "institution",
@@ -3979,10 +3993,11 @@
       "url": "http://cuo.ac.in/",
       "name": "Central University of Odisha",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "cup.ac.in": {
       "kind": "institution",
@@ -4229,10 +4244,11 @@
       "url": "https://www.cugujarat.ac.in/",
       "name": "Children's University",
       "city": "Gandhinagar",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "cvv.ac.in": {
       "kind": "institution",
@@ -4467,10 +4483,12 @@
       "url": "https://dlcsupva.ac.in/",
       "name": "Dada Lakhmi Chand State University of Performing and Visual Arts (SUPVA)",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "dsnlu.ac.in": {
       "kind": "institution",
@@ -4557,20 +4575,23 @@
       "url": "http://www.ddugu.edu.in/",
       "name": "Deen Dayal Upadhyay Gorakhpur University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "dpsru.edu.in": {
       "kind": "institution",
       "url": "http://dpsru.edu.in/",
       "name": "Delhi Pharmaceutical Sciences & Research University",
       "city": "New Delhi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "dseu.ac.in": {
       "kind": "institution",
@@ -4762,10 +4783,11 @@
       "url": "https://dypdpu.edu.in/",
       "name": "Dnyan Prasad Global University (Formerly Dr. D.Y. Patil Dnyan Prasad)",
       "city": "Pune",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "gov.ua.nic.in": {
       "kind": "institution",
@@ -4793,8 +4815,9 @@
       "url": "http://www. dknmu.org/",
       "name": "Dr K N Modi University",
       "city": "",
-      "last_scan": "2026-12-20",
-      "directory": "UGC"
+      "last_scan": "2026-12-21",
+      "directory": "UGC",
+      "scan_depth": "broad"
     },
     "ysrafu.ac.in": {
       "kind": "institution",
@@ -4879,10 +4902,12 @@
       "url": "http://dbranlu.ac.in/",
       "name": "Dr. B.R. Ambedkar National Law University",
       "city": "Sonipat",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "dbrau.ac.in": {
       "kind": "institution",
@@ -5256,10 +5281,11 @@
       "url": "http://www.eternaluniversity.edu.i/",
       "name": "Eternal University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "ethicsuniversityuk.com": {
       "kind": "institution",
@@ -5441,10 +5467,11 @@
       "url": "https://www.galgotiasuniversity.edu.in/",
       "name": "Galgotias University",
       "city": "Greater Noida",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "giet.edu": {
       "kind": "institution",
@@ -5475,16 +5502,17 @@
       "url": "https://www.gandhinagaruni.ac.in/",
       "name": "Gandhinagar University",
       "city": "Gandhinagar",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "gmuniversity.ac.in": {
       "kind": "institution",
-      "url": "http://www.gmuniversity.ac.in/",
+      "url": "https://www.gmuniversity.ac.in/",
       "name": "Gangadhar Meher University",
-      "city": "",
+      "city": "Sambalpur",
       "last_scan": "2026-12-20",
       "directory": "UGC",
       "institution_type": "Government university",
@@ -5539,10 +5567,11 @@
       "url": "https://www.gbu.ac.in/",
       "name": "Gautam Buddha University",
       "city": "Greater Noida",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "gvpihlr.in": {
       "kind": "institution",
@@ -5834,10 +5863,11 @@
       "url": "https://www.gjust.ac.in/",
       "name": "Guru Jambeshwar University of Science and Technology",
       "city": "Delhi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "gurukashiuniversity.in": {
       "kind": "institution",
@@ -5901,7 +5931,7 @@
     },
     "gkv.ac.in": {
       "kind": "institution",
-      "url": "http://www.gkv.ac.in/",
+      "url": "https://www.gkv.ac.in/",
       "name": "Gurukul Kangri Vidyapeeth",
       "city": "Haridwar",
       "last_scan": "2026-12-20",
@@ -6088,12 +6118,13 @@
       "url": "https://www.homoeopathyuniversity.org/",
       "name": "Homoeopathy University",
       "city": "Jaipur",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Rajasthan",
-      "aishe_id": "C-16457"
+      "aishe_id": "C-16457",
+      "scan_depth": "broad"
     },
     "hrit.ac.in": {
       "kind": "institution",
@@ -6224,10 +6255,11 @@
       "url": "https://iihmr.edu.in/",
       "name": "IIHMR University",
       "city": "Jaipur",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "iilm.edu": {
       "kind": "institution",
@@ -6278,10 +6310,12 @@
       "url": "https://www.iiuler.com/",
       "name": "India International University of Legal Education and Research",
       "city": "Goa",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "iari.res.in": {
       "kind": "institution",
@@ -6300,10 +6334,11 @@
       "url": "http://www.iacs.res.in/",
       "name": "Indian Association for the Cultivation of Science (IACS)",
       "city": "Kolkata",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Deemed university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "iihs.co.in": {
       "kind": "institution",
@@ -6514,10 +6549,11 @@
       "url": "https://indrashiluniversity.edu.in/",
       "name": "Indrashil University",
       "city": "Kadi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "iiuedu.in": {
       "kind": "institution",
@@ -6554,7 +6590,7 @@
     },
     "iitram.ac.in": {
       "kind": "institution",
-      "url": "http://iitram.ac.in/",
+      "url": "https://iitram.ac.in/",
       "name": "Institute of Infrastructure Technology Research and Management",
       "city": "Ahmedabad",
       "last_scan": "2026-12-20",
@@ -6853,10 +6889,12 @@
       "url": "https://jlu.edu.in/",
       "name": "Jagran Lakecity University",
       "city": "Bhopal",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "jmau.ac.in": {
       "kind": "institution",
@@ -6958,7 +6996,7 @@
       "kind": "institution",
       "url": "https://jncu.ac.in/",
       "name": "Jananayak Chandrashekhar University",
-      "city": "",
+      "city": "Ballia",
       "last_scan": "2026-12-20",
       "directory": "UGC",
       "institution_type": "Government university",
@@ -7845,10 +7883,12 @@
       "url": "https://www.kletech.ac.in/",
       "name": "KLE Technological University",
       "city": "Hubballi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "kuk.karnataka.gov.in": {
       "kind": "institution",
@@ -8279,10 +8319,11 @@
       "url": "https://mvvu.ac.in/",
       "name": "Maa Vindhyavasini University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "mmmut.ac.in": {
       "kind": "institution",
@@ -8417,10 +8458,11 @@
       "url": "https://mku.ac.in/",
       "name": "Mahakaushal University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "mssv.ac.in": {
       "kind": "institution",
@@ -8437,10 +8479,12 @@
       "url": "http://www.muhsnashik.com/",
       "name": "Maharahtra University of Health Sciences",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "mvgu.ac.in": {
       "kind": "institution",
@@ -8650,10 +8694,12 @@
       "url": "https://mssu.ac.in/",
       "name": "Maharashtra State Skills University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "mvsu.ac.in": {
       "kind": "institution",
@@ -8742,10 +8788,12 @@
       "url": "http://www.mdsuajmer.ac.in/",
       "name": "Maharshi Dayanand Saraswati University",
       "city": "Ajmer",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "mdurohtak.ac.in": {
       "kind": "institution",
@@ -9039,10 +9087,11 @@
       "url": "https://mru.edu.in/",
       "name": "Manav Rachna University",
       "city": "Faridabad",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "mandsauruniversity.edu.in": {
       "kind": "institution",
@@ -9616,10 +9665,11 @@
       "url": "http://www.niepa.ac.in/",
       "name": "National Institute of Educational Planning and Administration (NIEPA)",
       "city": "New Delhi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Deemed university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "nielit.gov.in": {
       "kind": "institution",
@@ -9638,12 +9688,13 @@
       "url": "https://www.nitttrchd.ac.in/",
       "name": "National Institute of Technical Teachers Training & Research (NITTTR)",
       "city": "Chandigarh",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Deemed university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Chandigarh",
-      "aishe_id": "C-29316"
+      "aishe_id": "C-29316",
+      "scan_depth": "broad"
     },
     "nitttrbpl.ac.in": {
       "kind": "institution",
@@ -9663,10 +9714,11 @@
       "url": "https://www.nitttrc.ac.in/",
       "name": "National Institute of Technical Teachers Training & Research (NITTTR)",
       "city": "Chennai",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Deemed university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "nitttrkol.ac.in": {
       "kind": "institution",
@@ -10160,12 +10212,13 @@
       "url": "https://www.osmania.ac.in/",
       "name": "Osmania University",
       "city": "Hyderabad",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Telangana",
-      "aishe_id": "C-26025"
+      "aishe_id": "C-26025",
+      "scan_depth": "broad"
     },
     "pkdasuniversity.net": {
       "kind": "institution",
@@ -10246,10 +10299,11 @@
       "url": "https://puchd.ac.in/",
       "name": "Panjab University",
       "city": "Chandigarh",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "paruluniversity.ac.in": {
       "kind": "institution",
@@ -10279,12 +10333,14 @@
       "url": "https://www.pdm.ac.in/",
       "name": "PDM University",
       "city": "Aurangabad",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Haryana",
-      "aishe_id": "C-30724"
+      "aishe_id": "C-30724",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "peoplesuniversity.edu.in": {
       "kind": "institution",
@@ -10375,10 +10431,12 @@
       "url": "http://www.plastindia.edu.in/",
       "name": "Plastindia International University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "prist.ac.in": {
       "kind": "institution",
@@ -10941,10 +10999,12 @@
       "url": "https://rbbsu.edu.in/",
       "name": "Ras Bihari Bose Subharti university",
       "city": "Dehradun",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "nagpuruniversity.ac.in": {
       "kind": "institution",
@@ -10992,22 +11052,25 @@
       "url": "https://rayatbahrahsp.com/",
       "name": "Rayat Bahra Professional University, Hoshiarpur",
       "city": "Chandigarh",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Punjab",
-      "aishe_id": "C-31036"
+      "aishe_id": "C-31036",
+      "scan_depth": "broad"
     },
     "rayatbahrauniversity.edu.in": {
       "kind": "institution",
       "url": "https://rayatbahrauniversity.edu.in/",
       "name": "Rayat Bahra University",
       "city": "Mohali",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "renaissance.ac.in": {
       "kind": "institution",
@@ -11251,10 +11314,11 @@
       "url": "https://sanskaramuniversity.in/",
       "name": "Sanskaram University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "sanskriti.edu.in": {
       "kind": "institution",
@@ -11306,7 +11370,7 @@
       "kind": "institution",
       "url": "http://sliet.ac.in/",
       "name": "Sant Longowal Institute of Engineering and Technology",
-      "city": "",
+      "city": "Sangrur",
       "last_scan": "2026-12-20",
       "directory": "UGC",
       "institution_type": "Deemed university",
@@ -11602,12 +11666,14 @@
       "url": "http://www.sastra.edu/",
       "name": "Shanmugha Arts Science Technology & Research Academy (SASTRA)",
       "city": "Thanjavur",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Deemed university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Tamil Nadu",
-      "aishe_id": "C-44817"
+      "aishe_id": "C-44817",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "sharda.ac.in": {
       "kind": "institution",
@@ -11728,10 +11794,11 @@
       "url": "http://www.ssus.ac.in/",
       "name": "Shree Sankaracharaya University of Sanskrit",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "sssu.ac.in": {
       "kind": "institution",
@@ -11760,10 +11827,11 @@
       "url": "https://shridavarauniversity.com/",
       "name": "Shri Davara University",
       "city": "Raipur",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "sdmuniversity.edu.in": {
       "kind": "institution",
@@ -11974,10 +12042,12 @@
       "url": "https://sibsagaruniversity.ac.in/",
       "name": "Sibsagar University",
       "city": "Sibsāgar",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "suksn.edu.in": {
       "kind": "institution",
@@ -12106,10 +12176,12 @@
       "url": "http://www.spu.ac/",
       "name": "Sikkim Professional University (Formerly Vinayaka Missions Sikkim University)",
       "city": "Gangtok",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "spusikkim.edu.in": {
       "kind": "institution",
@@ -12136,10 +12208,12 @@
       "url": "https://cus.ac.in/",
       "name": "Sikkim University",
       "city": "Gangtok",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "soa.ac.in": {
       "kind": "institution",
@@ -12167,7 +12241,7 @@
     },
     "silveroakuni.ac.in": {
       "kind": "institution",
-      "url": "https://www.silveroakuni.ac.in/",
+      "url": "https://silveroakuni.ac.in/",
       "name": "Silver Oak University",
       "city": "Ahmedabad",
       "last_scan": "2026-12-20",
@@ -12249,10 +12323,11 @@
       "url": "https://www.smdu.edu.in/",
       "name": "Smt. Manjira Devi University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "sndt.ac.in": {
       "kind": "institution",
@@ -12296,10 +12371,11 @@
       "url": "https://sau.int/",
       "name": "South Asian University",
       "city": "New Delhi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "himalayiyauniversity.in": {
       "kind": "institution",
@@ -12358,10 +12434,11 @@
       "url": "https://www.sbup.edu.in/",
       "name": "Sri Balaji University, Pune",
       "city": "Mumbai",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "sbvu.ac.in": {
       "kind": "institution",
@@ -12615,12 +12692,13 @@
       "url": "https://svuniversity.ac.in/",
       "name": "Sri Venkateswaraa University",
       "city": "Chittoor",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Andhra Pradesh",
-      "aishe_id": "C-56831"
+      "aishe_id": "C-56831",
+      "scan_depth": "broad"
     },
     "ssuhs.in": {
       "kind": "institution",
@@ -12788,24 +12866,27 @@
       "url": "http://www.raubikaner.org/",
       "name": "Swami Keshwanand Rajasthan Agricultural University",
       "city": "Bikaner",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Rajasthan",
-      "aishe_id": "C-51823"
+      "aishe_id": "C-51823",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "srhu.edu.in": {
       "kind": "institution",
       "url": "https://www.srhu.edu.in/",
       "name": "Swami Rama Himalayan University",
       "city": "Dehradun",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Uttarakhand",
-      "aishe_id": "C-24543"
+      "aishe_id": "C-24543",
+      "scan_depth": "broad"
     },
     "srtmun.org": {
       "kind": "institution",
@@ -12907,7 +12988,7 @@
     },
     "siu.edu.in": {
       "kind": "institution",
-      "url": "http://www.siu.edu.in/",
+      "url": "https://www.siu.edu.in/",
       "name": "Symbiosis International University",
       "city": "Pune",
       "last_scan": "2026-12-20",
@@ -12942,10 +13023,11 @@
       "url": "https://tsm.edu.in/",
       "name": "T. S. Mishra University",
       "city": "Lucknow",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "tmbu.org": {
       "kind": "institution",
@@ -12973,10 +13055,12 @@
       "url": "http://www.tnfu.org.in/university/wp/",
       "name": "Tamil Nadu Fisheries University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "tnou.ac.in": {
       "kind": "institution",
@@ -13275,10 +13359,11 @@
       "url": "http://nagaland.net.in/",
       "name": "The Global Open University",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "theglobaluniversity.edu.in": {
       "kind": "institution",
@@ -13337,10 +13422,11 @@
       "url": "https://www.iumizoram.edu.in/",
       "name": "The Institute of Chartered Financial Analysts of India University",
       "city": "Aizawl",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "iumeghalaya.edu.in": {
       "kind": "institution",
@@ -13455,7 +13541,7 @@
       "kind": "institution",
       "url": "https://www.svkmnmimsgu.ac.in/",
       "name": "The SVKM NMIMS Global University",
-      "city": "Mumbai",
+      "city": "Dhule",
       "last_scan": "2026-12-20",
       "directory": "UGC",
       "institution_type": "Private university",
@@ -13552,10 +13638,12 @@
       "url": "http://www.tumkuruniversity.ac.in/",
       "name": "Tumkur University",
       "city": "Tumakuru",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "upvetuniv.edu.in": {
       "kind": "institution",
@@ -13643,12 +13731,13 @@
       "url": "http://www.uasd.edu/",
       "name": "University of Agricultural Sciences Dharwad",
       "city": "Dharwad",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Karnataka",
-      "aishe_id": "C-30813"
+      "aishe_id": "C-30813",
+      "scan_depth": "broad"
     },
     "uasmandya.co.in": {
       "kind": "institution",
@@ -13708,11 +13797,11 @@
       "url": "https://uem.edu.in/uem-kolkata/",
       "name": "University of Engineering and Management",
       "city": "Kolkata",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
-      "scan_depth": "deep",
+      "scan_depth": "broad",
       "last_deep_scan": "2026-12-20"
     },
     "ugb.ac.in": {
@@ -13742,10 +13831,12 @@
       "url": "https://uohyd.ac.in/",
       "name": "University of Hyderabad",
       "city": "Hyderabad",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "uok.ac.in": {
       "kind": "institution",
@@ -13877,10 +13968,11 @@
       "url": "https://www.upums.ac.in/",
       "name": "Uttar Pradesh University of Medical Sciences",
       "city": "",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "uau.ac.in": {
       "kind": "institution",
@@ -13974,10 +14066,12 @@
       "url": "http://www.vbspu.ac.in/",
       "name": "Veer Bahadur Singh Purvanchal University",
       "city": "Jaunpur",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "uuhf.ac.in": {
       "kind": "institution",
@@ -14107,12 +14201,13 @@
       "url": "http://www.vtu.ac.in/",
       "name": "Vesveswaraiah Technological University",
       "city": "Belagavi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Government university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
       "state": "Karnataka",
-      "aishe_id": "C-1368"
+      "aishe_id": "C-1368",
+      "scan_depth": "broad"
     },
     "vidhyadeepuni.ac.in": {
       "kind": "institution",
@@ -14144,10 +14239,11 @@
       "url": "https://vidyashilp.edu.in/",
       "name": "Vidyashilp University",
       "city": "Bengaluru",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "broad"
     },
     "vignan.ac.in": {
       "kind": "institution",
@@ -14246,11 +14342,11 @@
       "url": "https://www.vupune.ac.in/",
       "name": "Vishwakarma University",
       "city": "Pune",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
       "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
-      "scan_depth": "deep",
+      "scan_depth": "broad",
       "last_deep_scan": "2026-12-20"
     },
     "visvabharati.ac.in": {
@@ -14380,10 +14476,12 @@
       "url": "https://xup.ac.in/",
       "name": "Xavier University, Digha Ghat",
       "city": "Patna",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "UGC",
       "institution_type": "Private university",
-      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0"
+      "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "xub.edu.in": {
       "kind": "institution",
@@ -14641,11 +14739,12 @@
       "url": "https://meri.edu.in/meri",
       "name": "Management Education & Research Institute",
       "city": "New Delhi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
       "state": "Delhi",
       "aishe_id": "C-32918",
-      "institution_type": "Other institution"
+      "institution_type": "Other institution",
+      "scan_depth": "broad"
     },
     "ajimmangalore.ac.in": {
       "kind": "institution",
@@ -15002,8 +15101,9 @@
       "url": "http://edu.iift.ac.in/",
       "name": "Indian Institute of Foreign Trade",
       "city": "New Delhi",
-      "last_scan": "2026-12-20",
-      "directory": "ROR"
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "broad"
     },
     "pimsmmm.com": {
       "kind": "institution",
@@ -15182,8 +15282,9 @@
       "url": "https://dspmuranchi.ac.in/",
       "name": "Dr. Shyama Prasad Mukherjee University",
       "city": "Ranchi",
-      "last_scan": "2026-12-20",
-      "directory": "ROR"
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "broad"
     },
     "sbcollege.ac.in": {
       "kind": "institution",
@@ -15276,8 +15377,10 @@
       "url": "http://www.karnataka.gov.in/gdcrib/pages/home.aspx",
       "name": "Government Dental College & Research Institute",
       "city": "Bengaluru",
-      "last_scan": "2026-12-20",
-      "directory": "ROR"
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "jayadevacardiology.com": {
       "kind": "institution",
@@ -15292,8 +15395,9 @@
       "url": "http://www.ppisr.res.in/",
       "name": "Poornaprajna Institute of Scientific Research",
       "city": "Bengaluru",
-      "last_scan": "2026-12-20",
-      "directory": "ROR"
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "broad"
     },
     "iimshillong.ac.in": {
       "kind": "institution",
@@ -15567,8 +15671,10 @@
       "url": "http://www.dalitstudies.org.in/",
       "name": "Indian Institute of Dalit Studies",
       "city": "New Delhi",
-      "last_scan": "2026-12-20",
-      "directory": "ROR"
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "ediindia.org": {
       "kind": "institution",
@@ -15834,8 +15940,10 @@
       "url": "http://governmentmedicalcollege.org/",
       "name": "Government Medical College",
       "city": "Latur",
-      "last_scan": "2026-12-20",
-      "directory": "ROR"
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
     },
     "tmctkd.ac.in": {
       "kind": "institution",
@@ -15986,11 +16094,12 @@
       "url": "https://mgit.ac.in/",
       "name": "Mahatma Gandhi Institute of Technology",
       "city": "Hyderabad",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
       "state": "Telangana",
       "aishe_id": "C-19793",
-      "institution_type": "Other institution"
+      "institution_type": "Other institution",
+      "scan_depth": "broad"
     },
     "rips.ac.in": {
       "kind": "institution",
@@ -17759,7 +17868,8 @@
       "aishe_id": "C-26947",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "aitskadapa.ac.in": {
       "kind": "institution",
@@ -17870,7 +17980,8 @@
       "aishe_id": "C-27015",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "audisankarait.ac.in": {
       "kind": "institution",
@@ -20519,7 +20630,8 @@
       "aishe_id": "C-27009",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "sriharshini.com": {
       "kind": "institution",
@@ -21316,7 +21428,8 @@
       "aishe_id": "C-17969",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "giet.ac.in": {
       "kind": "institution",
@@ -25191,7 +25304,7 @@
       "kind": "institution",
       "url": "https://www.mtieat.org/",
       "name": "Mother Theresa Institute of Engineering & Technology, Palamaner",
-      "city": "Chittoor",
+      "city": "Palmaner",
       "state": "Andhra Pradesh",
       "aishe_id": "C-26938",
       "directory": "AISHE 2022-23",
@@ -28372,7 +28485,8 @@
       "aishe_id": "C-32824",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "svdegreecollegebhimadole.in": {
       "kind": "institution",
@@ -28813,7 +28927,8 @@
       "aishe_id": "C-24899",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "satyacollegeofeducation.in": {
       "kind": "institution",
@@ -33332,7 +33447,8 @@
       "aishe_id": "C-24786",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gdcsullurpet.edu.in": {
       "kind": "institution",
@@ -35011,7 +35127,8 @@
       "aishe_id": "C-24823",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vrcollegeofeducation.org": {
       "kind": "institution",
@@ -37444,9 +37561,9 @@
     },
     "bbec.ac.in": {
       "kind": "institution",
-      "url": "https://www.bbec.ac.in/",
+      "url": "https://bbec.ac.in/",
       "name": "BINESWAR BRAHMA ENGINEERING COLLEGE",
-      "city": "Kokrajhar",
+      "city": "Assam",
       "state": "Assam",
       "aishe_id": "C-49906",
       "directory": "AISHE 2022-23",
@@ -39378,7 +39495,8 @@
       "aishe_id": "C-48738",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "isbm-g.com": {
       "kind": "institution",
@@ -48861,7 +48979,8 @@
       "aishe_id": "C-43236",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "pmsc.ac.in": {
       "kind": "institution",
@@ -49038,7 +49157,8 @@
       "aishe_id": "C-59211",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "rpcolleges.org": {
       "kind": "institution",
@@ -50041,7 +50161,8 @@
       "aishe_id": "C-55747",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "rcegaya.in": {
       "kind": "institution",
@@ -53856,7 +53977,8 @@
       "aishe_id": "C-61385",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "csitdurg.in": {
       "kind": "institution",
@@ -62193,7 +62315,8 @@
       "aishe_id": "C-30824",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gcp.goa.gov.in": {
       "kind": "institution",
@@ -62281,7 +62404,8 @@
       "aishe_id": "C-35081",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gcq.ac.in": {
       "kind": "institution",
@@ -63458,7 +63582,8 @@
       "aishe_id": "C-45040",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "pmect.com": {
       "kind": "institution",
@@ -66023,7 +66148,8 @@
       "aishe_id": "C-58070",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "drscpebped.org": {
       "kind": "institution",
@@ -66567,7 +66693,8 @@
       "aishe_id": "C-53500",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gokulglobaluniversity.ac.in": {
       "kind": "institution",
@@ -66889,7 +67016,8 @@
       "aishe_id": "C-614",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "rofelmba.org": {
       "kind": "institution",
@@ -70896,7 +71024,8 @@
       "aishe_id": "C-65726",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mdscpbr.org": {
       "kind": "institution",
@@ -79180,7 +79309,8 @@
       "aishe_id": "C-52635",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "lppimlt.bhaikakauniv.edu.in": {
       "kind": "institution",
@@ -93219,7 +93349,8 @@
       "aishe_id": "C-11415",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "kcinstitutes.in": {
       "kind": "institution",
@@ -97567,7 +97698,8 @@
       "aishe_id": "C-51584",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "agnursingcollege.in": {
       "kind": "institution",
@@ -98695,7 +98827,8 @@
       "aishe_id": "C-44441",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "hazaribagmedicalcollege.org": {
       "kind": "institution",
@@ -101690,7 +101823,8 @@
       "aishe_id": "C-67805",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "aristotleinstitution.com": {
       "kind": "institution",
@@ -101767,7 +101901,8 @@
       "aishe_id": "C-52318",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "asnssbdsrbedclg.com": {
       "kind": "institution",
@@ -102542,7 +102677,8 @@
       "aishe_id": "C-1284",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "alvashomoeopathic.com": {
       "kind": "institution",
@@ -105089,7 +105225,8 @@
       "aishe_id": "C-9832",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "bit-bangalore.edu.in": {
       "kind": "institution",
@@ -105745,7 +105882,8 @@
       "aishe_id": "C-1261",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "bhuvancollegeofnursing.com": {
       "kind": "institution",
@@ -107321,7 +107459,8 @@
       "aishe_id": "C-67507",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "caias.in": {
       "kind": "institution",
@@ -109998,7 +110137,8 @@
       "aishe_id": "C-60910",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gmitmandya.in": {
       "kind": "institution",
@@ -114482,7 +114622,8 @@
       "aishe_id": "C-62535",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "ktbedindi.com": {
       "kind": "institution",
@@ -116727,7 +116868,8 @@
       "aishe_id": "C-40345",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "msrcasc.edu.in": {
       "kind": "institution",
@@ -116838,7 +116980,8 @@
       "aishe_id": "C-51522",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "malava.in": {
       "kind": "institution",
@@ -117017,7 +117160,8 @@
       "aishe_id": "C-21188",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mesinstitutions.in": {
       "kind": "institution",
@@ -119157,7 +119301,8 @@
       "aishe_id": "C-1345",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "pgcollegeofnursing.ac.in": {
       "kind": "institution",
@@ -124799,7 +124944,8 @@
       "aishe_id": "C-16985",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "saraswathilawcollegecta.webs.com": {
       "kind": "institution",
@@ -126556,7 +126702,8 @@
       "aishe_id": "C-26744",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "bgssringeri.org": {
       "kind": "institution",
@@ -126908,7 +127055,8 @@
       "aishe_id": "C-17733",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "sjmacwchitradurga.com": {
       "kind": "institution",
@@ -130088,7 +130236,8 @@
       "aishe_id": "C-9876",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vsgcollege.org": {
       "kind": "institution",
@@ -130574,7 +130723,8 @@
       "aishe_id": "C-1257",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vijayanagarcollegeofnursing.com": {
       "kind": "institution",
@@ -132620,7 +132770,8 @@
       "aishe_id": "C-8263",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "cetcollege.org": {
       "kind": "institution",
@@ -132895,7 +133046,8 @@
       "aishe_id": "C-61517",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "co-operativenursingcollege.com": {
       "kind": "institution",
@@ -132985,7 +133137,8 @@
       "aishe_id": "C-43309",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "caschelakkara.ihrd.ac.in": {
       "kind": "institution",
@@ -132996,7 +133149,8 @@
       "aishe_id": "C-8096",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "caskozhikode.ihrd.ac.in": {
       "kind": "institution",
@@ -135100,7 +135254,8 @@
       "aishe_id": "C-8114",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gasckkd.ac.in": {
       "kind": "institution",
@@ -135566,7 +135721,7 @@
       "kind": "institution",
       "url": "https://www.gecwyd.ac.in/",
       "name": "Govt. College of Engineering, Wayanad, P.O. Thalappuzha, Mananthavady",
-      "city": "Wayanad",
+      "city": "Mananthavady",
       "state": "Kerala",
       "aishe_id": "C-43889",
       "directory": "AISHE 2022-23",
@@ -138688,7 +138843,8 @@
       "aishe_id": "C-48175",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mesams.com": {
       "kind": "institution",
@@ -139676,7 +139832,8 @@
       "aishe_id": "C-43706",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mttcedakulam.ac.in": {
       "kind": "institution",
@@ -139698,7 +139855,8 @@
       "aishe_id": "C-11562",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mcas.ac.in": {
       "kind": "institution",
@@ -140127,7 +140285,7 @@
     },
     "naipunnya.ac.in": {
       "kind": "institution",
-      "url": "http://www.naipunnya.ac.in/",
+      "url": "https://naipunnya.ac.in/",
       "name": "NAIPUNNYA INSTITUTE OF MANAGEMENT AND INFORMATION TECHNOLOGY, KORATTY",
       "city": "Thrissur",
       "state": "Kerala",
@@ -140504,7 +140662,8 @@
       "aishe_id": "C-43860",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "naipunnya.in": {
       "kind": "institution",
@@ -141124,7 +141283,8 @@
       "aishe_id": "C-44471",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "psmdentalcollege.org": {
       "kind": "institution",
@@ -142955,7 +143115,8 @@
       "aishe_id": "C-55626",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "devagiricollege.org": {
       "kind": "institution",
@@ -143902,7 +144063,8 @@
       "aishe_id": "C-61882",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "stthomaskannur.ac.in": {
       "kind": "institution",
@@ -144811,9 +144973,9 @@
     },
     "keralauniversity.ac.in": {
       "kind": "institution",
-      "url": "https://www.keralauniversity.ac.in/",
+      "url": "https://keralauniversity.ac.in/",
       "name": "UNIVERSITY INSTITUTE OF TECHNOLOGY MANNAR",
-      "city": "Alappuzha",
+      "city": "Thiruvananthapuram",
       "state": "Kerala",
       "aishe_id": "C-60293",
       "directory": "AISHE 2022-23",
@@ -144929,7 +145091,8 @@
       "aishe_id": "C-44481",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "ucet.ac.in": {
       "kind": "institution",
@@ -144974,7 +145137,8 @@
       "aishe_id": "C-11782",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "universitycollege.ac.in": {
       "kind": "institution",
@@ -146571,7 +146735,8 @@
       "aishe_id": "C-29705",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "skitm.in": {
       "kind": "institution",
@@ -149187,7 +149352,8 @@
       "aishe_id": "C-31253",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gits.org.in": {
       "kind": "institution",
@@ -149198,7 +149364,8 @@
       "aishe_id": "C-36198",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "giessendhwa.com": {
       "kind": "institution",
@@ -158990,7 +159157,8 @@
       "aishe_id": "C-65497",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "shriramcollegeporsa.com": {
       "kind": "institution",
@@ -159755,7 +159923,7 @@
     },
     "sirtspharmacy.ac.in": {
       "kind": "institution",
-      "url": "https://www.sirtspharmacy.ac.in/",
+      "url": "http://www.sirtspharmacy.ac.in/",
       "name": "Sagar Institute of Research, Technology & Science-Pharmacy, Near ISRO, Ayodhya Nagar, By Pass Road, Bhopal - 462041",
       "city": "Bhopal",
       "state": "Madhya Pradesh",
@@ -161864,7 +162032,8 @@
       "aishe_id": "C-58039",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "ucawaidhan.com": {
       "kind": "institution",
@@ -162330,7 +162499,8 @@
       "aishe_id": "C-36089",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vardhamancollege.org": {
       "kind": "institution",
@@ -162623,7 +162793,8 @@
       "aishe_id": "C-29769",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vishnurajoriyacollege.com": {
       "kind": "institution",
@@ -164331,7 +164502,8 @@
       "aishe_id": "C-8875",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "spdm.ac.in": {
       "kind": "institution",
@@ -165898,7 +166070,8 @@
       "aishe_id": "C-33530",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "agnelschooloflaw.com": {
       "kind": "institution",
@@ -165964,7 +166137,8 @@
       "aishe_id": "C-13871",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "ahmednagarhomoeopathicmedicalcollege.org": {
       "kind": "institution",
@@ -169711,7 +169885,8 @@
       "aishe_id": "C-66678",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "chhatrpatishivajinightcollege.com": {
       "kind": "institution",
@@ -172779,7 +172954,8 @@
       "aishe_id": "C-11237",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "drkcollegekolhapur.org": {
       "kind": "institution",
@@ -174747,7 +174923,8 @@
       "aishe_id": "C-50615",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "espmcollegeofartsbidkin.in": {
       "kind": "institution",
@@ -175184,7 +175361,8 @@
       "aishe_id": "C-18860",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "globalvillegesolapur.com": {
       "kind": "institution",
@@ -177593,7 +177771,8 @@
       "aishe_id": "C-61033",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "abc.in": {
       "kind": "institution",
@@ -178039,7 +178218,8 @@
       "aishe_id": "C-35432",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "cosw.mvp.edu.in": {
       "kind": "institution",
@@ -178095,7 +178275,8 @@
       "aishe_id": "C-41726",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "svcepune.in": {
       "kind": "institution",
@@ -179415,7 +179596,8 @@
       "aishe_id": "C-34669",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "jkmvd.org": {
       "kind": "institution",
@@ -183554,9 +183736,9 @@
     },
     "mitaoe.ac.in": {
       "kind": "institution",
-      "url": "https://www.mitaoe.ac.in/",
+      "url": "https://mitaoe.ac.in/",
       "name": "MAEER's MIT Academy of Engineering, Alandi (Devachi), Dehu Phata, Taluka - Khed, District - Pune 412105",
-      "city": "Pune",
+      "city": "Alandi",
       "state": "Maharashtra",
       "aishe_id": "C-41725",
       "directory": "AISHE 2022-23",
@@ -184728,7 +184910,8 @@
       "aishe_id": "C-41663",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "garwarecollege.mespune.in": {
       "kind": "institution",
@@ -186210,7 +186393,8 @@
       "aishe_id": "C-42139",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mvpcpn.edu.in": {
       "kind": "institution",
@@ -186256,7 +186440,8 @@
       "aishe_id": "C-41705",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "kdspagri.mvp.edu.in": {
       "kind": "institution",
@@ -187707,7 +187892,8 @@
       "aishe_id": "C-33572",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "navnirmanedu.org": {
       "kind": "institution",
@@ -190999,7 +191185,8 @@
       "aishe_id": "C-18391",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "lawcollegephaltan.com": {
       "kind": "institution",
@@ -191667,7 +191854,8 @@
       "aishe_id": "C-41277",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "bhalchandragroupofinstitutes.com": {
       "kind": "institution",
@@ -192338,7 +192526,8 @@
       "aishe_id": "C-43108",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "rssc.edu.in": {
       "kind": "institution",
@@ -192604,7 +192793,8 @@
       "aishe_id": "C-34643",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "rgcnanded.org": {
       "kind": "institution",
@@ -194181,7 +194371,8 @@
       "aishe_id": "C-65651",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "smsmpitr.edu.in": {
       "kind": "institution",
@@ -195608,7 +195799,8 @@
       "aishe_id": "C-33781",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "snik.in": {
       "kind": "institution",
@@ -196132,7 +196324,8 @@
       "aishe_id": "C-66487",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "supriyadidisulecon.com": {
       "kind": "institution",
@@ -196589,7 +196782,8 @@
       "aishe_id": "C-58968",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "ssp.ac.in": {
       "kind": "institution",
@@ -196611,7 +196805,8 @@
       "aishe_id": "C-59876",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "srwc.raisoni.net": {
       "kind": "institution",
@@ -198852,7 +199047,8 @@
       "aishe_id": "C-62485",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "jascca.com": {
       "kind": "institution",
@@ -199237,7 +199433,8 @@
       "aishe_id": "C-34225",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "itcollege.org.in": {
       "kind": "institution",
@@ -199822,7 +200019,8 @@
       "aishe_id": "C-34612",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "amolakpharma.org": {
       "kind": "institution",
@@ -201452,7 +201650,8 @@
       "aishe_id": "C-33862",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "svkm-iot.ac.in": {
       "kind": "institution",
@@ -202583,7 +202782,8 @@
       "aishe_id": "C-34577",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "smtlrtcc.org": {
       "kind": "institution",
@@ -203858,7 +204058,8 @@
       "aishe_id": "C-18476",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "sdk-dentalcollege.com": {
       "kind": "institution",
@@ -204071,7 +204272,8 @@
       "aishe_id": "C-44585",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "tgpca.com": {
       "kind": "institution",
@@ -204326,7 +204528,8 @@
       "aishe_id": "C-33681",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "timscdrmumbai.in": {
       "kind": "institution",
@@ -210758,7 +210961,8 @@
       "aishe_id": "C-64483",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "assthcollege.co.in": {
       "kind": "institution",
@@ -212248,7 +212452,8 @@
       "aishe_id": "C-39589",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "chandbalicollege.co.in": {
       "kind": "institution",
@@ -212560,7 +212765,8 @@
       "aishe_id": "C-39763",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "dbcollege.in": {
       "kind": "institution",
@@ -212935,7 +213141,8 @@
       "aishe_id": "C-30164",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "drgsmsktcollege.webnode.com": {
       "kind": "institution",
@@ -213614,9 +213821,9 @@
     },
     "gcekbpatna.ac.in": {
       "kind": "institution",
-      "url": "https://www.gcekbpatna.ac.in/",
+      "url": "https://gcekbpatna.ac.in/",
       "name": "Government College of Engineering, Kalahandi",
-      "city": "Kalahandi",
+      "city": "Bhawānipatna",
       "state": "Odisha",
       "aishe_id": "C-30046",
       "directory": "AISHE 2022-23",
@@ -216071,7 +216278,7 @@
       "kind": "institution",
       "url": "https://www.niser.ac.in/",
       "name": "NATIONAL INSTITUTE OF SCIENCE EDUCATION AND RESEARCH",
-      "city": "Khordha",
+      "city": "Bhubaneswar",
       "state": "Odisha",
       "aishe_id": "C-45304",
       "directory": "AISHE 2022-23",
@@ -216508,7 +216715,8 @@
       "aishe_id": "C-40869",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "oimsodisha.in": {
       "kind": "institution",
@@ -217282,7 +217490,8 @@
       "aishe_id": "C-39689",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "raghunathjewdegreecollege.org": {
       "kind": "institution",
@@ -219965,7 +220174,8 @@
       "aishe_id": "C-6543",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "regencyengg.com": {
       "kind": "institution",
@@ -220110,7 +220320,8 @@
       "aishe_id": "C-6578",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "svmchrc.ac.in": {
       "kind": "institution",
@@ -227597,7 +227808,8 @@
       "aishe_id": "C-52362",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "satyaminstitutes.org": {
       "kind": "institution",
@@ -229468,7 +229680,8 @@
       "aishe_id": "C-29265",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "victoriagirlscollege.com": {
       "kind": "institution",
@@ -233641,7 +233854,8 @@
       "aishe_id": "C-25278",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "crmttcollege.co.in": {
       "kind": "institution",
@@ -235668,7 +235882,8 @@
       "aishe_id": "C-59901",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "geetanjalilawcollege.com": {
       "kind": "institution",
@@ -260318,7 +260533,8 @@
       "aishe_id": "C-37076",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "bhavani-ced.com": {
       "kind": "institution",
@@ -262185,7 +262401,8 @@
       "aishe_id": "C-24984",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "dhanamcollege.com": {
       "kind": "institution",
@@ -262718,7 +262935,8 @@
       "aishe_id": "C-36408",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "drsacedn.com": {
       "kind": "institution",
@@ -263309,7 +263527,8 @@
       "aishe_id": "C-45564",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gemhospital.com": {
       "kind": "institution",
@@ -263566,7 +263785,8 @@
       "aishe_id": "C-65421",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gamcngl.com": {
       "kind": "institution",
@@ -263599,7 +263819,8 @@
       "aishe_id": "C-49133",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gces.edu.in": {
       "kind": "institution",
@@ -264718,7 +264939,8 @@
       "aishe_id": "C-27034",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gcfakum.com": {
       "kind": "institution",
@@ -265665,7 +265887,8 @@
       "aishe_id": "C-14674",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "irttech.ac.in": {
       "kind": "institution",
@@ -265676,7 +265899,8 @@
       "aishe_id": "C-36974",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "islamiahwomensartsandsciencecollege.com": {
       "kind": "institution",
@@ -265721,7 +265945,8 @@
       "aishe_id": "C-54905",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "jnncollege.edu.in": {
       "kind": "institution",
@@ -266088,7 +266313,8 @@
       "aishe_id": "C-45443",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "jsarch.in": {
       "kind": "institution",
@@ -267727,7 +267953,8 @@
       "aishe_id": "C-41098",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "kailashwomenscollege.ac.in": {
       "kind": "institution",
@@ -268685,7 +268912,8 @@
       "aishe_id": "C-16477",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mkcebed.com": {
       "kind": "institution",
@@ -268896,7 +269124,8 @@
       "aishe_id": "C-45291",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mmeswc.edu.in": {
       "kind": "institution",
@@ -272565,7 +272794,7 @@
     },
     "psgitech.ac.in": {
       "kind": "institution",
-      "url": "https://www.psgitech.ac.in/",
+      "url": "https://psgitech.ac.in/",
       "name": "PSG INSTITUTE OF TECHNOLOGY AND APPLIED RESEARCH",
       "city": "Coimbatore",
       "state": "Tamil Nadu",
@@ -274122,7 +274351,8 @@
       "aishe_id": "C-35897",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "serfoji.in": {
       "kind": "institution",
@@ -276094,7 +276324,8 @@
       "aishe_id": "C-45947",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "skpc.edu.in": {
       "kind": "institution",
@@ -278367,7 +278598,8 @@
       "aishe_id": "C-36956",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "stc.ac.in": {
       "kind": "institution",
@@ -279763,7 +279995,8 @@
       "aishe_id": "C-9541",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "srivenkateswara.in": {
       "kind": "institution",
@@ -281043,7 +281276,8 @@
       "aishe_id": "C-68017",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "tn.gov.in": {
       "kind": "institution",
@@ -283418,7 +283652,8 @@
       "aishe_id": "C-16568",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vickramted.org": {
       "kind": "institution",
@@ -283804,7 +284039,8 @@
       "aishe_id": "C-9488",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vivekanandhacollegeofeducation.org": {
       "kind": "institution",
@@ -286099,7 +286335,8 @@
       "aishe_id": "C-27420",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "caims.org": {
       "kind": "institution",
@@ -287430,7 +287667,8 @@
       "aishe_id": "C-60231",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "gcpehyd": {
       "kind": "institution",
@@ -287629,7 +287867,8 @@
       "aishe_id": "C-61897",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "harshasridegreecollege.com": {
       "kind": "institution",
@@ -288437,7 +288676,8 @@
       "aishe_id": "C-19643",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "jayamukhi.org": {
       "kind": "institution",
@@ -290016,7 +290256,8 @@
       "aishe_id": "C-19830",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "mrem.ac.in": {
       "kind": "institution",
@@ -290273,7 +290514,8 @@
       "aishe_id": "C-19922",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "msslawcollege.com": {
       "kind": "institution",
@@ -294322,9 +294564,9 @@
     },
     "ssdc.ac.in": {
       "kind": "institution",
-      "url": "https://www.ssdc.ac.in/",
+      "url": "https://ssdc.ac.in/",
       "name": "Siva Sivani Degree College",
-      "city": "Rangareddi",
+      "city": "Secunderabad",
       "state": "Telangana",
       "aishe_id": "C-25447",
       "directory": "AISHE 2022-23",
@@ -297746,7 +297988,8 @@
       "aishe_id": "C-51355",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "havelilegalinstitute.com": {
       "kind": "institution",
@@ -300790,7 +301033,8 @@
       "aishe_id": "C-57463",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "avrlmm.in": {
       "kind": "institution",
@@ -303209,7 +303453,8 @@
       "aishe_id": "C-64894",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "barikcollege.org": {
       "kind": "institution",
@@ -304059,7 +304304,8 @@
       "aishe_id": "C-12756",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "bpspharmacycollege.in": {
       "kind": "institution",
@@ -304522,7 +304768,8 @@
       "aishe_id": "C-52799",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "bddm.org.in": {
       "kind": "institution",
@@ -307864,9 +308111,9 @@
     },
     "dbskanpur.ac.in": {
       "kind": "institution",
-      "url": "https://dbskanpur.ac.in/",
+      "url": "https://www.dbskanpur.ac.in/",
       "name": "D.B.S. COLLEGE, GOVIND NAGAR,",
-      "city": "Kanpur Nagar",
+      "city": "Kanpur",
       "state": "Uttar Pradesh",
       "aishe_id": "C-12349",
       "directory": "AISHE 2022-23",
@@ -309647,7 +309894,8 @@
       "aishe_id": "C-46825",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vsgoi.in": {
       "kind": "institution",
@@ -311358,7 +311606,8 @@
       "aishe_id": "C-46302",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "editworks.co.in": {
       "kind": "institution",
@@ -321118,7 +321367,8 @@
       "aishe_id": "C-15301",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "krishnaeducation.org": {
       "kind": "institution",
@@ -335893,7 +336143,8 @@
       "aishe_id": "C-12732",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "ritm.in": {
       "kind": "institution",
@@ -341868,7 +342119,8 @@
       "aishe_id": "C-53200",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "shivaims.edu.in": {
       "kind": "institution",
@@ -351259,7 +351511,8 @@
       "aishe_id": "C-13476",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "springdalecollege.com": {
       "kind": "institution",
@@ -359749,7 +360002,8 @@
       "aishe_id": "C-59247",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "arkaduyti.org": {
       "kind": "institution",
@@ -364167,7 +364421,8 @@
       "aishe_id": "C-16441",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "georgecollege.org": {
       "kind": "institution",
@@ -364801,7 +365056,8 @@
       "aishe_id": "C-57132",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "hingalgangace.com": {
       "kind": "institution",
@@ -365529,7 +365785,8 @@
       "aishe_id": "C-19097",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "iewhastings.in": {
       "kind": "institution",
@@ -367829,7 +368086,8 @@
       "aishe_id": "C-61535",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "madhyamgrambedcollege.org": {
       "kind": "institution",
@@ -368955,7 +369213,7 @@
     },
     "nndc.ac.in": {
       "kind": "institution",
-      "url": "https://nndc.ac.in/",
+      "url": "https://www.nndc.ac.in/",
       "name": "Netaji Nagar Day College",
       "city": "Kolkata",
       "state": "West Bengal",
@@ -370800,7 +371058,7 @@
       "kind": "institution",
       "url": "https://www.rbccollege.ac.in/",
       "name": "Rishi Bankim Chandra College",
-      "city": "24 Paraganas North",
+      "city": "Naihāti",
       "state": "West Bengal",
       "aishe_id": "C-43343",
       "directory": "AISHE 2022-23",
@@ -370811,7 +371069,7 @@
       "kind": "institution",
       "url": "https://www.rbccwomen.org/",
       "name": "Rishi Bankim Chandra College for Women",
-      "city": "24 Paraganas North",
+      "city": "Naihāti",
       "state": "West Bengal",
       "aishe_id": "C-43381",
       "directory": "AISHE 2022-23",
@@ -373785,7 +374043,8 @@
       "aishe_id": "C-58156",
       "directory": "AISHE 2022-23",
       "institution_type": "Other institution",
-      "last_scan": ""
+      "last_scan": "2026-12-21",
+      "scan_depth": "broad"
     },
     "vtti.ac.in": {
       "kind": "institution",
@@ -374359,7 +374618,7 @@
       "url": "https://nlu.ac.in/",
       "name": "North Lakhimpur University",
       "city": "North Lakhimpur",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
       "scan_depth": "broad"
     },
@@ -374717,7 +374976,7 @@
       "url": "https://www.kanyashreeuniversity.ac.in/",
       "name": "Kanyashree University",
       "city": "Krishnanagar",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
       "scan_depth": "broad"
     },
@@ -374736,7 +374995,7 @@
       "url": "https://www.jigyasauniversity.edu.in/",
       "name": "Jigyasa University",
       "city": "Dehradun",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
       "scan_depth": "broad"
     },
@@ -375019,9 +375278,9 @@
       "url": "https://bpitindia.ac.in/",
       "name": "Bhagwan Parshuram Institute of Technology",
       "city": "New Delhi",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
-      "scan_depth": "deep",
+      "scan_depth": "broad",
       "last_deep_scan": "2026-12-20"
     },
     "iimnagpur.ac.in": {
@@ -375039,9 +375298,9 @@
       "url": "https://mims.karnataka.gov.in/english",
       "name": "Mandya Institute of Medical Sciences",
       "city": "Mandya",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
-      "scan_depth": "deep",
+      "scan_depth": "broad",
       "last_deep_scan": "2026-12-20"
     },
     "nith.ac.in": {
@@ -375049,9 +375308,9 @@
       "url": "https://nith.ac.in/",
       "name": "National Institute of Technology Hamirpur",
       "city": "Hamīrpur",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
-      "scan_depth": "deep",
+      "scan_depth": "broad",
       "last_deep_scan": "2026-12-20"
     },
     "subbaiah.org": {
@@ -375153,9 +375412,9 @@
       "url": "https://www.dmvri.in/",
       "name": "Debapriya Mukhopadhyay Vision Research Institute & Foundation",
       "city": "Kolkata",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
-      "scan_depth": "deep",
+      "scan_depth": "broad",
       "last_deep_scan": "2026-12-20"
     },
     "psitpharmacy.ac.in": {
@@ -375582,9 +375841,9 @@
       "url": "https://www.kilpaukmedicalcollege.ac.in/",
       "name": "Government Kilpauk Medical College",
       "city": "Chennai",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
-      "scan_depth": "deep",
+      "scan_depth": "broad",
       "last_deep_scan": "2026-12-20"
     },
     "iiitkota.ac.in": {
@@ -375849,9 +376108,9 @@
       "url": "https://iiitl.ac.in/",
       "name": "Indian Institute of Information Technology Lucknow",
       "city": "Lucknow",
-      "last_scan": "2026-12-20",
+      "last_scan": "2026-12-21",
       "directory": "ROR",
-      "scan_depth": "deep",
+      "scan_depth": "broad",
       "last_deep_scan": "2026-12-20"
     },
     "iihmrbangalore.edu.in": {
@@ -376287,6 +376546,106 @@
       "url": "https://aiimsguwahati.ac.in/",
       "name": "All India Institute of Medical Sciences Guwahati",
       "city": "Guwahati",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "tsu.ac.in": {
+      "kind": "institution",
+      "url": "https://tsu.ac.in/",
+      "name": "“Tribhuvan” Sahkari University",
+      "city": "Anand",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "dypatil.edu": {
+      "kind": "institution",
+      "url": "https://dypatil.edu/",
+      "name": "DY Patil Deemed to be University",
+      "city": "Navi Mumbai",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "marymathacollege.ac.in": {
+      "kind": "institution",
+      "url": "https://www.marymathacollege.ac.in/",
+      "name": "Mary Matha Arts and Science College",
+      "city": "Ayinithara",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "ncp.spu.ac.in": {
+      "kind": "institution",
+      "url": "https://ncp.spu.ac.in/",
+      "name": "Nootan College of Physiotherapy",
+      "city": "Visnagar",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "krg.ac.in": {
+      "kind": "institution",
+      "url": "https://krg.ac.in/",
+      "name": "Government Kamla Raja Girls Post Graduate Autonomous College",
+      "city": "Gwalior",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "justicepoliceinstitute.org": {
+      "kind": "institution",
+      "url": "https://www.justicepoliceinstitute.org/",
+      "name": "International Institute of Justice and Police Sciences",
+      "city": "Bengaluru",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "iiitmanipur.ac.in": {
+      "kind": "institution",
+      "url": "https://iiitmanipur.ac.in/",
+      "name": "Indian Institute of Information Technology Senapati, Manipur",
+      "city": "Imphal",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "spjimr.org": {
+      "kind": "institution",
+      "url": "https://www.spjimr.org/",
+      "name": "S.P. Jain Institute of Management and Research",
+      "city": "Mumbai",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "iases.org.in": {
+      "kind": "institution",
+      "url": "https://www.iases.org.in/",
+      "name": "Institute of Astronomy Space and Earth Science",
+      "city": "Kolkata",
+      "last_scan": "2026-12-21",
+      "directory": "ROR",
+      "scan_depth": "deep",
+      "last_deep_scan": "2026-12-21"
+    },
+    "neiah.nic.in": {
+      "kind": "institution",
+      "url": "https://www.neiah.nic.in/",
+      "name": "North Eastern Institute of Ayurveda and Homoeopathy",
+      "city": "Shillong",
       "last_scan": "2026-12-21",
       "directory": "ROR",
       "scan_depth": "deep",
@@ -377318,7 +377677,7 @@
           "source": "https://icmdrse.vupune.ac.in/"
         }
       ],
-      "last_success": "2026-12-20"
+      "last_success": "2026-12-21"
     },
     "https://www.jaipuria.ac.in/": {
       "rows": [
@@ -378651,12 +379010,38 @@
         }
       ],
       "last_success": "2026-12-21"
+    },
+    "https://www.spjimr.org/": {
+      "rows": [
+        {
+          "name": "TASIC 3.0: The Asia-Pacific Scholarly Impact Conference",
+          "start_date": "2027-02-25",
+          "location": "Mumbai, India",
+          "external_url": "https://tasic-conference.spjimr.org/call-for-papers",
+          "contact": "",
+          "source": "https://tasic-conference.spjimr.org/call-for-papers"
+        }
+      ],
+      "last_success": "2026-12-21"
+    },
+    "https://www.galgotiasuniversity.edu.in/": {
+      "rows": [
+        {
+          "name": "International Conference on “Driving Innovation in Drug Discovery, Pharmaceutical Education, and Research for Better Healthcare”",
+          "start_date": "2026-12-21",
+          "location": "Greater Noida, India",
+          "external_url": "https://www.galgotiasuniversity.edu.in/p/international-conference-on-driving-innovation-in-drug-discovery-pharmaceutical-education-and-research-for-better-healthcare",
+          "contact": "conference.gu@galgotiasuniversity.edu.in",
+          "source": "https://www.galgotiasuniversity.edu.in/p/international-conference-on-driving-innovation-in-drug-discovery-pharmaceutical-education-and-research-for-better-healthcare"
+        }
+      ],
+      "last_success": "2026-12-21"
     }
   },
   "ror_cursor": {
-    "University": 25,
-    "College": 25,
-    "Institute": 25
+    "University": 26,
+    "College": 26,
+    "Institute": 26
   },
   "contact_cache": {
     "https://sinset.poornima.edu.in/index.html": {
@@ -378982,6 +379367,10 @@
     "https://nitdgp.ac.in/pannit/": {
       "checked": "2026-12-21",
       "contact": "https://nitdgp.ac.in/pannit/contact.html"
+    },
+    "https://tasic-conference.spjimr.org/call-for-papers": {
+      "checked": "2026-12-21",
+      "contact": ""
     }
   },
   "ugc_last_refresh": "2026-12-20",
@@ -382297,6 +382686,16 @@
           "IEEE Xplore"
         ]
       }
+    },
+    "tasic 3 0 the asia pacific scholarly impact conference|2027-02-25|https://tasic-conference.spjimr.org/call-for-papers": {
+      "checked_at": "2026-12-21",
+      "data": {
+        "publication": "Not stated",
+        "indexing": "Not stated",
+        "publication_claims": [],
+        "publication_check": "checked",
+        "publication_tags": []
+      }
     }
   },
   "detail_cache_v6": {
@@ -384452,6 +384851,8 @@
     "platinum jubilee international conference on emerging trends in plant biology climate resilient crop to biomanufacturing|2027-02-12|https://placbio2027.iitkgp.ac.in/": {
       "checked_at": "2026-12-21",
       "data": {
+        "hosting_institutions": [],
+        "host_schema": 1,
         "domains": [
           "Engineering & Technology",
           "Life Sciences & Biotechnology",
@@ -384460,6 +384861,7 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -384467,19 +384869,8 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "stale",
-        "details_checked_on": "2026-12-20",
-        "hosting_institutions": [
-          {
-            "value": "IIT Kharagpur",
-            "type": "IIT",
-            "type_source": "",
-            "role": "Event institution",
-            "url": "https://placbio2027.iitkgp.ac.in/",
-            "excerpt": "PLACBIO 2027 | IIT Kharagpur"
-          }
-        ],
-        "host_schema": 1
+        "detail_check": "unavailable",
+        "details_checked_on": ""
       }
     },
     "platinum jubilee conference on advanced catalysis for sustainable chemical manufacturing acscm 2027|2027-02-16|https://acscm2027.iitkgp.ac.in/index.html": {
@@ -384570,6 +384961,17 @@
     "platinum jubilee conference on fractional order systems in precision robotics and automation fos 2027|2027-02-16|https://fos2027.iitkgp.ac.in/": {
       "checked_at": "2026-12-21",
       "data": {
+        "hosting_institutions": [
+          {
+            "value": "IIT Kharagpur",
+            "type": "IIT",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://fos2027.iitkgp.ac.in/",
+            "excerpt": "Organised By:  Department of Electrical Engineering, Indian Institute of Technology Kharagpur"
+          }
+        ],
+        "host_schema": 1,
         "domains": [
           "Engineering & Technology",
           "Physics & Mathematics"
@@ -384577,11 +384979,39 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {
           "Paper": {
-            "value": "2026-09-30",
-            "url": "https://fos2027.iitkgp.ac.in/",
-            "excerpt": "Paper Submission Deadline | 30 SEP. 2026",
+            "value": "",
             "kind": "Paper",
-            "extended": false
+            "conflict": true,
+            "alternatives": [
+              {
+                "value": "2026-09-30",
+                "url": "https://fos2027.iitkgp.ac.in/",
+                "excerpt": "| Paper Submission Deadline | 30 SEP. 2026 , 15 OCT. 2026 , 31 OCT. 2026 10 NOV. 2026 DEADLINE OVER",
+                "kind": "Paper",
+                "extended": false
+              },
+              {
+                "value": "2026-10-15",
+                "url": "https://fos2027.iitkgp.ac.in/",
+                "excerpt": "| Paper Submission Deadline | 30 SEP. 2026 , 15 OCT. 2026 , 31 OCT. 2026 10 NOV. 2026 DEADLINE OVER",
+                "kind": "Paper",
+                "extended": false
+              },
+              {
+                "value": "2026-10-31",
+                "url": "https://fos2027.iitkgp.ac.in/",
+                "excerpt": "| Paper Submission Deadline | 30 SEP. 2026 , 15 OCT. 2026 , 31 OCT. 2026 10 NOV. 2026 DEADLINE OVER",
+                "kind": "Paper",
+                "extended": false
+              },
+              {
+                "value": "2026-11-10",
+                "url": "https://fos2027.iitkgp.ac.in/",
+                "excerpt": "| Paper Submission Deadline | 30 SEP. 2026 , 15 OCT. 2026 , 31 OCT. 2026 10 NOV. 2026 DEADLINE OVER",
+                "kind": "Paper",
+                "extended": false
+              }
+            ]
           }
         },
         "opening_dates": {
@@ -384591,6 +385021,11 @@
             "excerpt": "Paper Submission Starts | 15 JULY, 2026",
             "kind": "Paper"
           }
+        },
+        "notification_date": {
+          "value": "2026-12-25",
+          "url": "https://fos2027.iitkgp.ac.in/",
+          "excerpt": "| Notification of Acceptance | 25 DEC. 2026"
         },
         "mode": null,
         "fees": [],
@@ -384619,19 +385054,10 @@
         ],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "stale",
-        "details_checked_on": "2026-12-20",
-        "hosting_institutions": [
-          {
-            "value": "IIT Kharagpur",
-            "type": "IIT",
-            "type_source": "",
-            "role": "Organizer",
-            "url": "https://fos2027.iitkgp.ac.in/",
-            "excerpt": "Organised By:  Department of Electrical Engineering, Indian Institute of Technology Kharagpur"
-          }
-        ],
-        "host_schema": 1
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-21",
+        "ieee_edition": {},
+        "serial_source_matches": []
       }
     },
     "49th annual meeting international conference of environmental mutagen society of india emsi 2027|2027-02-17|https://vit.ac.in/conference/emsi/": {
@@ -385453,25 +385879,84 @@
     "international conference on quantum science and technology qst 2027|2027-03-01|https://qst.iitkgp.ac.in/": {
       "checked_at": "2026-12-21",
       "data": {
-        "hosting_institutions": [],
+        "hosting_institutions": [
+          {
+            "value": "IIT Kharagpur",
+            "type": "IIT",
+            "type_source": "",
+            "role": "Event institution",
+            "url": "https://qst.iitkgp.ac.in/",
+            "excerpt": "As the world celebrates the International Year of Quantum Science and Technology (IYQ 2025), proclaimed by the United Nations, IIT Kharagpur proudly marks its Platinum Jubilee, celebrating 75 years of excellence in education, research, and innovation"
+          }
+        ],
         "host_schema": 1,
         "domains": [
           "Engineering & Technology",
           "Physics & Mathematics"
         ],
         "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {},
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-12-28",
+            "url": "https://qst.iitkgp.ac.in/",
+            "excerpt": "Abstract Submission Deadline | 28 Dec 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
         "opening_dates": {},
-        "notification_date": {},
+        "notification_date": {
+          "conflict": true,
+          "alternatives": [
+            {
+              "value": "2026-10-15",
+              "url": "https://qst.iitkgp.ac.in/",
+              "excerpt": "Acceptance Notification | 15 Oct 2026 - 31 Jan 2027"
+            },
+            {
+              "value": "2027-01-31",
+              "url": "https://qst.iitkgp.ac.in/",
+              "excerpt": "Acceptance Notification | 15 Oct 2026 - 31 Jan 2027"
+            }
+          ]
+        },
         "mode": null,
-        "fees": [],
+        "fees": [
+          {
+            "value": "IIT Kharagpur Student (Undergraduate/Postgraduate/PhD) | 2000 INR",
+            "url": "https://qst.iitkgp.ac.in/",
+            "excerpt": "IIT Kharagpur Student (Undergraduate/Postgraduate/PhD) | 2000 INR"
+          },
+          {
+            "value": "Student (Undergraduate /Postgraduate/ PhD) | 3000 INR",
+            "url": "https://qst.iitkgp.ac.in/",
+            "excerpt": "Student (Undergraduate /Postgraduate/ PhD) | 3000 INR"
+          },
+          {
+            "value": "IIT Kharagpur Student (Undergraduate/Postgraduate/PhD) | 2000 INR | 3000 INR",
+            "url": "https://qst.iitkgp.ac.in/regdet",
+            "excerpt": "IIT Kharagpur Student (Undergraduate/Postgraduate/PhD) | 2000 INR | 3000 INR"
+          },
+          {
+            "value": "Student (Undergraduate /Postgraduate/ PhD) | 3000 INR | 4000 INR",
+            "url": "https://qst.iitkgp.ac.in/regdet",
+            "excerpt": "Student (Undergraduate /Postgraduate/ PhD) | 3000 INR | 4000 INR"
+          },
+          {
+            "value": "IIT Kharagpur Faculty (Postdoc/Scientist/Faculty) | 3000 INR",
+            "url": "https://qst.iitkgp.ac.in/",
+            "excerpt": "IIT Kharagpur Faculty (Postdoc/Scientist/Faculty) | 3000 INR"
+          }
+        ],
         "submission_links": [],
         "instruction_links": [],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "unavailable",
-        "details_checked_on": ""
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-21",
+        "ieee_edition": {},
+        "serial_source_matches": []
       }
     },
     "jklu sankalp 2027 international conference|2027-03-12|https://sankalp.jklu.edu.in/": {
@@ -387470,6 +387955,7 @@
           }
         },
         "opening_dates": {},
+        "notification_date": {},
         "mode": null,
         "fees": [],
         "submission_links": [],
@@ -387477,8 +387963,10 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "stale",
-        "details_checked_on": "2026-12-20"
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-21",
+        "ieee_edition": {},
+        "serial_source_matches": []
       }
     },
     "international conference on resilient coasts ecosystem services environmental change and hazards on 13th february 2027|2027-02-13|https://www.bits-pilani.ac.in/news/international-conference-on-resilient-coasts-ecosystem-services-environmental-change-and-hazards-on-13th-february-2027/": {
@@ -392329,6 +392817,65 @@
         "ieee_edition": {},
         "serial_source_matches": []
       }
+    },
+    "tasic 3 0 the asia pacific scholarly impact conference|2027-02-25|https://tasic-conference.spjimr.org/call-for-papers": {
+      "checked_at": "2026-12-21",
+      "data": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Submission (type not stated)": {
+            "value": "2026-12-25",
+            "url": "https://tasic-conference.spjimr.org/call-for-papers",
+            "excerpt": "Submission deadline | 25 December 2026",
+            "kind": "Submission (type not stated)",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Submit paper",
+            "url": "https://tasic-conference.spjimr.org/call-for-papers",
+            "excerpt": "Submit paper",
+            "target": "https://www.editorialscholar.com/journal/TaSIC-2027/"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://tasic-conference.spjimr.org/call-for-papers",
+            "excerpt": "Call for Papers",
+            "target": "https://tasic-conference.spjimr.org/call-for-papers"
+          },
+          {
+            "value": "Call for Papers",
+            "url": "https://tasic-conference.spjimr.org/call-for-papers",
+            "excerpt": "Call for Papers",
+            "target": "https://tasic-conference.spjimr.org/call-for-papers#cfp"
+          },
+          {
+            "value": "Submission guidelines",
+            "url": "https://tasic-conference.spjimr.org/call-for-papers",
+            "excerpt": "Submission guidelines",
+            "target": "https://tasic-conference.spjimr.org/call-for-papers#submission-guidelines"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-21",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
     }
   },
   "ugc_type_schema": 1,
@@ -392917,8 +393464,8 @@
     },
     "http://www.tnfu.org.in/university/wp/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (14)"
     },
     "https://gug.ac.in/": {
       "status": "no events parsed",
@@ -392940,8 +393487,8 @@
     "https://mssu.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.amrita.edu/events/": {
       "status": "scanned",
@@ -392958,8 +393505,8 @@
     "http://akubihar.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://srmap.edu.in/": {
       "status": "scanned",
@@ -392980,8 +393527,8 @@
     },
     "http://www.ddugu.edu.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (14)"
     },
     "http://kletech.ac.in/": {
       "status": "no events parsed",
@@ -392998,8 +393545,8 @@
     "https://dlcsupva.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.dituniversity.edu.in/": {
       "status": "no events parsed",
@@ -393010,19 +393557,19 @@
     "https://xup.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.adaniuni.ac.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: robots restriction or unavailable (13)"
     },
     "https://anjaneyauniversity.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://mdsuajmer.ac.in/": {
       "status": "no events parsed",
@@ -393033,20 +393580,20 @@
     "https://rbbsu.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://cus.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://sibsagaruniversity.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.cpur.in/": {
       "status": "no events parsed",
@@ -393069,8 +393616,8 @@
     "http://www.spu.ac/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://mgcollegelnmu.ac.in/": {
       "status": "no events parsed",
@@ -393081,8 +393628,8 @@
     "http://www.muhsnashik.com/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.jlu.edu.in/": {
       "status": "no events parsed",
@@ -393093,8 +393640,8 @@
     "http://www.raubikaner.org/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.rayatbahrauniversity.edu.in/": {
       "status": "failed; retry pending",
@@ -393103,13 +393650,14 @@
     },
     "https://www.iiuler.com/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: TLS/certificate error (14)"
     },
     "http://www.bfuhs.ac.in/": {
-      "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.cvv.ac.in/": {
       "status": "failed; retry pending",
@@ -393118,8 +393666,8 @@
     },
     "https://www.pdm.ac.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: HTTP 503 (14)"
     },
     "http://www.vbspu.ac.in/index": {
       "status": "no events parsed",
@@ -393130,24 +393678,24 @@
     "http://dbranlu.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://sanskaramuniversity.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: TLS/certificate error (6)"
     },
     "http://www.karnataka.gov.in/gdcrib/pages/home.aspx": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (13), DNS failure (1)"
     },
     "https://mvvu.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.ssvv.ac.in/": {
       "status": "no events parsed",
@@ -393162,26 +393710,26 @@
     },
     "https://svuniversity.ac.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: TLS/certificate error (6)"
     },
     "http://cuo.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://iihmr.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.homoeopathyuniversity.org/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://jatcollegerohtak.ac.in/": {
       "status": "no events parsed",
@@ -393192,20 +393740,20 @@
     "https://rayatbahrahsp.com/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.srhu.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://tsm.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://gsv.ac.in/": {
       "status": "no events parsed",
@@ -393221,49 +393769,50 @@
     },
     "https://dypdpu.edu.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
     },
     "http://www.ppisr.res.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.gandhinagaruni.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.tumkuruniversity.ac.in/": {
-      "status": "no events parsed",
+      "status": "failed; retry pending",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-20",
+      "error": "No public pages retrieved: HTTP 404 (11), TLS/certificate error (3)"
     },
     "https://www.iumizoram.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.nitttrc.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://edu.iift.ac.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (5), DNS failure (1)"
     },
     "https://www.vupune.ac.in/": {
       "status": "scanned",
       "count": 1,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.jioinstitute.edu.in/": {
       "status": "no events parsed",
@@ -393280,30 +393829,32 @@
     "http://www.uasd.edu/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.nitttrchd.ac.in/": {
-      "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://shridavarauniversity.com/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.sastra.edu/": {
-      "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.plastindia.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.tmv.edu.in/": {
       "status": "no events parsed",
@@ -393319,8 +393870,8 @@
     },
     "http://www.eternaluniversity.edu.i/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
     },
     "https://www.ubkv.ac.in/": {
       "status": "no events parsed",
@@ -393331,43 +393882,43 @@
     "https://meri.edu.in/meri": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://vidyashilp.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://quantumuniversity.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.niepa.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.sbup.edu.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
     },
     "https://www.upums.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.gjust.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.jaipuria.ac.in/": {
       "status": "scanned",
@@ -393378,19 +393929,19 @@
     "https://www.gbu.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www. dknmu.org/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: ValueError (6)"
     },
     "https://mku.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.galgotiasuniversity.edu.in/": {
       "status": "scanned",
@@ -393405,21 +393956,22 @@
       "last_success": "2026-12-20"
     },
     "http://www.iacs.res.in/": {
-      "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://agu.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.ssus.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://dypatilunikop.org/": {
       "status": "no events parsed",
@@ -393436,8 +393988,8 @@
     "https://www.audisankara.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.santoshuniversity.com/": {
       "status": "no events parsed",
@@ -393454,8 +394006,8 @@
     "https://indrashiluniversity.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://dscaligarh.ac.in/": {
       "status": "no events parsed",
@@ -393466,19 +394018,19 @@
     "https://dspmuranchi.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.osmania.ac.in/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: TLS/certificate error (6)"
     },
     "https://www.cugujarat.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://www.jvwomensuniv.com/": {
       "status": "failed; retry pending",
@@ -393488,14 +394040,14 @@
     "http://www.annauniv.edu/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://uem.edu.in/uem-kolkata/": {
-      "status": "scanned",
-      "count": 1,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://fatimacollegemdu.org/": {
       "status": "no events parsed",
@@ -393506,8 +394058,8 @@
     "https://www.aksuniversity.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.ilbs.in/": {
       "status": "failed; retry pending",
@@ -393527,9 +394079,10 @@
       "last_success": "2026-12-20"
     },
     "http://www.vtu.ac.in/": {
-      "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.jcboseust.ac.in/": {
       "status": "no events parsed",
@@ -393558,8 +394111,8 @@
     "https://www.smdu.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://despu.edu.in/": {
       "status": "no events parsed",
@@ -393570,8 +394123,8 @@
     "https://sau.int/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.ggcollege.ac.in/": {
       "status": "no events parsed",
@@ -393599,8 +394152,8 @@
     "http://nagaland.net.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.uuhf.ac.in/": {
       "status": "no events parsed",
@@ -395593,8 +396146,8 @@
     },
     "http://governmentmedicalcollege.org/": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (14)"
     },
     "http://www.gmchld.org/": {
       "status": "failed; retry pending",
@@ -395634,9 +396187,10 @@
       "last_success": "2026-12-20"
     },
     "http://www.dalitstudies.org.in/": {
-      "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved"
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://medicaleducation.rajasthan.gov.in/udaipur/index.asp": {
       "status": "no events parsed",
@@ -395697,8 +396251,8 @@
     "https://mgit.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "http://gmcjammu.nic.in/": {
       "status": "failed; retry pending",
@@ -401794,8 +402348,8 @@
     "https://nlu.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.cgc.ac.in/": {
       "status": "failed; retry pending",
@@ -402163,8 +402717,8 @@
     "https://www.jigyasauniversity.edu.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.suryaengg.ac.in/": {
       "status": "failed; retry pending",
@@ -402302,8 +402856,8 @@
     "https://www.kanyashreeuniversity.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://www.oimtcollege.in/": {
       "status": "failed; retry pending",
@@ -403997,14 +404551,14 @@
     },
     "https://mims.karnataka.gov.in/english": {
       "status": "failed; retry pending",
-      "last_attempt": "2026-12-20",
-      "error": "No public pages retrieved: TLS/certificate error (13)"
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (6)"
     },
     "https://www.kilpaukmedicalcollege.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://mgu.edu.in/": {
       "status": "no events parsed",
@@ -404015,8 +404569,8 @@
     "https://www.dmvri.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://iiitkota.ac.in/": {
       "status": "no events parsed",
@@ -404041,10 +404595,11 @@
       "last_success": "2026-12-20"
     },
     "https://nith.ac.in/": {
-      "status": "no events parsed",
+      "status": "failed; retry pending",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-20",
+      "error": "No public pages retrieved: TLS/certificate error (6)"
     },
     "https://www.nitrr.ac.in/": {
       "status": "failed; retry pending",
@@ -404060,8 +404615,8 @@
     "https://bpitindia.ac.in/": {
       "status": "no events parsed",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     },
     "https://nitt.edu/": {
       "status": "no events parsed",
@@ -409525,10 +410080,11 @@
       "error": "No public pages retrieved: HTTP 404 (12), redirect outside institution (1)"
     },
     "https://iiitl.ac.in/": {
-      "status": "no events parsed",
+      "status": "failed; retry pending",
       "count": 0,
-      "last_attempt": "2026-12-20",
-      "last_success": "2026-12-20"
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-20",
+      "error": "No public pages retrieved: timeout (6)"
     },
     "https://pvpkottayam.in/": {
       "status": "no events parsed",
@@ -414671,6 +415227,965 @@
       "count": 0,
       "last_attempt": "2026-12-21",
       "last_success": "2026-12-21"
+    },
+    "https://www.neiah.nic.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: connection failure (13), TLS/certificate error (1)"
+    },
+    "https://www.justicepoliceinstitute.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.iases.org.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://iiitmanipur.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.marymathacollege.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://krg.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.kletech.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://tsu.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://ncp.spu.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.spjimr.org/": {
+      "status": "scanned",
+      "count": 2,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://uohyd.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://cpur.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: robots restriction or unavailable (13)"
+    },
+    "http://www.mdsuajmer.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://jlu.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://rayatbahrauniversity.edu.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (14)"
+    },
+    "https://dypatil.edu/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://puchd.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://www.vbspu.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (14)"
+    },
+    "https://www.galgotiasuniversity.edu.in/": {
+      "status": "scanned",
+      "count": 1,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://dpsru.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.iasenellore.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://ssi.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.mescet.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.aaituljabhavani.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.vicas.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.asianinstituteofdesign.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (5), TLS/certificate error (1)"
+    },
+    "https://www.marianacademy.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.irttech.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://rvpatelcollege.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://ka.kswu.ac.in/udutadipgcentre": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://casayalur.ihrd.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: robots restriction or unavailable (6)"
+    },
+    "https://tnhorticulture.tn.gov.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://betgminys.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.gcetly.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.seigirl.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.rniase.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.satyaminstitute.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: HTTP 404 (4), DNS failure (2)"
+    },
+    "https://www.nahercollege.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://mru.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.rehabsciences.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.rdbtrust.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.jayagc.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.bims.org.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.svvit.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: redirect outside institution (6)"
+    },
+    "https://www.b.mssps.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://shrinathcollegeofmanagement.net/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.ghrietn.raisoni.net/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (5), gaierror (1)"
+    },
+    "https://www.avirajcollege.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.miitayur.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.aiet.org.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.instituteofeducation-haldia.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.sspm.co.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: connection failure (5), TLS/certificate error (1)"
+    },
+    "https://www.kascsathy.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.rlmie.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://licet.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.skimtonline.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://www.msrmc.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.viit.edu.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.ektacollege.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.tsec.edu/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.stcedu.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.goahomescience.gov.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (6)"
+    },
+    "https://www.gicts.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.coopcollegevatakara.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.audisankarawomen.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "http://www.iot.uok.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.ccspune.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://jpnce.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.gcsc.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: connection failure (6)"
+    },
+    "https://www.aimspune.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.prscet.edu.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.tssm.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.hamsahomeopathy.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.rvsaskkl.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.vrips.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://caschelakkara.ihrd.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: robots restriction or unavailable (6)"
+    },
+    "https://biew.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.damits.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://cte.cpas.ac.in/mvp": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.vitsbhopal.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.khandolacollege.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.gimt-mhm.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.semtrustcollege.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.drsrasc.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://gandhicollegekada.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.dsengg.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.ssss.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://gasck.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://www.rrsdcebgs.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: robots restriction or unavailable (6)"
+    },
+    "https://www.asmodisha.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.arunmuchhalagroups.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.bkitbhalki.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: HTTP 404 (5), redirect outside institution (1)"
+    },
+    "https://www.fdesahmedabad.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: robots restriction or unavailable (6)"
+    },
+    "https://www.devkibacollege.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.pcenagpur.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.rsce.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.aits-tpt.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.hcdsh.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.gmcmbnr-ts.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: gaierror (6)"
+    },
+    "https://www.shivajiraojondhalecoe.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://www.scmspbt.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.cipswarangal.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.omchr.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.mesiom.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://svcpms.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://WWW.SATHAVAHANACOLLEGE.COM/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.mkce.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.ssitngp.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: HTTP 404 (5), redirect outside institution (1)"
+    },
+    "https://www.puccs.puchd.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.igatpuricollege.mvp.edu.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.instituteofguwahati.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.gasck.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.jkkmihscp.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.buddhagroup.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: non-public address rejected (6)"
+    },
+    "https://patnamedicalcollege.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: TLS/certificate error (6)"
+    },
+    "https://www.kcinstitutes.com/una/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.halbecollege.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: robots restriction or unavailable (6)"
+    },
+    "https://nursing.setgoi.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.armemotti.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.krishnacollegegroup.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.ucek.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://uitshahdol.rgpv.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (5), DNS failure (1)"
+    },
+    "https://www.vpsdegreecollegeramdurg.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: non-public address rejected (6)"
+    },
+    "https://www.bils.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://ngei.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://drvrgcet.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.globalinstitute.info/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.svesaccharugeri.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.agiedu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.gpcet.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.pescemandya.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.maheshwaricollege.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.svcasdpi.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.agumch.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://instituteofeducation.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.supriyawomencollege.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.gits.org.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.gemhospitals.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.mlritm.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.vibhastrust.org.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://ltcollege.co.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://vidyasagartti.com/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.csipdurg.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: connection failure (6)"
+    },
+    "https://www.mrec.ac.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: response too large (6)"
+    },
+    "https://www.dsbm8.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.hifcer.net.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.kskcollegebeed.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: HTTP 503 (6)"
+    },
+    "https://www.upgcm.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.dabncchikhali.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: robots restriction or unavailable (6)"
+    },
+    "https://www.rofelbbabca.org/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://rajivgandhicollegekarmad.in/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.sihainst.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.sreesakthi.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.smbcollegebhagur.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.kppot.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.rietlko.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "http://www.vsicskanpur.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.bareillyparamedical.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: TLS/certificate error (6)"
+    },
+    "https://www.mvpsaikhedacollege.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.imrda.bvuniversity.edu/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: DNS failure (6)"
+    },
+    "https://www.cmcollege.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.stjosephsacademymoolamattom.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.sjcpsr.org/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.aitr.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.sjmcascchitradurga.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.svcollege.com/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (6)"
+    },
+    "https://WWW.CIMSCHIKKABALLAPURA.KARNATAKA.GOV.IN/": {
+      "status": "failed; retry pending",
+      "last_attempt": "2026-12-21",
+      "error": "No public pages retrieved: timeout (6)"
+    },
+    "https://www.imumumbaiport.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.gcedpi.edu.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://fcrit.ac.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
+    },
+    "https://www.vsom.in/": {
+      "status": "no events parsed",
+      "count": 0,
+      "last_attempt": "2026-12-21",
+      "last_success": "2026-12-21"
     }
   },
   "search_history": {},
@@ -414692,7 +416207,7 @@
     "https://www.aryacollege.org/icaietss-2027/": "2026-12-20T19:58:13.546259+05:30",
     "https://events.iitj.ac.in/NAOP2027/": "2026-12-20T19:58:13.546259+05:30",
     "https://www.poornima.edu.in/": "2026-12-20T19:58:13.546259+05:30",
-    "https://www.conferencealerts.in/india": "2026-12-21T01:12:37.277715+05:30",
+    "https://www.conferencealerts.in/india": "2026-12-21T08:14:43.491002+05:30",
     "https://icetda.poornima.edu.in/": "2026-12-20T19:58:13.546259+05:30",
     "https://iciks.poornimainstitute.edu.in/": "2026-12-20T19:58:13.546259+05:30",
     "https://pace.poornima.edu.in/": "2026-12-20T19:58:13.546259+05:30",
@@ -414768,9 +416283,9 @@
       "date": "2027-03-04",
       "location": "Vapi, India",
       "listed_deadline": "2027-02-15",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/icctira27|2027-01-28": {
       "url": "https://easychair.org/cfp/icctira27",
@@ -414778,9 +416293,9 @@
       "date": "2027-01-28",
       "location": "Theni, India",
       "listed_deadline": "2027-01-18",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/ICAIACI2027|2027-01-28": {
       "url": "https://easychair.org/cfp/ICAIACI2027",
@@ -414788,9 +416303,9 @@
       "date": "2027-01-28",
       "location": "Mangalore, India",
       "listed_deadline": "2026-12-15",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/SS-2027|2027-02-12": {
       "url": "https://easychair.org/cfp/SS-2027",
@@ -414798,9 +416313,9 @@
       "date": "2027-02-12",
       "location": "Bhopal, India",
       "listed_deadline": "2027-01-20",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/icsuf2027|2027-02-04": {
       "url": "https://easychair.org/cfp/icsuf2027",
@@ -414838,9 +416353,9 @@
       "date": "2027-02-04",
       "location": "Bathinda, India",
       "listed_deadline": "2027-01-25",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/icset2027|2027-03-12": {
       "url": "https://easychair.org/cfp/icset2027",
@@ -414848,9 +416363,9 @@
       "date": "2027-03-12",
       "location": "Moradabad, India",
       "listed_deadline": "2027-01-20",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/icsisdg2026|2026-12-23": {
       "url": "https://easychair.org/cfp/icsisdg2026",
@@ -414858,9 +416373,9 @@
       "date": "2026-12-23",
       "location": "Ahmedabad, India",
       "listed_deadline": "2026-11-07",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/DRISHTICON26|2026-12-21": {
       "url": "https://easychair.org/cfp/DRISHTICON26",
@@ -414868,9 +416383,9 @@
       "date": "2026-12-21",
       "location": "Amravati, India",
       "listed_deadline": "2026-12-01",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/AIRISE-2027|2027-03-04": {
       "url": "https://easychair.org/cfp/AIRISE-2027",
@@ -414888,9 +416403,9 @@
       "date": "2027-03-10",
       "location": "Tamil Nadu, India",
       "listed_deadline": "2027-02-10",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/iccids2027|2027-01-06": {
       "url": "https://easychair.org/cfp/iccids2027",
@@ -414928,9 +416443,9 @@
       "date": "2027-02-25",
       "location": "Lucknow, India",
       "listed_deadline": "2026-12-21",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/ICMM2027|2027-01-15": {
       "url": "https://easychair.org/cfp/ICMM2027",
@@ -414938,9 +416453,9 @@
       "date": "2027-01-15",
       "location": "Amritsar, India",
       "listed_deadline": "2026-11-15",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/engineeringadvances2026|2026-12-30": {
       "url": "https://easychair.org/cfp/engineeringadvances2026",
@@ -415048,9 +416563,9 @@
       "date": "2027-01-21",
       "location": "Raipur, India",
       "listed_deadline": "2026-11-30",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/JVAC2027|2027-01-07": {
       "url": "https://easychair.org/cfp/JVAC2027",
@@ -415058,9 +416573,9 @@
       "date": "2027-01-07",
       "location": "Karnataka, India",
       "listed_deadline": "2026-11-30",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/IRRET-2027|2027-02-21": {
       "url": "https://easychair.org/cfp/IRRET-2027",
@@ -415078,9 +416593,9 @@
       "date": "2027-05-20",
       "location": "Bengaluru, India",
       "listed_deadline": "2027-03-31",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/ICAH27|2027-01-22": {
       "url": "https://easychair.org/cfp/ICAH27",
@@ -415088,9 +416603,9 @@
       "date": "2027-01-22",
       "location": "Raipur, India",
       "listed_deadline": "2026-12-20",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/CALDAM2027|2027-02-11": {
       "url": "https://easychair.org/cfp/CALDAM2027",
@@ -415128,9 +416643,9 @@
       "date": "2027-01-06",
       "location": "Sambalpur, India",
       "listed_deadline": "2026-10-10",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/imrdc2027|2027-01-11": {
       "url": "https://easychair.org/cfp/imrdc2027",
@@ -415138,9 +416653,9 @@
       "date": "2027-01-11",
       "location": "Bengaluru, India",
       "listed_deadline": "2026-07-12",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/ASCAT2027|2027-03-03": {
       "url": "https://easychair.org/cfp/ASCAT2027",
@@ -415158,9 +416673,9 @@
       "date": "2027-01-07",
       "location": "Kerala, India",
       "listed_deadline": "",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/icdcn2027|2027-01-04": {
       "url": "https://easychair.org/cfp/icdcn2027",
@@ -415168,9 +416683,9 @@
       "date": "2027-01-04",
       "location": "Mangalore, India",
       "listed_deadline": "2026-08-13",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/ICCECE-2027|2027-02-05": {
       "url": "https://easychair.org/cfp/ICCECE-2027",
@@ -415188,9 +416703,9 @@
       "date": "2026-12-26",
       "location": "Hyderabad, India",
       "listed_deadline": "2026-10-31",
-      "failures": 1,
-      "next_attempt": "2026-12-21T07:58:18.188980+05:30",
-      "last_attempt": "2026-12-20T19:58:18.188980+05:30"
+      "failures": 2,
+      "next_attempt": "2026-12-22T08:14:47.352696+05:30",
+      "last_attempt": "2026-12-21T08:14:47.352696+05:30"
     },
     "https://easychair.org/cfp/bice2027|2027-02-24": {
       "url": "https://easychair.org/cfp/bice2027",
@@ -415214,27 +416729,27 @@
     }
   },
   "last_collection": {
-    "collected_at": "2026-12-21T02:18:26.691532+05:30",
-    "completed_at": "2026-12-21T02:32:09.930802+05:30",
-    "registry_size": 34089,
-    "sources_attempted": 250,
-    "sources_successful": 146,
+    "collected_at": "2026-12-21T08:14:43.491002+05:30",
+    "completed_at": "2026-12-21T08:26:22.787520+05:30",
+    "registry_size": 34099,
+    "sources_attempted": 251,
+    "sources_successful": 165,
     "institutions_scanned": 250,
-    "raw_rows_today": 22,
+    "raw_rows_today": 4,
     "search_api_enabled": false,
     "search_attempts": 0,
     "search_errors": 0,
-    "productive_sources": 6,
+    "productive_sources": 3,
     "search_successful_with_events": 0,
-    "institutions_scanned_ever": 3790,
+    "institutions_scanned_ever": 3953,
     "priority_campuses_scanned": 40,
     "aishe_seed_domains": 32712,
-    "sources_returning_no_rows": 140,
+    "sources_returning_no_rows": 162,
     "cfp": {
       "listed": 47,
-      "attempted": 0,
+      "attempted": 20,
       "verified": 0,
-      "errors": 0,
+      "errors": 20,
       "cached": 47
     },
     "organizer_submissions": {
@@ -415244,9 +416759,9 @@
       "verified": 0,
       "errors": 0
     },
-    "sources_failed": 104
+    "sources_failed": 86
   },
-  "last_productive_collection": "2026-12-21T02:32:09.930802+05:30",
+  "last_productive_collection": "2026-12-21T08:26:22.787520+05:30",
   "collection_history": [
     {
       "collected_at": "2026-12-20T19:58:13.546259+05:30",
@@ -415368,6 +416883,39 @@
         "errors": 0
       },
       "sources_failed": 104
+    },
+    {
+      "collected_at": "2026-12-21T08:14:43.491002+05:30",
+      "completed_at": "2026-12-21T08:26:22.787520+05:30",
+      "registry_size": 34099,
+      "sources_attempted": 251,
+      "sources_successful": 165,
+      "institutions_scanned": 250,
+      "raw_rows_today": 4,
+      "search_api_enabled": false,
+      "search_attempts": 0,
+      "search_errors": 0,
+      "productive_sources": 3,
+      "search_successful_with_events": 0,
+      "institutions_scanned_ever": 3953,
+      "priority_campuses_scanned": 40,
+      "aishe_seed_domains": 32712,
+      "sources_returning_no_rows": 162,
+      "cfp": {
+        "listed": 47,
+        "attempted": 20,
+        "verified": 0,
+        "errors": 20,
+        "cached": 47
+      },
+      "organizer_submissions": {
+        "enabled": false,
+        "listed": 0,
+        "attempted": 0,
+        "verified": 0,
+        "errors": 0
+      },
+      "sources_failed": 86
     }
   ]
 }
