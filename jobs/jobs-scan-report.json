@@ -1,8 +1,8 @@
 {
   "sources_total": 44,
-  "sources_reached": 17,
-  "sources_failed": 27,
-  "candidate_count": 464,
+  "sources_reached": 18,
+  "sources_failed": 26,
+  "candidate_count": 761,
   "source_results": [
     {
       "state": "Rajasthan",
@@ -121,7 +121,7 @@
       "landing_status": 200,
       "detail_pages_fetched": 8,
       "pdfs_fetched": 0,
-      "candidates": 17,
+      "candidates": 19,
       "errors": []
     },
     {
@@ -253,20 +253,18 @@
       "landing_status": 200,
       "detail_pages_fetched": 8,
       "pdfs_fetched": 2,
-      "candidates": 16,
+      "candidates": 17,
       "errors": []
     },
     {
       "state": "Odisha",
       "agency": "OPSC",
       "url": "https://www.opsc.gov.in/Public/OPSC/Default.aspx",
-      "landing_status": null,
-      "detail_pages_fetched": 0,
-      "pdfs_fetched": 0,
-      "candidates": 0,
-      "errors": [
-        "landing page unavailable (network error)"
-      ]
+      "landing_status": 200,
+      "detail_pages_fetched": 8,
+      "pdfs_fetched": 10,
+      "candidates": 333,
+      "errors": []
     },
     {
       "state": "West Bengal",
