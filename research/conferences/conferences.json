@@ -1,114 +1,7 @@
 {
-  "updated_at": "2026-12-22T08:54:15+05:30",
+  "updated_at": "2026-12-23T08:09:42+05:30",
   "publication_note": "Organizer claims do not guarantee future indexing; source coverage matches are limited to named sources. Details are source-backed where available.",
   "conferences": [
-    {
-      "name": "24th AIMS International Conference on Management",
-      "start_date": "2026-12-22",
-      "location": "Roorkee, India",
-      "external_url": "https://aims-international.org/aims24/",
-      "contact": "",
-      "publication": "Journal (planned); Proceedings (announced)",
-      "indexing": "Not stated",
-      "publication_claims": [
-        {
-          "category": "Journal",
-          "status": "planned",
-          "url": "https://aims-international.org/aims24/Publication.html",
-          "excerpt": "We will identify a journal that matches your paper content and will send it to them for"
-        },
-        {
-          "category": "Proceedings",
-          "status": "announced",
-          "url": "https://aims-international.org/aims24/Publication.html",
-          "excerpt": "All registered papers received satisfying proceedings guidelines will be published in the conference proceedings with ISBN without any"
-        }
-      ],
-      "publication_check": "checked",
-      "publication_tags": [
-        "Journal",
-        "Proceedings"
-      ],
-      "details": {
-        "hosting_institutions": [
-          {
-            "value": "IIT Roorkee",
-            "type": "IIT",
-            "type_source": "",
-            "role": "Organizer",
-            "url": "https://aims-international.org/aims24/",
-            "excerpt": "Welcome to the Twenty Fourth AIMS International Conference on Management organized by  AIMS International - The Association of Indian Management Scholars International and Indian Institute of Technology Roorkee"
-          }
-        ],
-        "host_schema": 1,
-        "domains": [
-          "Business, Finance & Management"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {
-          "Paper": {
-            "value": "2026-11-15",
-            "url": "https://aims-international.org/aims24/Paper-Submission.html",
-            "excerpt": "Full paper submission - | November 15, 2026",
-            "kind": "Paper",
-            "extended": false
-          },
-          "Abstract": {
-            "value": "2026-10-31",
-            "url": "https://aims-international.org/aims24/Paper-Submission.html",
-            "excerpt": "Abstract Submission: | A brief abstract (not exceeding 100 words) should be submitted online by October 31, 2026",
-            "kind": "Abstract",
-            "extended": false
-          }
-        },
-        "opening_dates": {},
-        "notification_date": {},
-        "mode": {
-          "value": "In-person",
-          "url": "https://aims-international.org/aims24/Paper-Submission.html",
-          "excerpt": "In this case, a presentation schedule will be prepared. Individuals need to set up a video conference at their convenient location and present their papers in their specific slots. Abstracts of papers will be printed in the program bulletin, and auth"
-        },
-        "fees": [
-          {
-            "value": "Full-time students can get a discount of USD 100 or Rs. 1000 (for participants from India), if they wish to participate using Regular Presentation Mode.",
-            "url": "https://aims-international.org/aims24/Registration.html",
-            "excerpt": "Full-time students can get a discount of USD 100 or Rs. 1000 (for participants from India), if they wish to participate using Regular Presentation Mode."
-          },
-          {
-            "value": "Registration fee can be paid using Credit Card , Wire Transfer, DD/ Cheque or Net Banking. Please add applicable transfer fee as per mode of payment selected. There will be an administrative charge of USD 25 for any payment failure.",
-            "url": "https://aims-international.org/aims24/Registration.html",
-            "excerpt": "Registration fee can be paid using Credit Card , Wire Transfer, DD/ Cheque or Net Banking. Please add applicable transfer fee as per mode of payment selected. There will be an administrative charge of USD 25 for any payment failure."
-          },
-          {
-            "value": "The registration fee (minus US $100 or Rs. 1000 for participants from India) will be refunded, if a written request of withdrawal is received by November 15, 2026. No refund will be given after November 15, 2026",
-            "url": "https://aims-international.org/aims24/Registration.html",
-            "excerpt": "The registration fee (minus US $100 or Rs. 1000 for participants from India) will be refunded, if a written request of withdrawal is received by November 15, 2026. No refund will be given after November 15, 2026"
-          }
-        ],
-        "submission_links": [
-          {
-            "value": "Paper Submission",
-            "url": "https://aims-international.org/aims24/",
-            "excerpt": "Paper Submission",
-            "target": "https://aims-international.org/aims24/Paper-Submission.html"
-          },
-          {
-            "value": "Abstract Submission",
-            "url": "https://aims-international.org/aims24/",
-            "excerpt": "Abstract Submission",
-            "target": "https://aims-international.org/aims24/Abstract-Submission-Closed.html"
-          }
-        ],
-        "instruction_links": [],
-        "template_links": [],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
-        "ieee_edition": {},
-        "serial_source_matches": []
-      }
-    },
     {
       "name": "1st International Conference on Intelligent Systems and Emerging Technologies",
       "start_date": "2026-12-23",
@@ -190,7 +83,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -302,7 +195,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -419,7 +312,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -457,7 +350,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -509,7 +402,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -665,7 +558,7 @@
         ],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "checked",
+        "detail_check": "stale",
         "details_checked_on": "2026-12-21",
         "ieee_edition": {},
         "serial_source_matches": []
@@ -709,7 +602,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -819,7 +712,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -862,7 +755,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1058,7 +951,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1117,7 +1010,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1207,7 +1100,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1307,7 +1200,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1363,7 +1256,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1418,7 +1311,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1478,7 +1371,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1527,7 +1420,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1757,7 +1650,41 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "From Hosting South Gujarat’s Regional Conference to the Global Summit: AURO University Joins VGGS 2027",
+      "start_date": "2027-01-10",
+      "location": "Gandhinagar, India",
+      "external_url": "https://www.aurouniversity.edu.in/event/from-hosting-south-gujarats-regional-conference-to-the-global-summit-auro-university-joins-vggs-2027/",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-22",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1859,7 +1786,42 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "A report on National Conference on Indian Knowledge System: Science and Technology (NCIKSST)-2026",
+      "start_date": "2027-01-11",
+      "location": "Pune, India",
+      "external_url": "https://www.iiserpune.ac.in/news",
+      "contact": "https://www.iiserpune.ac.in/contact",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology",
+          "Social Sciences & Humanities"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-22",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1924,7 +1886,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2017,13 +1979,7 @@
           ]
         },
         "mode": null,
-        "fees": [
-          {
-            "value": "Industry Participants | 12,500 | 300 | Standard Single Occupancy Room | ₹ 3150",
-            "url": "https://iimk.ac.in/apps/ICOPEX2027/",
-            "excerpt": "Industry Participants | 12,500 | 300 | Standard Single Occupancy Room | ₹ 3150"
-          }
-        ],
+        "fees": [],
         "submission_links": [
           {
             "value": "[FULL PAPER SUBMISSION FOR SHORTLISTED PAPERS]",
@@ -2056,7 +2012,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2099,7 +2055,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2261,7 +2217,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2358,7 +2314,7 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "checked",
+        "detail_check": "stale",
         "details_checked_on": "2026-12-21",
         "ieee_edition": {},
         "serial_source_matches": []
@@ -2393,7 +2349,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2427,7 +2383,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2465,7 +2421,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2578,7 +2534,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2621,7 +2577,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2718,7 +2674,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2769,9 +2725,9 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {
           "Abstract": {
-            "value": "2026-12-20",
+            "value": "2027-01-05",
             "url": "https://www.aivb27iitkgp.com/",
-            "excerpt": "Abstract Submission Deadline Extended until | December 20, 2026",
+            "excerpt": "Abstract Submission Deadline Extended until | January 05, 2027",
             "kind": "Abstract",
             "extended": true
           },
@@ -2827,7 +2783,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2902,7 +2858,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2977,7 +2933,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3030,7 +2986,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3111,7 +3067,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3159,7 +3115,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3202,7 +3158,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3296,7 +3252,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3389,7 +3345,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3438,7 +3394,80 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "3rd International Conference on AI for Humanity: Leveraging Indian Knowledge Systems to Accelerate Sustainable Development Goals",
+      "start_date": "2027-01-22",
+      "location": "Raipur, India",
+      "external_url": "https://kalingauniversity.ac.in/brochure/ai-for-humanity-2027.pdf",
+      "contact": "education.conferences@kalingauniversity.ac.in",
+      "publication": "Journal (selected papers; planned); Proceedings (selected papers; planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://kalingauniversity.ac.in/brochure/ai-for-humanity-2027.pdf",
+          "excerpt": "Selected peer-reviewed papers will be published in a reputed peer-reviewed journal (publication charges apply) · Additional selected papers will be considered for an"
+        },
+        {
+          "category": "Proceedings",
+          "status": "selected papers; planned",
+          "url": "https://kalingauniversity.ac.in/brochure/ai-for-humanity-2027.pdf",
+          "excerpt": "apply) · Additional selected papers will be considered for an edited volume (ISBN) with"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Kalinga University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://kalingauniversity.ac.in/brochure/ai-for-humanity-2027.pdf",
+            "excerpt": "Sustainable Development Goals, organised by the faculty of education, Kalinga University, Naya Raipur, will the faculty of education, Kalinga University, Naya Raipur, will"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Environment & Earth Sciences",
+          "Social Sciences & Humanities"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2026-12-15",
+            "url": "https://kalingauniversity.ac.in/brochure/ai-for-humanity-2027.pdf",
+            "excerpt": "Last Date of Submission of Abstract: 15 December 2026",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://kalingauniversity.ac.in/brochure/ai-for-humanity-2027.pdf",
+          "excerpt": "Mode: Hybrid"
+        },
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-22",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3556,7 +3585,7 @@
         ],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "checked",
+        "detail_check": "stale",
         "details_checked_on": "2026-12-21",
         "ieee_edition": {},
         "serial_source_matches": []
@@ -3658,7 +3687,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3765,7 +3794,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3845,7 +3874,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -3951,25 +3980,11 @@
             "extended": false
           },
           "Abstract": {
-            "value": "",
+            "value": "2026-12-30",
+            "url": "https://cobmai.msb.ac.in/",
+            "excerpt": "Abstract submissions are officially open. Please submit your structured abstract (maximum 250 words) through the dedicated online submission form before the extended deadline of | 30 December, 2026",
             "kind": "Abstract",
-            "conflict": true,
-            "alternatives": [
-              {
-                "value": "2026-12-26",
-                "url": "https://cobmai.msb.ac.in/",
-                "excerpt": "Abstract submissions are officially open. Please submit your 200–300 word structured abstract through the dedicated MSB portal form before the deadline of | 26 December, 2026",
-                "kind": "Abstract",
-                "extended": false
-              },
-              {
-                "value": "2026-12-30",
-                "url": "https://cobmai.msb.ac.in/",
-                "excerpt": "Abstract Submission Closes | Final deadline for submitting abstracts for oral and poster presentation evaluations. | December 30, 2026",
-                "kind": "Abstract",
-                "extended": false
-              }
-            ]
+            "extended": true
           }
         },
         "opening_dates": {},
@@ -4039,7 +4054,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4082,7 +4097,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4262,7 +4277,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4348,7 +4363,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4382,7 +4397,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4433,7 +4448,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4511,7 +4526,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4565,7 +4580,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4650,7 +4665,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4694,7 +4709,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4766,7 +4781,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4883,7 +4898,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4947,7 +4962,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5097,7 +5112,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5153,7 +5168,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5272,7 +5287,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5401,7 +5416,7 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "checked",
+        "detail_check": "stale",
         "details_checked_on": "2026-12-21",
         "ieee_edition": {},
         "serial_source_matches": []
@@ -5469,7 +5484,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5516,7 +5531,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5743,7 +5758,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5857,7 +5872,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5948,7 +5963,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6010,7 +6025,7 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "checked",
+        "detail_check": "stale",
         "details_checked_on": "2026-12-21",
         "ieee_edition": {},
         "serial_source_matches": []
@@ -6090,7 +6105,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6171,7 +6186,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6217,7 +6232,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6366,7 +6381,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6514,7 +6529,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6593,7 +6608,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6706,7 +6721,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6849,12 +6864,6 @@
         ],
         "submission_links": [
           {
-            "value": "Click Here for Full Paper Submission",
-            "url": "https://www.sjcc.edu.in/Conference/ICBELTS26/",
-            "excerpt": "Click Here for Full Paper Submission",
-            "target": "https://easychair.org/conferences/?conf=icbelts2027"
-          },
-          {
             "value": "Paper Submission",
             "url": "https://www.sjcc.edu.in/Conference/ICBELTS26/",
             "excerpt": "Paper Submission",
@@ -6885,7 +6894,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6985,7 +6994,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7064,7 +7073,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7169,7 +7178,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7179,7 +7188,7 @@
       "start_date": "2027-02-16",
       "location": "Kharagpur, India",
       "external_url": "https://acscm2027.iitkgp.ac.in/index.html",
-      "contact": "https://acscm2027.iitkgp.ac.in/contact.html",
+      "contact": "acscm2027@gmail.com",
       "publication": "Not stated",
       "indexing": "Not stated",
       "publication_claims": [],
@@ -7205,11 +7214,25 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {
           "Abstract": {
-            "value": "2026-12-20",
-            "url": "https://acscm2027.iitkgp.ac.in/index.html",
-            "excerpt": "Abstract Submission Closes | 20 December 2026",
+            "value": "",
             "kind": "Abstract",
-            "extended": false
+            "conflict": true,
+            "alternatives": [
+              {
+                "value": "2026-12-30",
+                "url": "https://acscm2027.iitkgp.ac.in/index.html",
+                "excerpt": "Abstract Submission Closes | 30 December 2026",
+                "kind": "Abstract",
+                "extended": false
+              },
+              {
+                "value": "2026-12-20",
+                "url": "https://acscm2027.iitkgp.ac.in/downloads/ACSCM2027_Conference_Brochure.pdf?v=3ae7ab5b3e92",
+                "excerpt": "Abstract submission Closes on: 20th Dec 2026",
+                "kind": "Abstract",
+                "extended": false
+              }
+            ]
           }
         },
         "opening_dates": {
@@ -7222,25 +7245,25 @@
         },
         "notification_date": {
           "value": "2026-12-30",
-          "url": "https://acscm2027.iitkgp.ac.in/index.html",
-          "excerpt": "Abstract Acceptance Notification | 30 December 2026"
+          "url": "https://acscm2027.iitkgp.ac.in/downloads/ACSCM2027_Conference_Brochure.pdf?v=3ae7ab5b3e92",
+          "excerpt": "Abstract Acceptance Notification: 30th Dec 2026"
         },
         "mode": null,
         "fees": [
           {
-            "value": "Student | ₹1,534.00",
-            "url": "https://acscm2027.iitkgp.ac.in/registration.html",
-            "excerpt": "Student | ₹1,534.00"
+            "value": "INR 1534 for students (UG/PG/RS)",
+            "url": "https://acscm2027.iitkgp.ac.in/downloads/ACSCM2027_Conference_Brochure.pdf?v=3ae7ab5b3e92",
+            "excerpt": "INR 1534 for students (UG/PG/RS)"
           },
           {
-            "value": "Faculty | ₹4,000.20",
-            "url": "https://acscm2027.iitkgp.ac.in/registration.html",
-            "excerpt": "Faculty | ₹4,000.20"
+            "value": "INR 4000 for Faculty/Academicians /Post Docs",
+            "url": "https://acscm2027.iitkgp.ac.in/downloads/ACSCM2027_Conference_Brochure.pdf?v=3ae7ab5b3e92",
+            "excerpt": "INR 4000 for Faculty/Academicians /Post Docs"
           },
           {
-            "value": "Industry | ₹8,000.40",
-            "url": "https://acscm2027.iitkgp.ac.in/registration.html",
-            "excerpt": "Industry | ₹8,000.40"
+            "value": "INR 8000 for Industry",
+            "url": "https://acscm2027.iitkgp.ac.in/downloads/ACSCM2027_Conference_Brochure.pdf?v=3ae7ab5b3e92",
+            "excerpt": "INR 8000 for Industry"
           }
         ],
         "submission_links": [],
@@ -7263,7 +7286,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7341,8 +7364,8 @@
               },
               {
                 "value": "2026-11-10",
-                "url": "https://fos2027.iitkgp.ac.in/",
-                "excerpt": "| Paper Submission Deadline | 30 SEP. 2026 , 15 OCT. 2026 , 31 OCT. 2026 10 NOV. 2026 DEADLINE OVER",
+                "url": "https://fos2027.iitkgp.ac.in/images/brochure.pdf",
+                "excerpt": "Paper Submission Deadline 10 November, 2026",
                 "kind": "Paper",
                 "extended": false
               }
@@ -7358,9 +7381,19 @@
           }
         },
         "notification_date": {
-          "value": "2026-12-25",
-          "url": "https://fos2027.iitkgp.ac.in/",
-          "excerpt": "| Notification of Acceptance | 25 DEC. 2026"
+          "conflict": true,
+          "alternatives": [
+            {
+              "value": "2026-12-25",
+              "url": "https://fos2027.iitkgp.ac.in/",
+              "excerpt": "| Notification of Acceptance | 25 DEC. 2026"
+            },
+            {
+              "value": "2026-12-15",
+              "url": "https://fos2027.iitkgp.ac.in/images/brochure.pdf",
+              "excerpt": "Notification of Acceptance 15 December, 2026"
+            }
+          ]
         },
         "mode": null,
         "fees": [],
@@ -7390,7 +7423,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7480,7 +7513,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7546,7 +7579,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7589,7 +7622,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7650,7 +7683,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7701,7 +7734,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7792,7 +7825,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7956,10 +7989,10 @@
       "location": "Jaipur, India",
       "external_url": "https://www.jaipuria.ac.in/event/jaipuria-14th-international-youth-conference/",
       "contact": "https://www.jaipuria.ac.in/contact/",
-      "publication": "Not stated",
-      "indexing": "Not stated",
+      "publication": "Not checked",
+      "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "stale",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
         "hosting_institutions": [],
@@ -8419,7 +8452,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8681,7 +8714,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8803,7 +8836,7 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "not_event_specific",
+        "detail_check": "unavailable",
         "details_checked_on": ""
       }
     },
@@ -9072,30 +9105,21 @@
       }
     },
     {
-      "name": "21st National Conference on Interdependence, Integration & Co-creation",
-      "start_date": "2027-02-27",
-      "location": "Lucknow, India",
-      "external_url": "https://www.jaipuria.ac.in/event/iic2027/",
-      "contact": "https://www.jaipuria.ac.in/contact/",
-      "publication": "Not stated",
-      "indexing": "Not stated",
+      "name": "PRAKASH 2027 - International Conference on Indian Knowledge Systems",
+      "start_date": "2027-02-26",
+      "location": "Jaipur, India",
+      "external_url": "https://www.iciks2027.org/",
+      "contact": "iksconf.prakash@poornima.org",
+      "publication": "Not checked",
+      "indexing": "Not checked",
       "publication_claims": [],
-      "publication_check": "checked",
+      "publication_check": "not_checked",
       "publication_tags": [],
       "details": {
-        "hosting_institutions": [
-          {
-            "value": "Jaipuria Institute of Management",
-            "type": "Not classified",
-            "type_source": "",
-            "role": "Event institution",
-            "url": "https://www.jaipuria.ac.in/event/iic2027/",
-            "excerpt": "21st National Conference on Interdependence, Integration & Co-creation - Jaipuria Institute of Management"
-          }
-        ],
+        "hosting_institutions": [],
         "host_schema": 1,
         "domains": [
-          "Multidisciplinary / Other"
+          "Social Sciences & Humanities"
         ],
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {},
@@ -9108,10 +9132,8 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
-        "ieee_edition": {},
-        "serial_source_matches": []
+        "detail_check": "unavailable",
+        "details_checked_on": ""
       }
     },
     {
@@ -9243,6 +9265,49 @@
             "target": "https://sinset.poornima.edu.in/index.html#call-for-papers"
           }
         ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-21",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "21st National Conference on Interdependence, Integration & Co-creation",
+      "start_date": "2027-02-27",
+      "location": "Lucknow, India",
+      "external_url": "https://www.jaipuria.ac.in/event/iic2027/",
+      "contact": "https://www.jaipuria.ac.in/contact/",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Jaipuria Institute of Management",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Event institution",
+            "url": "https://www.jaipuria.ac.in/event/iic2027/",
+            "excerpt": "21st National Conference on Interdependence, Integration & Co-creation - Jaipuria Institute of Management"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
@@ -9424,7 +9489,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9631,6 +9696,129 @@
         "index_candidates": [],
         "detail_check": "checked",
         "details_checked_on": "2026-12-21",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "International Symposium on GenZ Workforce: Training, Learning and Development",
+      "start_date": "2027-03-05",
+      "location": "Bhubaneswar, India",
+      "external_url": "https://www.iimt.ac.in/symposium.php",
+      "contact": "https://www.iimt.ac.in/contact.php",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-23",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "Conference Highlights",
+      "start_date": "2027-03-09",
+      "location": "Belagavi, India",
+      "external_url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+      "contact": "",
+      "publication": "Proceedings (announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+          "excerpt": "opportunity for selected and accepted research papers through the EAI Conference Proceedings series."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "KLS Institute of Management Education and Research",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+            "excerpt": "About the Organising Institution  KLS Institute of Management Education and Research (KLS IMER), Belagavi"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "",
+            "kind": "Paper",
+            "conflict": true,
+            "alternatives": [
+              {
+                "value": "2026-11-30",
+                "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+                "excerpt": "Full paper submission deadline | 30 November 2026",
+                "kind": "Paper",
+                "extended": false
+              },
+              {
+                "value": "2027-02-18",
+                "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+                "excerpt": "Final paper submission deadline | 18 February 2027",
+                "kind": "Paper",
+                "extended": false
+              }
+            ]
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {
+          "value": "2027-01-29",
+          "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+          "excerpt": "Acceptance notification | 29 January 2027"
+        },
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+          "excerpt": "Hybrid participation for wider geographical accessibility."
+        },
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php",
+            "excerpt": "Call for Papers",
+            "target": "https://www.klsimer.edu/International_Conference_AC_HAIC_2027.php#tracks"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10286,6 +10474,111 @@
       }
     },
     {
+      "name": "SANKALP 2027 - International Conference on Sustainable AI and Next-Gen Knowledge, Automation, Learning & Prediction",
+      "start_date": "2027-03-12",
+      "location": "Jaipur, India",
+      "external_url": "https://sankalp.jklu.edu.in/",
+      "contact": "https://sankalp.jklu.edu.in/contact",
+      "publication": "Journal (planned); Proceedings (announced)",
+      "indexing": "Scopus (proposed); Web of Science (proposed)",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "planned",
+          "url": "https://sankalp.jklu.edu.in/call-for-papers",
+          "excerpt": "papers will also be recommended for fast-track publication in Scopus/SCI-indexed journals."
+        },
+        {
+          "category": "Proceedings",
+          "status": "announced",
+          "url": "https://sankalp.jklu.edu.in/call-for-papers",
+          "excerpt": "paper must register and present the paper for publication in proceedings."
+        },
+        {
+          "category": "Scopus",
+          "status": "proposed",
+          "url": "https://sankalp.jklu.edu.in/call-for-papers",
+          "excerpt": "high-impact papers will also be recommended for fast-track publication in Scopus/SCI-indexed journals."
+        },
+        {
+          "category": "Web of Science",
+          "status": "proposed",
+          "url": "https://sankalp.jklu.edu.in/call-for-papers",
+          "excerpt": "papers will also be recommended for fast-track publication in Scopus/ SCI-indexed journals."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Proceedings",
+        "Journal",
+        "Scopus",
+        "Web of Science"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "JK Lakshmipat University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Host",
+            "url": "https://sankalp.jklu.edu.in/",
+            "excerpt": "Hosted by the Institute of Engineering & Technology (IET), JK Lakshmipat University, Jaipur. the Institute of Engineering & Technology (IET), JK Lakshmipat University, Jaipur."
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Engineering & Technology",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2026-12-20",
+            "url": "https://sankalp.jklu.edu.in/",
+            "excerpt": "Full Paper Submission Deadline | 20 December 2026",
+            "kind": "Paper",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {
+          "value": "2027-01-15",
+          "url": "https://sankalp.jklu.edu.in/",
+          "excerpt": "Notification of Acceptance | 15 January 2027"
+        },
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://sankalp.jklu.edu.in/",
+          "excerpt": "Conference mode: Hybrid"
+        },
+        "fees": [],
+        "submission_links": [
+          {
+            "value": "Submit Paper",
+            "url": "https://sankalp.jklu.edu.in/",
+            "excerpt": "Submit Paper",
+            "target": "https://cmt3.research.microsoft.com/JKLUSANKALP2027"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://sankalp.jklu.edu.in/",
+            "excerpt": "Call for Papers",
+            "target": "https://sankalp.jklu.edu.in/call-for-papers"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-22",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
       "name": "🗓 Countdown to Conference",
       "start_date": "2027-03-12",
       "location": "Uttarakhand, India",
@@ -10814,7 +11107,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10944,6 +11237,89 @@
         "index_candidates": [],
         "detail_check": "checked",
         "details_checked_on": "2026-12-21",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "7th international conference on “Advanced Engineering Optimization Through",
+      "start_date": "2027-03-26",
+      "location": "Surat, India",
+      "external_url": "https://www.svnit.ac.in/Data/Notice/2026/September/AEOTIT.Conference.Announcement.pdf",
+      "contact": "",
+      "publication": "Springer (selected papers; planned); Journal (selected papers; planned); Proceedings (selected papers; planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Springer",
+          "status": "selected papers; planned",
+          "url": "https://www.svnit.ac.in/Data/Notice/2026/September/AEOTIT.Conference.Announcement.pdf",
+          "excerpt": "(Selected papers are likely to be published in Springer Proceedings and special issues of journals) 26-28 March 2027"
+        },
+        {
+          "category": "Journal",
+          "status": "selected papers; planned",
+          "url": "https://www.svnit.ac.in/Data/Notice/2026/September/AEOTIT.Conference.Announcement.pdf",
+          "excerpt": "papers are likely to be published in Springer Proceedings and special issues of journals) 26-28 March 2027"
+        },
+        {
+          "category": "Proceedings",
+          "status": "selected papers; planned",
+          "url": "https://www.svnit.ac.in/Data/Notice/2026/September/AEOTIT.Conference.Announcement.pdf",
+          "excerpt": "(Selected papers are likely to be published in Springer Proceedings and special issues of journals) 26-28 March 2027"
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Springer",
+        "Journal",
+        "Proceedings"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology",
+          "Physics & Mathematics"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2027-03-01",
+            "url": "https://www.svnit.ac.in/Data/Notice/2026/September/AEOTIT.Conference.Announcement.pdf",
+            "excerpt": "• Last date for submission of full manuscripts: March 1, 2027.",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Submission (type not stated)": {
+            "value": "2027-02-15",
+            "url": "https://www.svnit.ac.in/Data/Notice/2026/September/AEOTIT.Conference.Announcement.pdf",
+            "excerpt": "• Last date for submission of one-page Abstracts: February 15, 2027 (However,",
+            "kind": "Submission (type not stated)",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://www.svnit.ac.in/Data/Notice/2026/September/AEOTIT.Conference.Announcement.pdf",
+          "excerpt": "(Hybrid mode)"
+        },
+        "fees": [
+          {
+            "value": "• Delegates from academic institutions (faculty/students)/industries and R&D | organizations: Rs. 2000 + 18%GST = Rs. 2360 (Indians)",
+            "url": "https://www.svnit.ac.in/Data/Notice/2026/September/AEOTIT.Conference.Announcement.pdf",
+            "excerpt": "• Delegates from academic institutions (faculty/students)/industries and R&D | organizations: Rs. 2000 + 18%GST = Rs. 2360 (Indians)"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-22",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11148,7 +11524,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11322,7 +11698,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11432,7 +11808,7 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "checked",
+        "detail_check": "stale",
         "details_checked_on": "2026-12-21",
         "ieee_edition": {},
         "serial_source_matches": []
@@ -11693,7 +12069,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11790,7 +12166,92 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "3rd International Conference on Startup Ventures - Technology Development and Future Strategies",
+      "start_date": "2027-04-08",
+      "location": "Palwal, India",
+      "external_url": "https://svtdfs.svsu.ac.in/",
+      "contact": "",
+      "publication": "Journal (selected papers; announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; announced",
+          "url": "https://svtdfs.svsu.ac.in/flyer-finals.pdf",
+          "excerpt": "will be published after a peer review process as per journal norms."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal"
+      ],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Abstract": {
+            "value": "2027-01-15",
+            "url": "https://svtdfs.svsu.ac.in/",
+            "excerpt": "Abstract Submission | 15 Jan. 2027",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {
+          "value": "2027-01-22",
+          "url": "https://svtdfs.svsu.ac.in/",
+          "excerpt": "Acceptance Notification | 22 Jan. 2027"
+        },
+        "mode": null,
+        "fees": [
+          {
+            "value": "Research Students | Rs. 4,500/-",
+            "url": "https://svtdfs.svsu.ac.in/",
+            "excerpt": "Research Students | Rs. 4,500/-"
+          },
+          {
+            "value": "Industry Delegates | Rs. 7,000/-",
+            "url": "https://svtdfs.svsu.ac.in/",
+            "excerpt": "Industry Delegates | Rs. 7,000/-"
+          },
+          {
+            "value": "Industry | Rs. 4500/-",
+            "url": "https://svtdfs.svsu.ac.in/flyer-finals.pdf",
+            "excerpt": "Industry | Rs. 4500/-"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Submit Now: CMT Submission Link",
+            "url": "https://svtdfs.svsu.ac.in/",
+            "excerpt": "Submit Now: CMT Submission Link",
+            "target": "https://cmt3.research.microsoft.com/SVTDFS2027/Submission/Index"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers & Important Dates & Tracks",
+            "url": "https://svtdfs.svsu.ac.in/",
+            "excerpt": "Call for Papers & Important Dates & Tracks",
+            "target": "https://svtdfs.svsu.ac.in/flyer-finals.pdf"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11999,7 +12460,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12105,7 +12566,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-21",
+        "details_checked_on": "2026-12-23",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13226,6 +13687,79 @@
         "index_candidates": [],
         "detail_check": "checked",
         "details_checked_on": "2026-12-21",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "Conference Sponsors",
+      "start_date": "2027-12-15",
+      "location": "Coimbatore, India",
+      "external_url": "https://www.amrita.edu/events/international-conference-on-graph-theory-and-its-applications-icgta-2027/",
+      "contact": "https://www.amrita.edu/contact/",
+      "publication": "Journal (selected papers; announced)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "Journal",
+          "status": "selected papers; announced",
+          "url": "https://www.amrita.edu/events/international-conference-on-graph-theory-and-its-applications-icgta-2027/",
+          "excerpt": "Selected papers will be published in a journal as a special issue."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "Journal"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Amrita Vishwa Vidyapeetham",
+            "type": "Deemed university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://www.amrita.edu/events/international-conference-on-graph-theory-and-its-applications-icgta-2027/",
+            "excerpt": "Organized By:  Department of Mathematics, School of Physical Sciences Amrita Vishwa Vidyapeetham, Coimbatore"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2027-09-15",
+            "url": "https://www.amrita.edu/events/international-conference-on-graph-theory-and-its-applications-icgta-2027/",
+            "excerpt": "Full paper submission | : September 15, 2027",
+            "kind": "Paper",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "Registration fee | : Rs. 3,000",
+            "url": "https://www.amrita.edu/events/international-conference-on-graph-theory-and-its-applications-icgta-2027/",
+            "excerpt": "Registration fee | : Rs. 3,000"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://www.amrita.edu/events/international-conference-on-graph-theory-and-its-applications-icgta-2027/",
+            "excerpt": "Call for Papers",
+            "target": "https://www.amrita.edu/events/international-conference-on-graph-theory-and-its-applications-icgta-2027/#uagb-tabs__tab0"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-22",
         "ieee_edition": {},
         "serial_source_matches": []
       }
