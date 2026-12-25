@@ -2,7 +2,7 @@
   "sources_total": 44,
   "sources_reached": 17,
   "sources_failed": 27,
-  "candidate_count": 839,
+  "candidate_count": 841,
   "source_results": [
     {
       "state": "Rajasthan",
@@ -141,9 +141,9 @@
       "agency": "NCS Govt Jobs",
       "url": "https://www.ncs.gov.in/job-seeker/Pages/GovtJob.aspx",
       "landing_status": 200,
-      "detail_pages_fetched": 4,
+      "detail_pages_fetched": 5,
       "pdfs_fetched": 0,
-      "candidates": 18,
+      "candidates": 22,
       "errors": []
     },
     {
@@ -255,7 +255,7 @@
       "landing_status": 200,
       "detail_pages_fetched": 8,
       "pdfs_fetched": 2,
-      "candidates": 17,
+      "candidates": 18,
       "errors": []
     },
     {
