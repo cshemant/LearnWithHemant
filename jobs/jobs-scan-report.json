@@ -2,18 +2,18 @@
   "sources_total": 44,
   "sources_reached": 17,
   "sources_failed": 27,
-  "candidate_count": 836,
+  "candidate_count": 839,
   "source_results": [
     {
       "state": "Rajasthan",
       "agency": "State Recruitment Portal",
       "url": "https://recruitment.rajasthan.gov.in/",
-      "landing_status": null,
+      "landing_status": 503,
       "detail_pages_fetched": 0,
       "pdfs_fetched": 0,
       "candidates": 0,
       "errors": [
-        "landing page unavailable (network error)"
+        "landing page unavailable (503)"
       ]
     },
     {
@@ -123,7 +123,7 @@
       "landing_status": 200,
       "detail_pages_fetched": 8,
       "pdfs_fetched": 0,
-      "candidates": 19,
+      "candidates": 21,
       "errors": []
     },
     {
@@ -255,7 +255,7 @@
       "landing_status": 200,
       "detail_pages_fetched": 8,
       "pdfs_fetched": 2,
-      "candidates": 16,
+      "candidates": 17,
       "errors": []
     },
     {
