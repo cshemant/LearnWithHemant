@@ -2,18 +2,18 @@
   "sources_total": 44,
   "sources_reached": 17,
   "sources_failed": 27,
-  "candidate_count": 840,
+  "candidate_count": 838,
   "source_results": [
     {
       "state": "Rajasthan",
       "agency": "State Recruitment Portal",
       "url": "https://recruitment.rajasthan.gov.in/",
-      "landing_status": null,
+      "landing_status": 503,
       "detail_pages_fetched": 0,
       "pdfs_fetched": 0,
       "candidates": 0,
       "errors": [
-        "landing page unavailable (network error)"
+        "landing page unavailable (503)"
       ]
     },
     {
@@ -253,9 +253,9 @@
       "agency": "Kerala PSC",
       "url": "https://www.keralapsc.gov.in/notifications",
       "landing_status": 200,
-      "detail_pages_fetched": 8,
+      "detail_pages_fetched": 6,
       "pdfs_fetched": 2,
-      "candidates": 17,
+      "candidates": 13,
       "errors": []
     },
     {
