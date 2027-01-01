@@ -1,94 +1,7 @@
 {
-  "updated_at": "2026-12-31T08:21:45+05:30",
+  "updated_at": "2027-01-01T08:26:54+05:30",
   "publication_note": "Organizer claims do not guarantee future indexing; source coverage matches are limited to named sources. Details are source-backed where available.",
   "conferences": [
-    {
-      "name": "2nd GLOBAL ASSAMESE CONVENTION 2027 | AdtU",
-      "start_date": "2026-12-31",
-      "location": "Assam, India",
-      "external_url": "https://adtu.in/news-and-events/news-details/2nd-global-assamese-convention-2027-adtu",
-      "contact": "https://adtu.in/contact/",
-      "publication": "Not stated",
-      "indexing": "Not stated",
-      "publication_claims": [],
-      "publication_check": "checked",
-      "publication_tags": [],
-      "details": {
-        "hosting_institutions": [
-          {
-            "value": "Assam Down Town University",
-            "type": "Private university",
-            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
-            "role": "Event institution",
-            "url": "https://adtu.in/news-and-events/news-details/2nd-global-assamese-convention-2027-adtu",
-            "excerpt": "News and Events | Assam down town University"
-          }
-        ],
-        "host_schema": 1,
-        "domains": [
-          "Multidisciplinary / Other"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {},
-        "opening_dates": {},
-        "notification_date": {},
-        "mode": null,
-        "fees": [],
-        "submission_links": [],
-        "instruction_links": [],
-        "template_links": [],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-31",
-        "ieee_edition": {},
-        "serial_source_matches": []
-      }
-    },
-    {
-      "name": "International Conference on Advances in Sustainable Development, Innovation, and Green Technology 2024, organized by the Faculty of Engineering & Directorate of Innovation, Startup & Acceleration.",
-      "start_date": "2026-12-31",
-      "location": "Assam, India",
-      "external_url": "https://adtu.in/news-and-events/news-details/adtu-hosted-international-conference-advances-sustainable-development-innovation-green-technology-icas-digt-organized-faculty-engineering-directorate-innovation-startup-acceleration",
-      "contact": "https://adtu.in/contact/",
-      "publication": "Not stated",
-      "indexing": "Not stated",
-      "publication_claims": [],
-      "publication_check": "checked",
-      "publication_tags": [],
-      "details": {
-        "hosting_institutions": [
-          {
-            "value": "Assam Down Town University",
-            "type": "Private university",
-            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
-            "role": "Event institution",
-            "url": "https://adtu.in/news-and-events/news-details/adtu-hosted-international-conference-advances-sustainable-development-innovation-green-technology-icas-digt-organized-faculty-engineering-directorate-innovation-startup-acceleration",
-            "excerpt": "News and Events | Assam down town University"
-          }
-        ],
-        "host_schema": 1,
-        "domains": [
-          "Engineering & Technology",
-          "Environment & Earth Sciences"
-        ],
-        "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {},
-        "opening_dates": {},
-        "notification_date": {},
-        "mode": null,
-        "fees": [],
-        "submission_links": [],
-        "instruction_links": [],
-        "template_links": [],
-        "index_verification": [],
-        "index_candidates": [],
-        "detail_check": "checked",
-        "details_checked_on": "2026-12-31",
-        "ieee_edition": {},
-        "serial_source_matches": []
-      }
-    },
     {
       "name": "International Conference on Emerging Technologies, Analytics and Operations (ICETAO - 2027)",
       "start_date": "2027-01-02",
@@ -237,7 +150,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -324,7 +237,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -375,7 +288,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -831,7 +744,16 @@
       "publication_check": "checked",
       "publication_tags": [],
       "details": {
-        "hosting_institutions": [],
+        "hosting_institutions": [
+          {
+            "value": "Kerala University of Fisheries & Ocean Studies",
+            "type": "Government university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://kufos.ac.in/2nd-international-fisheries-congress-expo-2027-6-8-january-2027-kufos-panangad-kochi-kerala-india/",
+            "excerpt": "The Kerala University of Fisheries and Ocean Studies (KUFOS), in association with the College of Fisheries Panangad Alumni Association (COFPAA),  is organizing the 2nd International Fisheries Congress & Expo 2027 from 6 to 8 January 2027 at the KUFOS"
+          }
+        ],
         "host_schema": 1,
         "domains": [
           "Agriculture & Food"
@@ -847,8 +769,10 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "unavailable",
-        "details_checked_on": ""
+        "detail_check": "checked",
+        "details_checked_on": "2027-01-01",
+        "ieee_edition": {},
+        "serial_source_matches": []
       }
     },
     {
@@ -974,16 +898,7 @@
       "publication_check": "checked",
       "publication_tags": [],
       "details": {
-        "hosting_institutions": [
-          {
-            "value": "JCT College of Engineering and Technology",
-            "type": "Other institution",
-            "type_source": "",
-            "role": "Event institution",
-            "url": "https://jct.ac.in/events/aicte-sponsored-international-conference-on-recent-trends-in-electrical-scie",
-            "excerpt": "The Department of Electrical and Electronics Engineering at JCT College of Engineering and Technology successfully organized the AICTE-sponsored International Conference on Recent Trends in Electrical Science and Technology, held from August 11th to "
-          }
-        ],
+        "hosting_institutions": [],
         "host_schema": 1,
         "domains": [
           "Engineering & Technology"
@@ -1000,7 +915,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1301,7 +1216,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -1892,6 +1807,60 @@
       }
     },
     {
+      "name": "Anveshan 2026 International Student Research Convention",
+      "start_date": "2027-01-07",
+      "location": "Jalgaon, India",
+      "external_url": "https://nmu.ac.in/portals/0/Anveshan2026/Index.html?_v=1789464762525",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Kavayitri Bahinabai Chaudhari North Maharashtra University",
+            "type": "Government university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Event institution",
+            "url": "https://nmu.ac.in/portals/0/Anveshan2026/Index.html?_v=1789464762525",
+            "excerpt": "Anveshan 2026 | West Zone | Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon."
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [
+          {
+            "value": "Indian Students: | ₹800",
+            "url": "https://nmu.ac.in/portals/0/Anveshan2026/Index.html?_v=1789464762525",
+            "excerpt": "Indian Students: | ₹800"
+          },
+          {
+            "value": "International Students: | $10",
+            "url": "https://nmu.ac.in/portals/0/Anveshan2026/Index.html?_v=1789464762525",
+            "excerpt": "International Students: | $10"
+          }
+        ],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-31",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
       "name": "International Conference on Youth for Impact 2.0: Advancing Social Equity, Inclusion and Transformative Leadership",
       "start_date": "2027-01-07",
       "location": "Indore, India",
@@ -2104,7 +2073,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2188,7 +2157,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2383,7 +2352,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -2520,7 +2489,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -4323,7 +4292,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5108,7 +5077,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5199,7 +5168,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5288,7 +5257,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5501,7 +5470,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5623,7 +5592,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -5850,7 +5819,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6170,7 +6139,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6267,7 +6236,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6357,7 +6326,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6444,7 +6413,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6720,7 +6689,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6887,7 +6856,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6953,7 +6922,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -6987,7 +6956,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7322,7 +7291,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7421,7 +7390,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7634,7 +7603,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7732,7 +7701,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7828,7 +7797,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7891,7 +7860,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -7982,7 +7951,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8061,7 +8030,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8142,7 +8111,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8244,7 +8213,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8304,7 +8273,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8346,7 +8315,7 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "checked",
+        "detail_check": "stale",
         "details_checked_on": "2026-12-30",
         "ieee_edition": {},
         "serial_source_matches": []
@@ -8414,7 +8383,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8460,7 +8429,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8562,7 +8531,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8711,7 +8680,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8744,23 +8713,8 @@
           "Chemistry & Materials"
         ],
         "domain_basis": "Conference title (automatic classification)",
-        "deadlines": {
-          "Abstract": {
-            "value": "2026-12-20",
-            "url": "https://nbec2027.iitkgp.ac.in/abstract-submission.html",
-            "excerpt": "The Abstract Submission Deadline has been revised to | 20 December 2026",
-            "kind": "Abstract",
-            "extended": true
-          }
-        },
-        "opening_dates": {
-          "Abstract": {
-            "value": "2026-08-01",
-            "url": "https://nbec2027.iitkgp.ac.in/",
-            "excerpt": "Abstract Submission Opens | August 1, 2026",
-            "kind": "Abstract"
-          }
-        },
+        "deadlines": {},
+        "opening_dates": {},
         "notification_date": {},
         "mode": null,
         "fees": [
@@ -8792,15 +8746,9 @@
         ],
         "submission_links": [
           {
-            "value": "Submit abstract",
+            "value": "Abstract Submission",
             "url": "https://nbec2027.iitkgp.ac.in/",
-            "excerpt": "Submit abstract",
-            "target": "https://nbec2027.iitkgp.ac.in/abstract-submission.html#abstractSubmissionForm"
-          },
-          {
-            "value": "Call for abstracts Submit Abstract →",
-            "url": "https://nbec2027.iitkgp.ac.in/",
-            "excerpt": "Call for abstracts Submit Abstract →",
+            "excerpt": "Abstract Submission",
             "target": "https://nbec2027.iitkgp.ac.in/abstract-submission.html"
           }
         ],
@@ -8816,7 +8764,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8859,7 +8807,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -8916,29 +8864,29 @@
         "mode": null,
         "fees": [
           {
-            "value": "PG/UG Students | ₹2360",
+            "value": "PG/UG Students | ₹2000",
             "url": "https://dss.meri.edu.in/national-conference-on-space-technology/",
-            "excerpt": "PG/UG Students | ₹2360"
+            "excerpt": "PG/UG Students | ₹2000"
           },
           {
-            "value": "Faculty Members/Research Scholars | ₹2950",
+            "value": "Faculty Members/Research Scholars | ₹2500",
             "url": "https://dss.meri.edu.in/national-conference-on-space-technology/",
-            "excerpt": "Faculty Members/Research Scholars | ₹2950"
+            "excerpt": "Faculty Members/Research Scholars | ₹2500"
           },
           {
-            "value": "PG/UG Students | ₹2360 | ₹2950",
+            "value": "PG/UG Students | ₹2000 | ₹2500",
             "url": "https://dss.meri.edu.in/national-conference-on-space-technology/",
-            "excerpt": "PG/UG Students | ₹2360 | ₹2950"
+            "excerpt": "PG/UG Students | ₹2000 | ₹2500"
           },
           {
-            "value": "Faculty Members/Research Scholars | ₹2950 | ₹3540",
+            "value": "Faculty Members/Research Scholars | ₹2500 | ₹3000",
             "url": "https://dss.meri.edu.in/national-conference-on-space-technology/",
-            "excerpt": "Faculty Members/Research Scholars | ₹2950 | ₹3540"
+            "excerpt": "Faculty Members/Research Scholars | ₹2500 | ₹3000"
           },
           {
-            "value": "Delegates from Industry | ₹3540",
+            "value": "Delegates from Industry | ₹3000",
             "url": "https://dss.meri.edu.in/national-conference-on-space-technology/",
-            "excerpt": "Delegates from Industry | ₹3540"
+            "excerpt": "Delegates from Industry | ₹3000"
           }
         ],
         "submission_links": [],
@@ -8954,7 +8902,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9112,7 +9060,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9146,7 +9094,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9180,7 +9128,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9326,7 +9274,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9426,7 +9374,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9471,7 +9419,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9617,7 +9565,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9651,7 +9599,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9797,7 +9745,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9902,7 +9850,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -9945,7 +9893,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10053,7 +10001,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10190,7 +10138,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10310,7 +10258,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10367,7 +10315,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10457,7 +10405,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10566,7 +10514,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10609,7 +10557,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10679,7 +10627,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10780,7 +10728,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10831,7 +10779,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -10968,7 +10916,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11024,7 +10972,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11153,7 +11101,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11292,7 +11240,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11371,7 +11319,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11472,6 +11420,16 @@
         },
         "fees": [
           {
+            "value": "Students: Rs. 600/-",
+            "url": "https://klyuniv.ac.in/app/uploads/2026/12/F2-workshop-Brochure_30.12.26.pdf",
+            "excerpt": "Students: Rs. 600/-"
+          },
+          {
+            "value": "Scholars: Rs. 800/-",
+            "url": "https://klyuniv.ac.in/app/uploads/2026/12/F2-workshop-Brochure_30.12.26.pdf",
+            "excerpt": "Scholars: Rs. 800/-"
+          },
+          {
             "value": "Research Scholars ₹1,200 ₹2,200",
             "url": "https://klyuniv.ac.in/app/uploads/2026/12/Call-for-Papers.pdf",
             "excerpt": "Research Scholars ₹1,200 ₹2,200"
@@ -11482,14 +11440,9 @@
             "excerpt": "Research Scholars ₹800"
           },
           {
-            "value": "Faculty Members ₹2,000 ₹3,500",
-            "url": "https://klyuniv.ac.in/app/uploads/2026/12/Call-for-Papers.pdf",
-            "excerpt": "Faculty Members ₹2,000 ₹3,500"
-          },
-          {
-            "value": "Faculty Members ₹1,200",
-            "url": "https://klyuniv.ac.in/app/uploads/2026/12/Call-for-Papers.pdf",
-            "excerpt": "Faculty Members ₹1,200"
+            "value": "Academicians/Researchers: Rs. 1000/-",
+            "url": "https://klyuniv.ac.in/app/uploads/2026/12/F2-workshop-Brochure_30.12.26.pdf",
+            "excerpt": "Academicians/Researchers: Rs. 1000/-"
           }
         ],
         "submission_links": [],
@@ -11498,7 +11451,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11617,7 +11570,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11675,7 +11628,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11718,7 +11671,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11878,7 +11831,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -11975,7 +11928,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12037,7 +11990,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12099,7 +12052,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12139,7 +12092,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12212,7 +12165,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12280,7 +12233,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12369,7 +12322,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12402,7 +12355,7 @@
         "template_links": [],
         "index_verification": [],
         "index_candidates": [],
-        "detail_check": "not_event_specific",
+        "detail_check": "unavailable",
         "details_checked_on": ""
       }
     },
@@ -12477,7 +12430,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12590,7 +12543,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12659,7 +12612,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12709,7 +12662,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -12987,7 +12940,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13127,7 +13080,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13170,7 +13123,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13251,7 +13204,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13350,7 +13303,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13421,7 +13374,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13461,6 +13414,57 @@
       }
     },
     {
+      "name": "Two-Day National Conference",
+      "start_date": "2027-03-04",
+      "location": "Anand, India",
+      "external_url": "https://www.iicp-cvm.edu.in/uevents.php",
+      "contact": "https://www.iicp-cvm.edu.in/contact-us.php",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "COLLEGE OF PHARMACY",
+            "type": "Other institution",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://www.iicp-cvm.edu.in/uevents.php",
+            "excerpt": "Organized By  Faculty of Pharmaceutical Sciences, Indukaka Ipcowala College of Pharmacy (IICP), The Charutar Vidya Mandal (CVM) University."
+          },
+          {
+            "value": "The Charutar Vidya Mandal(CVM) University",
+            "type": "Private university",
+            "type_source": "https://www.ugc.gov.in/universitydetails/Getuniversity_details?unitypeID=0",
+            "role": "Organizer",
+            "url": "https://www.iicp-cvm.edu.in/uevents.php",
+            "excerpt": "Organized By  Faculty of Pharmaceutical Sciences, Indukaka Ipcowala College of Pharmacy (IICP), The Charutar Vidya Mandal (CVM) University."
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Multidisciplinary / Other"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-31",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
       "name": "International Symposium on GenZ Workforce: Training, Learning and Development",
       "start_date": "2027-03-05",
       "location": "Bhubaneswar, India",
@@ -13489,7 +13493,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13542,7 +13546,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13631,7 +13635,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13720,7 +13724,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13793,7 +13797,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -13870,7 +13874,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14000,7 +14004,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14098,7 +14102,143 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "9 th Students' Conference on Engineering and Systems",
+      "start_date": "2027-03-12",
+      "location": "Prayagraj, India",
+      "external_url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+      "contact": "",
+      "publication": "IEEE Xplore (planned)",
+      "indexing": "Not stated",
+      "publication_claims": [
+        {
+          "category": "IEEE Xplore",
+          "status": "planned",
+          "url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+          "excerpt": "the conference's publication requirements will be considered for inclusion in IEEE Xplore®."
+        }
+      ],
+      "publication_check": "checked",
+      "publication_tags": [
+        "IEEE Xplore"
+      ],
+      "details": {
+        "hosting_institutions": [
+          {
+            "value": "Motilal Nehru National Institute of Technology",
+            "type": "Not classified",
+            "type_source": "",
+            "role": "Organizer",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/assets/files/SCES2027_Brochure.pdf",
+            "excerpt": "Organized by  Department of Electrical Engineering Motilal Nehru National Institute of Technology"
+          }
+        ],
+        "host_schema": 1,
+        "domains": [
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2027-01-31",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+            "excerpt": "Extended last date for paper submission | January 31, 2027",
+            "kind": "Paper",
+            "extended": true
+          },
+          "Submission (type not stated)": {
+            "value": "2026-11-15",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/assets/files/SCES2027_Brochure.pdf",
+            "excerpt": "Submission deadline: November 15, 2026",
+            "kind": "Submission (type not stated)",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Submission (type not stated)": {
+            "value": "2026-09-01",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/assets/files/SCES2027_Brochure.pdf",
+            "excerpt": "Submission opens: September 01, 2026",
+            "kind": "Submission (type not stated)"
+          }
+        },
+        "notification_date": {
+          "conflict": true,
+          "alternatives": [
+            {
+              "value": "2027-01-31",
+              "url": "https://mnnit.ac.in/sites/conferences/sces2027/sections/call-for-paper.html",
+              "excerpt": "Paper acceptance notification: 31st January 2027"
+            },
+            {
+              "value": "2027-01-10",
+              "url": "https://mnnit.ac.in/sites/conferences/sces2027/assets/files/SCES2027_Brochure.pdf",
+              "excerpt": "Acceptance notification: January 10, 2027"
+            }
+          ]
+        },
+        "mode": {
+          "value": "In-person",
+          "url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+          "excerpt": "Mode: Physical (In-person)"
+        },
+        "fees": [
+          {
+            "value": "Student ₹ 5,900 $ 100",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/assets/files/SCES2027_Brochure.pdf",
+            "excerpt": "Student ₹ 5,900 $ 100"
+          },
+          {
+            "value": "Academia/Industry ₹ 8,260 $ 200",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/assets/files/SCES2027_Brochure.pdf",
+            "excerpt": "Academia/Industry ₹ 8,260 $ 200"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Submit Paper",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+            "excerpt": "Submit Paper",
+            "target": "https://cmt3.research.microsoft.com/SCES2027/Submission/Index"
+          },
+          {
+            "value": "Click to submit your paper",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+            "excerpt": "Click to submit your paper",
+            "target": "https://mnnit.ac.in/sites/conferences/sces2027/sections/paper-submition-guidline.html"
+          }
+        ],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+            "excerpt": "Call for Papers",
+            "target": "https://mnnit.ac.in/sites/conferences/sces2027/sections/call-for-paper.html"
+          },
+          {
+            "value": "Instructions for Authors",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+            "excerpt": "Instructions for Authors",
+            "target": "https://mnnit.ac.in/sites/conferences/sces2027/#guidelines"
+          }
+        ],
+        "template_links": [
+          {
+            "value": "Paper Templates",
+            "url": "https://mnnit.ac.in/sites/conferences/sces2027/",
+            "excerpt": "Paper Templates",
+            "target": "https://mnnit.ac.in/sites/conferences/sces2027/sections/paper-submition-guidline.html#paper-templates"
+          }
+        ],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14227,7 +14367,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14305,7 +14445,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14393,7 +14533,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14519,7 +14659,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14622,7 +14762,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14722,7 +14862,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14788,18 +14928,18 @@
         "domain_basis": "Conference title (automatic classification)",
         "deadlines": {
           "Paper": {
-            "value": "2026-12-20",
+            "value": "2027-01-15",
             "url": "https://sankalp.jklu.edu.in/",
-            "excerpt": "Full Paper Submission Deadline | 20 December 2026",
+            "excerpt": "Full Paper Submission Deadline | 15 January 2027 (Hard Deadline)",
             "kind": "Paper",
             "extended": false
           }
         },
         "opening_dates": {},
         "notification_date": {
-          "value": "2027-01-15",
+          "value": "2027-02-10",
           "url": "https://sankalp.jklu.edu.in/",
-          "excerpt": "Notification of Acceptance | 15 January 2027"
+          "excerpt": "Notification of Acceptance | 10 February 2027"
         },
         "mode": {
           "value": "Hybrid",
@@ -14827,7 +14967,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -14956,7 +15096,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15023,7 +15163,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15163,7 +15303,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15372,7 +15512,93 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "International Conference on Innovative Business Practices (INNOBUS 2027)",
+      "start_date": "2027-03-18",
+      "location": "New Delhi, India",
+      "external_url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+      "contact": "innobus2027@mail.vidyasagar.ac.in",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Business, Finance & Management"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2027-03-02",
+            "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+            "excerpt": "Submission of full papers: | March 2, 2027",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2027-02-18",
+            "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+            "excerpt": "Submission of abstract: | February 18, 2027",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": {
+          "value": "Hybrid",
+          "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+          "excerpt": "IN HYBRID MODE"
+        },
+        "fees": [
+          {
+            "value": "Academicians and Research Scholars | Rs. 1500",
+            "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+            "excerpt": "Academicians and Research Scholars | Rs. 1500"
+          },
+          {
+            "value": "Academicians and Research Scholars | Rs. 1500 | Rs. 2000",
+            "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+            "excerpt": "Academicians and Research Scholars | Rs. 1500 | Rs. 2000"
+          },
+          {
+            "value": "Corporate Delegates | Rs. 2000",
+            "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+            "excerpt": "Corporate Delegates | Rs. 2000"
+          },
+          {
+            "value": "Foreign delegates | $ 50",
+            "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+            "excerpt": "Foreign delegates | $ 50"
+          },
+          {
+            "value": "Corporate Delegates | Rs. 2000 | Rs. 2500",
+            "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+            "excerpt": "Corporate Delegates | Rs. 2000 | Rs. 2500"
+          }
+        ],
+        "submission_links": [
+          {
+            "value": "Paper Submission",
+            "url": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/",
+            "excerpt": "Paper Submission",
+            "target": "https://sites.vidyasagar.ac.in/Events/INNOBUS-2027/#schedule"
+          }
+        ],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15516,7 +15742,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15605,7 +15831,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15694,7 +15920,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15736,7 +15962,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15774,7 +16000,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15857,7 +16083,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -15970,7 +16196,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16076,7 +16302,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16164,7 +16390,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16250,7 +16476,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16297,7 +16523,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16481,7 +16707,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16564,7 +16790,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16839,11 +17065,18 @@
             "target": "https://svtdfs.svsu.ac.in/flyer-finals.pdf"
           }
         ],
-        "template_links": [],
+        "template_links": [
+          {
+            "value": "Extended Abstract Template",
+            "url": "https://svtdfs.svsu.ac.in/",
+            "excerpt": "Extended Abstract Template",
+            "target": "https://svtdfs.svsu.ac.in/conference-template.docx"
+          }
+        ],
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16893,7 +17126,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -16944,7 +17177,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17052,7 +17285,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17155,7 +17388,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17258,7 +17491,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17351,7 +17584,49 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "International Conference on Computing, Innovation, Sustainability and Transformation",
+      "start_date": "2027-04-23",
+      "location": "Ghaziabad, India",
+      "external_url": "https://www.kiet.edu/cist2027/",
+      "contact": "cist2027@kiet.edu",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Environment & Earth Sciences"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {},
+        "opening_dates": {},
+        "notification_date": {},
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [
+          {
+            "value": "Call for Papers",
+            "url": "https://www.kiet.edu/cist2027/",
+            "excerpt": "Call for Papers",
+            "target": "https://www.kiet.edu/cist2027/#tracks"
+          }
+        ],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17469,7 +17744,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17716,7 +17991,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17849,7 +18124,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17913,7 +18188,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17957,7 +18232,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -17992,7 +18267,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18063,7 +18338,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18175,7 +18450,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18290,7 +18565,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18355,7 +18630,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18420,7 +18695,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18490,7 +18765,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18587,7 +18862,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18640,7 +18915,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18772,7 +19047,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18833,7 +19108,68 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
+        "ieee_edition": {},
+        "serial_source_matches": []
+      }
+    },
+    {
+      "name": "International Conference on Artificial Intelligence and emerging digital technologies are fundamentally reshaping the way organisations create value, serve customers, manage people, allocate capital, operate systems and contribute to society.",
+      "start_date": "2027-08-19",
+      "location": "Bengaluru, India",
+      "external_url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+      "contact": "",
+      "publication": "Not stated",
+      "indexing": "Not stated",
+      "publication_claims": [],
+      "publication_check": "checked",
+      "publication_tags": [],
+      "details": {
+        "hosting_institutions": [],
+        "host_schema": 1,
+        "domains": [
+          "Computer Science & AI",
+          "Engineering & Technology"
+        ],
+        "domain_basis": "Conference title (automatic classification)",
+        "deadlines": {
+          "Paper": {
+            "value": "2027-06-30",
+            "url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+            "excerpt": "Full Paper Submission- June 30, 2027",
+            "kind": "Paper",
+            "extended": false
+          },
+          "Abstract": {
+            "value": "2027-06-25",
+            "url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+            "excerpt": "Abstract Submission Closes- June 25, 2027",
+            "kind": "Abstract",
+            "extended": false
+          }
+        },
+        "opening_dates": {
+          "Abstract": {
+            "value": "2027-05-17",
+            "url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+            "excerpt": "Abstract Submission Opens - May 17, 2027",
+            "kind": "Abstract"
+          }
+        },
+        "notification_date": {
+          "value": "2027-07-10",
+          "url": "https://jagsom.edu.in/wp-content/uploads/2026/11/ICASBP-Conference-2027.pdf",
+          "excerpt": "Acceptance Notification- July 10, 2027"
+        },
+        "mode": null,
+        "fees": [],
+        "submission_links": [],
+        "instruction_links": [],
+        "template_links": [],
+        "index_verification": [],
+        "index_candidates": [],
+        "detail_check": "checked",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18877,7 +19213,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18927,7 +19263,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -18984,7 +19320,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -19040,7 +19376,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -19143,7 +19479,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-29",
+        "details_checked_on": "2026-12-31",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -19262,7 +19598,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -19347,7 +19683,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -19459,7 +19795,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -19516,7 +19852,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
@@ -19614,7 +19950,7 @@
         "index_verification": [],
         "index_candidates": [],
         "detail_check": "checked",
-        "details_checked_on": "2026-12-30",
+        "details_checked_on": "2027-01-01",
         "ieee_edition": {},
         "serial_source_matches": []
       }
