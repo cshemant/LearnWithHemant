@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T03:09:52+05:30",
-  "updated_label": "Updated: 02 Jan 2027, 03:09 AM IST • 85 active jobs",
+  "generated_at": "2027-01-02T15:10:30+05:30",
+  "updated_label": "Updated: 02 Jan 2027, 03:10 PM IST • 95 active jobs",
   "source": "manual verified faculty jobs + source discovery + enabled official-source scanner + protected email decoder",
   "manual_count": 3,
-  "auto_count": 85,
+  "auto_count": 90,
   "jobs": [
     {
       "college": "Lecturer",
@@ -66,6 +66,36 @@
       "data_state": "carried_forward"
     },
     {
+      "college": "Indian Institute of Technology Delhi, Hauz Khas, New Delhi",
+      "post": "Assistant Professor",
+      "department": "Computer Science / CSE",
+      "eligibility": "A Ph.D., with first class or equivalent in the preceding degree Specialization in the appropriate area or branch, with a consistently good academic record Good communication skills, a commitment to high-quality undergraduate and postgraduate education, and…",
+      "last_date_iso": "2027-04-30",
+      "last_date_display": "30-Apr-2027",
+      "email": "",
+      "contact_number": "",
+      "apply_link": "https://home.iitd.ac.in/jobs-iitd/uploads/MAIN%20SRD%20ADVERTISEMENT_01.01.2027.pdf",
+      "notification_link": "https://home.iitd.ac.in/jobs-iitd/uploads/MAIN%20SRD%20ADVERTISEMENT_01.01.2027.pdf",
+      "website_link": "https://www.iitd.ac.in/",
+      "city": "",
+      "state": "Delhi",
+      "address": "Faculty Recruitment Cell (E-I), MS-207/C-17, 2nd Floor, Main Building, Indian Institute of Technology Delhi, Hauz Khas, New Delhi – 110016. Benefits of Joining IIT Delhi A faculty post at a leading Institute of…",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Science / CSE, Assistant Professor, Delhi",
+      "job": "Indian Institute of Technology Delhi, Hauz Khas, New Delhi Assistant Professor Computer Science / CSE",
+      "slug": "indian-institute-of-technology-delhi-hauz-khas-new-delhi-assistant-professor-computer-scie",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
       "college": "Medical Faculty",
       "post": "Vacancies Pay Level (7th CPC)",
       "department": "Information Technology / Software",
@@ -92,7 +122,7 @@
       "job": "Medical Faculty Vacancies Pay Level (7th CPC) Information Technology / Software",
       "slug": "medical-faculty-vacancies-pay-level-7th-cpc-information-technology-software-2026",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -122,7 +152,7 @@
       "job": "Mizoram Public Service Commission (for the School Education Department, Government of… Total Breakdown CSE / IT / Multiple Departments",
       "slug": "mizoram-public-service-commission-for-the-school-education-department-government-of-total",
       "first_seen_at": "2026-12-22",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -181,7 +211,7 @@
       "job": "Faculty Associate Professor Computer Applications / MCA / BCA",
       "slug": "faculty-associate-professor-computer-applications-mca-bca-2026",
       "first_seen_at": "2026-12-31",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -323,7 +353,7 @@
       "job": "College / University Faculty / Teaching Role Information Technology / Software",
       "slug": "college-university-faculty-teaching-role-information-technology-software-2026",
       "first_seen_at": "2026-12-17",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -383,7 +413,7 @@
       "job": "Govt Faculty / Teaching Role Computer Science / CSE",
       "slug": "govt-faculty-teaching-role-computer-science-cse-2026",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -442,7 +472,7 @@
       "job": "Principal(SAS) Pay Level No. of Posts CSE / IT / Multiple Departments",
       "slug": "principal-sas-pay-level-no-of-posts-cse-it-multiple-departments-2026",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -503,7 +533,7 @@
       "job": "Eklavya Dental College & Hospital 01.01.2027 CSE / IT / Multiple Departments",
       "slug": "eklavya-dental-college-and-hospital-01-01-2027-cse-it-multiple-departments-2027",
       "first_seen_at": "2027-01-01",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -566,6 +596,36 @@
       "data_state": "carried_forward"
     },
     {
+      "college": "Faculty",
+      "post": "Associate Professor",
+      "department": "Information Technology / Software",
+      "eligibility": "Professor / Associate Professor in Education: A postgraduate degree in Sciences, Mathematics, Social Sciences, Commerce or Languages, an M.Ed., and a Ph.D. in Education. At least 10 years’ teaching experience in a teacher education institution for Professor…",
+      "last_date_iso": "2027-01-18",
+      "last_date_display": "18-Jan-2027",
+      "email": "",
+      "contact_number": "",
+      "apply_link": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Dec/4_12-30-2026_11-24-30_DCDC%20Letter%20with%20Advertisement.pdf",
+      "notification_link": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Dec/4_12-30-2026_11-24-30_DCDC%20Letter%20with%20Advertisement.pdf",
+      "website_link": "https://www.aggarwalcollegeballabgarh.ac.in/",
+      "city": "",
+      "state": "Haryana",
+      "address": "O/o President, Aggarwal College Ballabgarh, near Vita Dairy Milk Plant, Ballabgarh, Distt. Faridabad, Haryana – 121004. Benefits of Joining Aggarwal College, Ballabgarh A post at a NAAC A++ accredited college Work in…",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Information Technology / Software, Associate Professor, Haryana",
+      "job": "Faculty Associate Professor Information Technology / Software",
+      "slug": "faculty-associate-professor-information-technology-software-2027",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
       "college": "Faculty and Staff",
       "post": "Associate Professor",
       "department": "Computer Science / CSE",
@@ -622,7 +682,7 @@
       "job": "Teaching Associate Professor Computer Science / CSE",
       "slug": "teaching-associate-professor-computer-science-cse-2027-2",
       "first_seen_at": "2027-01-01",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -679,7 +739,7 @@
       "job": "Assistant Professor Assistant Professor CSE / IT / Multiple Departments",
       "slug": "assistant-professor-assistant-professor-cse-it-multiple-departments-2026",
       "first_seen_at": "2026-12-31",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -739,7 +799,7 @@
       "job": "Junior Research Fellow Professor Information Technology / Software",
       "slug": "junior-research-fellow-professor-information-technology-software-2026",
       "first_seen_at": "2026-12-31",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -798,7 +858,7 @@
       "job": "Indian Institute of Technology (IIT) Mandi Pay Structure (7th CPC) Computer Science / CSE",
       "slug": "indian-institute-of-technology-iit-mandi-pay-structure-7th-cpc-computer-science-cse-2026",
       "first_seen_at": "2026-12-22",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -857,7 +917,7 @@
       "job": "Indian Institute of Technology (ISM) Dhanbad Faculty / Teaching Role Information Technology / Software",
       "slug": "indian-institute-of-technology-ism-dhanbad-faculty-teaching-role-information-technology-so",
       "first_seen_at": "2026-12-24",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -945,7 +1005,7 @@
       "job": "Assistant Professor Assistant Professor Computer Science / CSE",
       "slug": "assistant-professor-assistant-professor-computer-science-cse-2027",
       "first_seen_at": "2027-01-01",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1005,7 +1065,7 @@
       "job": "Faculty Faculty / Teaching Role CSE / IT / Multiple Departments",
       "slug": "faculty-faculty-teaching-role-cse-it-multiple-departments-2026",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1064,7 +1124,7 @@
       "job": "National Institute of Technology Meghalaya (NITM), Shillong Assistant Professor Computer Science / CSE",
       "slug": "national-institute-of-technology-meghalaya-nitm-shillong-assistant-professor-computer-scie",
       "first_seen_at": "2026-12-22",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1123,7 +1183,7 @@
       "job": "RNS Institute of Technology Assistant Professor Computer Science / CSE",
       "slug": "rns-institute-of-technology-assistant-professor-computer-science-cse-2026",
       "first_seen_at": "2026-12-24",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1183,7 +1243,7 @@
       "job": "Academic Careers at Kongunadu Senior Secondary School Faculty / Teaching Role Information Technology / Software",
       "slug": "academic-careers-at-kongunadu-senior-secondary-school-faculty-teaching-role-information-te",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1421,7 +1481,7 @@
       "job": "Assistant Professor Assistant Professor CSE / IT / Multiple Departments",
       "slug": "assistant-professor-assistant-professor-cse-it-multiple-departments-2027",
       "first_seen_at": "2027-01-01",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1451,7 +1511,7 @@
       "job": "BITS Pilani, Hyderabad Campus Faculty / Teaching Role Information Technology / Software",
       "slug": "bits-pilani-hyderabad-campus-faculty-teaching-role-information-technology-software-2026",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1511,7 +1571,37 @@
       "job": "Engineering and Management Associate Professor Computer Science / CSE",
       "slug": "engineering-and-management-associate-professor-computer-science-cse-2026",
       "first_seen_at": "2026-12-17",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
+      "college": "Engineering College",
+      "post": "Associate Professor",
+      "department": "Computer Science / CSE",
+      "eligibility": "The institution is looking for candidates who Have completed their UG, PG or Ph.D. in the relevant discipline Have good communication as well as technical skills Possess commitment towards work Can attend the walk-in drive between 2 January and 8 January…",
+      "last_date_iso": "2027-01-08",
+      "last_date_display": "08-Jan-2027",
+      "email": "careers2026@smec.ac.in",
+      "contact_number": "",
+      "apply_link": "https://www.smec.ac.in/",
+      "notification_link": "https://www.smec.ac.in/",
+      "website_link": "https://www.smec.ac.in/",
+      "city": "",
+      "state": "Telangana",
+      "address": "St. Martin’s Engineering College, Dhulapally, Near Kompally, Medchal-Malkangiri (D), Secunderabad – 500100, Telangana",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Science / CSE, Associate Professor, Telangana",
+      "job": "Engineering College Associate Professor Computer Science / CSE",
+      "slug": "engineering-college-associate-professor-computer-science-cse-2026",
+      "first_seen_at": "2026-12-16",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1600,7 +1690,7 @@
       "job": "Research Training Institute Lecturer Information Technology / Software",
       "slug": "research-training-institute-lecturer-information-technology-software-2026",
       "first_seen_at": "2026-12-29",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1690,7 +1780,7 @@
       "job": "Faculty Associate Professor Computer Science / CSE",
       "slug": "faculty-associate-professor-computer-science-cse-2026-2-2",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1778,7 +1868,7 @@
       "job": "SMS College of Arts and Science Assistant Professor Computer Science / CSE",
       "slug": "sms-college-of-arts-and-science-assistant-professor-computer-science-cse-2027",
       "first_seen_at": "2027-01-01",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1812,6 +1902,36 @@
       "data_state": "carried_forward"
     },
     {
+      "college": "Temporary Faculty",
+      "post": "Associate Professor",
+      "department": "Computer Applications / MCA / BCA",
+      "eligibility": "Mathematics, Bioinformatics & Computer Applications (for Computer Applications): A Ph.D. in the relevant discipline, with a first-class undergraduate degree (B.Sc./B.Sc. (Hons)/BCA of minimum 3 years, or a 4-year full-time B.Tech. in CSE/IT) and a…",
+      "last_date_iso": "2027-01-06",
+      "last_date_display": "06-Jan-2027",
+      "email": "",
+      "contact_number": "",
+      "apply_link": "https://www.manit.ac.in/sites/default/files/documents/Advertisement%20for%20Temporary%20Faculty%202027.pdf",
+      "notification_link": "https://www.manit.ac.in/sites/default/files/documents/Advertisement%20for%20Temporary%20Faculty%202027.pdf",
+      "website_link": "https://www.manit.ac.in/",
+      "city": "",
+      "state": "Delhi",
+      "address": "Maulana Azad National Institute of Technology, Bhopal – 462003, Madhya Pradesh. Benefits of Joining MANIT Bhopal Teaching experience at an Institute of National Importance Monthly pay of up to ₹80,000 Posts in Computer…",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Applications / MCA / BCA, Associate Professor, Delhi",
+      "job": "Temporary Faculty Associate Professor Computer Applications / MCA / BCA",
+      "slug": "temporary-faculty-associate-professor-computer-applications-mca-bca-2027",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
       "college": "Usha Martin University",
       "post": "Associate Professor",
       "department": "CSE / IT / Multiple Departments",
@@ -1842,6 +1962,36 @@
       "data_state": "carried_forward"
     },
     {
+      "college": "Visiting Faculty",
+      "post": "Faculty / Teaching Role",
+      "department": "Computer Science / CSE",
+      "eligibility": "A Master’s degree in English and World Literature/Comparative Literature, Cultural Studies, Philosophy, Theology, Sociology or Media Studies Preference to candidates with a Ph.D. and UGC-NET in any of these disciplines Roles and Responsibilities: Teach the…",
+      "last_date_iso": "2027-01-06",
+      "last_date_display": "06-Jan-2027",
+      "email": "careers.faculty@iiits.in, head.mds@iiits.in",
+      "contact_number": "",
+      "apply_link": "https://iiits.ac.in/iiits-content/uploads/2026/12/Visiting-Faculty-Recruitment-Notification.pdf",
+      "notification_link": "https://iiits.ac.in/iiits-content/uploads/2026/12/Visiting-Faculty-Recruitment-Notification.pdf",
+      "website_link": "https://www.iiits.ac.in/",
+      "city": "",
+      "state": "Andhra Pradesh",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Science / CSE, Faculty / Teaching Role, Andhra Pradesh",
+      "job": "Visiting Faculty Faculty / Teaching Role Computer Science / CSE",
+      "slug": "visiting-faculty-faculty-teaching-role-computer-science-cse-2027",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
       "college": "Assistant Professor",
       "post": "Assistant Professor",
       "department": "Computer Applications / MCA / BCA",
@@ -1849,14 +1999,11 @@
       "last_date_iso": "2027-01-05",
       "last_date_display": "05-Jan-2027",
       "email": "principalsvfc@saividya.ac.in",
-      "contact_number": "",
       "apply_link": "https://www.saividya.edu/",
       "notification_link": "https://www.saividya.edu/",
       "website_link": "https://www.saividya.edu/",
-      "city": "",
       "state": "Delhi",
       "address": "[email protected]",
-      "source_page": "",
       "verification_status": "Official Link Found",
       "status": "Active",
       "status_label": "Source Verified",
@@ -1869,7 +2016,10 @@
       "slug": "assistant-professor-assistant-professor-computer-applications-mca-bca-2027",
       "first_seen_at": "2027-01-01",
       "last_seen_at": "2027-01-01",
-      "is_archived": false
+      "is_archived": false,
+      "detail_url": "/jobs/faculty-jobs/assistant-professor-assistant-professor-computer-applications-mca-bca-2027/",
+      "missing_since": "2027-01-02",
+      "data_state": "carried_forward"
     },
     {
       "college": "Cheran College of Technology (CCT)",
@@ -1898,7 +2048,7 @@
       "job": "Cheran College of Technology (CCT) Associate Professor Computer Science / CSE",
       "slug": "cheran-college-of-technology-cct-associate-professor-computer-science-cse-2027",
       "first_seen_at": "2027-01-01",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1928,7 +2078,7 @@
       "job": "Digital Marketing and Social Media Executive Assistant Professor Information Technology / Software",
       "slug": "digital-marketing-and-social-media-executive-assistant-professor-information-technology-so",
       "first_seen_at": "2027-01-01",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -1988,7 +2138,7 @@
       "job": "National Institute of Technology (NIT) Goa Assistant Professor Information Technology / Software",
       "slug": "national-institute-of-technology-nit-goa-assistant-professor-information-technology-softwa",
       "first_seen_at": "2026-12-28",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -2138,7 +2288,7 @@
       "job": "Faculty Trainer / Faculty Information Technology / Software",
       "slug": "faculty-trainer-faculty-information-technology-software-2026",
       "first_seen_at": "2026-12-26",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -2231,6 +2381,36 @@
       "data_state": "carried_forward"
     },
     {
+      "college": "Teaching Associate",
+      "post": "Assistant Professor",
+      "department": "Computer Science / CSE",
+      "eligibility": "UGC NET/SLET/Ph.D. as the basic criterion Preference is given to candidates with UGC/CSIR NET and Ph.D., with a consistent academic record. Pay Scale / Pay Level: As per notification Selection Process: Selection of a pool of candidates Selected candidates…",
+      "last_date_iso": "2027-01-04",
+      "last_date_display": "04-Jan-2027",
+      "email": "",
+      "contact_number": "",
+      "apply_link": "https://drive.usercontent.google.com/download?id=1VvF4rdqE0Z5ArATcOiwhNkQDcu4cAYQZ&export=download",
+      "notification_link": "https://drive.usercontent.google.com/download?id=1VvF4rdqE0Z5ArATcOiwhNkQDcu4cAYQZ&export=download",
+      "website_link": "https://gauhati.ac.in/",
+      "city": "",
+      "state": "Assam",
+      "address": "The Registrar, Gauhati University, Guwahati- 781014 Assam. Benefits of Joining Gauhati University Teaching experience at a major state university in Assam Openings across 38 departments, centres and institutes A chance…",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Computer Science / CSE, Assistant Professor, Assam",
+      "job": "Teaching Associate Assistant Professor Computer Science / CSE",
+      "slug": "teaching-associate-assistant-professor-computer-science-cse-2027",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
       "college": "Usha Martin University",
       "post": "Assistant Professor",
       "department": "Computer Applications / MCA / BCA",
@@ -2288,6 +2468,36 @@
       "detail_url": "/jobs/faculty-jobs/visiting-faculty-level-information-technology-software-2026/",
       "data_state": "carried_forward",
       "missing_since": "2026-12-21"
+    },
+    {
+      "college": "Ad Hoc Faculty",
+      "post": "Faculty / Teaching Role",
+      "department": "CSE / IT / Multiple Departments",
+      "eligibility": "Finance: Master of Commerce or MBA (Finance) Operations: MBA (Operations Management) or M.Tech. (Operations Management) Pay Scale / Pay Level: ₹70,900 per month (consolidated) for candidates with a Ph.D. ₹57,700 per month (consolidated) for candidates…",
+      "last_date_iso": "2027-01-03",
+      "last_date_display": "03-Jan-2027",
+      "email": "",
+      "contact_number": "0661-246 2806",
+      "apply_link": "https://www.nitrkl.ac.in/docs/Career/Faculty/2026/24122026175641013.pdf",
+      "notification_link": "https://www.nitrkl.ac.in/docs/Career/Faculty/2026/24122026175641013.pdf",
+      "website_link": "https://www.nitrkl.ac.in/",
+      "city": "",
+      "state": "Odisha",
+      "address": "The Registrar, National Institute of Technology, Rourkela, Rourkela, Odisha – 769008. Benefits of Joining NIT Rourkela Teaching experience at a top-ranked NIT Consolidated pay of up to ₹70,900 per month Posts in the…",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "CSE / IT / Multiple Departments, Faculty / Teaching Role, Odisha",
+      "job": "Ad Hoc Faculty Faculty / Teaching Role CSE / IT / Multiple Departments",
+      "slug": "ad-hoc-faculty-faculty-teaching-role-cse-it-multiple-departments-2027",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
     },
     {
       "college": "Ad Hoc Faculty",
@@ -2378,6 +2588,36 @@
       "data_state": "carried_forward"
     },
     {
+      "college": "Assistant Professor",
+      "post": "Assistant Professor",
+      "department": "Information Technology / Software",
+      "eligibility": "B.E./B.Tech./B.S. and M.E./M.Tech./M.S., both in Metallurgical Engineering or Materials and Metallurgical Engineering, with 60% marks or 6.75 CGPA Desirable: a Ph.D. in the preferred area of specialization Candidates who have done a Ph.D. after B.E./B.Tech.…",
+      "last_date_iso": "2027-01-02",
+      "last_date_display": "02-Jan-2027",
+      "email": "recruitment@niamt.ac.in, hodmme@niamt.ac.in",
+      "contact_number": "",
+      "apply_link": "https://niamt.ac.in/WriteReadData/Advt-AP-MME-28122026.pdf",
+      "notification_link": "https://niamt.ac.in/WriteReadData/Advt-AP-MME-28122026.pdf",
+      "website_link": "https://niamt.ac.in/",
+      "city": "",
+      "state": "Jharkhand",
+      "address": "[email protected]",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Information Technology / Software, Assistant Professor, Jharkhand",
+      "job": "Assistant Professor Assistant Professor Information Technology / Software",
+      "slug": "assistant-professor-assistant-professor-information-technology-software-2027",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
       "college": "Five-Day Online FDP on Emerging Trends in Electric Mobility at PSNA College",
       "post": "Associate Professor",
       "department": "Electrical and Electronics Engineering",
@@ -2404,7 +2644,7 @@
       "job": "Five-Day Online FDP on Emerging Trends in Electric Mobility at PSNA College Associate Professor Electrical and Electronics Engineering",
       "slug": "five-day-online-fdp-on-emerging-trends-in-electric-mobility-at-psna-college-associate-prof",
       "first_seen_at": "2026-12-30",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -2437,6 +2677,66 @@
       "missing_since": "2026-12-21"
     },
     {
+      "college": "Pandu College (Autonomous), Pandu, Guwahati, Assam",
+      "post": "Assistant Professor",
+      "department": "Information Technology / Software",
+      "eligibility": "Assistant Professor (Liberal Discipline & Pedagogy): Post-graduate degree in the concerned subject with at least 55% marks, a B.Ed. with at least 55%, and NET, SLET or a Ph.D. in Education or the concerned subject, as prescribed by the UGC. Desirable: M.Ed.…",
+      "last_date_iso": "2027-01-02",
+      "last_date_display": "02-Jan-2027",
+      "email": "",
+      "contact_number": "",
+      "apply_link": "https://panducollege.ac.in/upload/notice/1798698802.pdf",
+      "notification_link": "https://panducollege.ac.in/upload/notice/1798698802.pdf",
+      "website_link": "https://panducollege.ac.in/",
+      "city": "",
+      "state": "Assam",
+      "address": "The Principal, Pandu College (Autonomous), Pandu, Guwahati – 781012, Assam. Benefits of Joining Pandu College Teaching experience in a NAAC-accredited autonomous college Work in the four-year integrated B.Ed. (ITEP)…",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "Information Technology / Software, Assistant Professor, Assam",
+      "job": "Pandu College (Autonomous), Pandu, Guwahati, Assam Assistant Professor Information Technology / Software",
+      "slug": "pandu-college-autonomous-pandu-guwahati-assam-assistant-professor-information-technology-s",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
+      "college": "Teaching Assistant",
+      "post": "Faculty / Teaching Role",
+      "department": "CSE / IT / Multiple Departments",
+      "eligibility": "B.Tech. (Agril. Engg.) and M.Tech. Engg.), or Ph.D. Engg.) At least 55% marks or equivalent grade at the Master’s or Doctorate level, from a recognized university Knowledge of computers is a must. Pay Scale / Pay Level: ₹25,000 per month (fixed) Selection…",
+      "last_date_iso": "2027-01-02",
+      "last_date_display": "02-Jan-2027",
+      "email": "",
+      "contact_number": "",
+      "apply_link": "https://nau.in/assets/uploads/34717-walk-in-interview-teaching-assistant-agril-engg.-waghai.pdf",
+      "notification_link": "https://nau.in/assets/uploads/34717-walk-in-interview-teaching-assistant-agril-engg.-waghai.pdf",
+      "website_link": "https://www.nau.in/",
+      "city": "",
+      "state": "Gujarat",
+      "address": "The Principal, College of Agriculture, Navsari Agricultural University, Waghai (Dangs) – 394730, Gujarat. Benefits of Joining College of Agriculture, Waghai Teaching experience at a state agricultural university…",
+      "source_page": "",
+      "verification_status": "Official Link Found",
+      "status": "Active",
+      "status_label": "Source Verified",
+      "status_class": "good",
+      "source": "source_discovery",
+      "source_name": "Source Discovery",
+      "fit_reason": "Vacancy data was discovered from an source and restructured into a compact decision format. Verify the official notice, email, deadline, eligibility and application method before applying.",
+      "profile_tags": "CSE / IT / Multiple Departments, Faculty / Teaching Role, Gujarat",
+      "job": "Teaching Assistant Faculty / Teaching Role CSE / IT / Multiple Departments",
+      "slug": "teaching-assistant-faculty-teaching-role-cse-it-multiple-departments-2027",
+      "first_seen_at": "2027-01-02",
+      "last_seen_at": "2027-01-02",
+      "is_archived": false
+    },
+    {
       "college": "Private Engineering Colleges",
       "post": "Faculty / Trainer / Assistant Professor",
       "department": "CSE / IT / AI / Data Science",
@@ -2463,7 +2763,7 @@
       "job": "Private Engineering Colleges Faculty / Trainer / Assistant Professor CSE / IT / AI / Data Science",
       "slug": "private-engineering-college-cse-faculty-jobs",
       "first_seen_at": "2026-08-04",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -2493,7 +2793,7 @@
       "job": "Rajasthan Universities / Colleges Assistant Professor / Lecturer CSE / Computer Applications",
       "slug": "rajasthan-cse-faculty-jobs",
       "first_seen_at": "2026-08-04",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     },
     {
@@ -2523,10 +2823,10 @@
       "job": "State Universities / Engineering Colleges Assistant Professor / Lecturer Computer Science / IT",
       "slug": "state-universities-cse-faculty-jobs",
       "first_seen_at": "2026-08-04",
-      "last_seen_at": "2027-01-01",
+      "last_seen_at": "2027-01-02",
       "is_archived": false
     }
   ],
-  "active_count": 85,
+  "active_count": 95,
   "archive_count": 2476
 }
